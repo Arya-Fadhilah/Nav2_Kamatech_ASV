@@ -1,0 +1,1300 @@
+[0.043s] Invoking command in '/home/arya_fadhilah/asv_ws/build/orbslam3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arya_fadhilah/asv_ws/install/turtlebot3_teleop:/home/arya_fadhilah/asv_ws/install/turtlebot3_example:/home/arya_fadhilah/asv_ws/install/semantic_segmentation_node:/home/arya_fadhilah/asv_ws/install/py_pkg:/home/arya_fadhilah/asv_ws/install/nav2_gps_waypoint_follower_demo:/opt/ros/humble /usr/bin/cmake --build /home/arya_fadhilah/asv_ws/build/orbslam3 -- -j4 -l4
+[0.229s] [35m[1mConsolidate compiler generated dependencies of target mono[0m
+[0.404s] [ 33%] Built target stereo-inertial
+[0.404s] [ 58%] Built target stereo
+[0.420s] [ 58%] [32mBuilding CXX object CMakeFiles/mono.dir/src/monocular/mono.cpp.o[0m
+[0.440s] [ 83%] Built target rgbd
+[0.483s] [ 91%] [32mBuilding CXX object CMakeFiles/mono.dir/src/monocular/monocular-slam-node.cpp.o[0m
+[13.862s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:30[m[K,
+[13.862s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[13.862s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[13.863s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[13.863s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[13.863s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[13.863s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[13.863s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[13.863s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[13.864s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/ImuTypes.h:[m[K In member function ‘[01m[Kvoid ORB_SLAM3::IMU::Preintegrated::printMeasurements() const[m[K’:
+[13.864s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/ImuTypes.h:204:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<ORB_SLAM3::IMU::Preintegrated::integrable>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[13.864s]   204 |         for(int i=0; [01;35m[Ki<mvMeasurements.size()[m[K; i++){
+[13.864s]       |                      [01;35m[K~^~~~~~~~~~~~~~~~~~~~~~[m[K
+[13.880s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:30[m[K,
+[13.880s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[13.880s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[13.880s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[13.881s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[13.881s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[13.881s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[13.881s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[13.881s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[13.881s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/ImuTypes.h:[m[K In member function ‘[01m[Kvoid ORB_SLAM3::IMU::Preintegrated::printMeasurements() const[m[K’:
+[13.882s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/ImuTypes.h:204:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<ORB_SLAM3::IMU::Preintegrated::integrable>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[13.882s]   204 |         for(int i=0; [01;35m[Ki<mvMeasurements.size()[m[K; i++){
+[13.882s]       |                      [01;35m[K~^~~~~~~~~~~~~~~~~~~~~~[m[K
+[14.107s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37[m[K,
+[14.107s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[14.108s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[14.108s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[14.110s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[14.111s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[14.111s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[14.111s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[14.111s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[14.111s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[14.112s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[14.112s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:[m[K At global scope:
+[14.113s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:74:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[14.114s]    62 | def Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::Flags & [01;35m[KAlignedBit[m[K ? Aligned : Unaligned >  HessianBlockType;
+[14.114s]       |                                                                  [01;35m[K^~~~~~~~~~[m[K
+[14.115s] 
+[14.115s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[14.115s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[14.115s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[14.115s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[14.115s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[14.120s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[14.120s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[14.120s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[14.122s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[14.123s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[14.123s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[14.123s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[14.123s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[14.123s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[14.127s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[14.128s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[14.128s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[14.135s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37[m[K,
+[14.136s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[14.136s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[14.136s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[14.136s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[14.136s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[14.136s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[14.136s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[14.136s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[14.136s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[14.137s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[14.137s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:[m[K At global scope:
+[14.137s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:74:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[14.137s]    62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::Flags & [01;35m[KAlignedBit[m[K ? Aligned : Unaligned >  HessianBlockType;
+[14.137s]       |                                                                          [01;35m[K^~~~~~~~~~[m[K
+[14.137s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[14.137s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[14.139s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[14.139s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[14.140s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[14.140s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[14.140s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[14.140s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[14.140s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[14.140s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[14.140s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[14.140s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[14.141s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[14.141s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[14.141s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[14.141s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[14.141s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[14.175s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[14.175s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[14.175s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[14.175s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[14.175s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[14.175s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[14.175s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[14.176s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[14.176s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[14.176s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[14.176s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[14.176s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:82:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[14.176s]    59 | gen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::Flags & [01;35m[KAlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[14.176s]       |                                                                  [01;35m[K^~~~~~~~~~[m[K
+[14.176s] 
+[14.176s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[14.177s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[14.177s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[14.177s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[14.177s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[14.177s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[14.178s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[14.178s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[14.178s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[14.178s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[14.178s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[14.178s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[14.178s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[14.178s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[14.179s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[14.179s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[14.179s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[14.179s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[14.179s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[14.179s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[14.179s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[14.179s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[14.179s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[14.180s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[14.180s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[14.180s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[14.180s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[14.180s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[14.180s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:82:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[14.180s]    60 | gen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::Flags & [01;35m[KAlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[14.180s]       |                                                                  [01;35m[K^~~~~~~~~~[m[K
+[14.181s] 
+[14.181s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[14.181s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[14.181s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[14.181s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[14.181s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[14.181s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[14.181s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[14.181s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[14.182s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[14.182s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[14.182s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[14.182s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[14.182s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[14.182s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[14.182s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[14.183s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[14.184s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[14.196s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[14.196s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[14.196s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[14.196s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[14.196s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[14.197s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[14.197s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[14.197s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[14.197s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[14.197s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[14.197s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[14.197s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:82:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[14.197s]    59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::Flags & [01;35m[KAlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[14.198s]       |                                                                                  [01;35m[K^~~~~~~~~~[m[K
+[14.198s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[14.198s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[14.198s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[14.198s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[14.198s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[14.198s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[14.198s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[14.199s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[14.199s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[14.199s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[14.199s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[14.199s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[14.199s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[14.199s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[14.199s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[14.199s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[14.200s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[14.200s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[14.200s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[14.200s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[14.200s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[14.200s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[14.200s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[14.200s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[14.201s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[14.201s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[14.201s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[14.202s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[14.202s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:82:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[14.202s]    60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::Flags & [01;35m[KAlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[14.202s]       |                                                                                  [01;35m[K^~~~~~~~~~[m[K
+[14.202s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[14.202s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[14.203s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[14.203s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[14.203s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[14.203s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[14.203s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[14.203s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[14.204s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[14.204s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[14.204s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[14.204s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[14.205s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[14.205s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[14.205s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[14.205s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[14.205s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[14.305s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:41[m[K,
+[14.305s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[14.305s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[14.306s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[14.306s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[14.306s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[14.306s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[14.306s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[14.306s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[14.306s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[14.306s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[14.307s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/se3quat.h:43:38:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[14.307s]    43 |       EIGEN_MAKE_ALIGNED_OPERATOR_NEW[01;35m[K;[m[K
+[14.307s]       |                                      [01;35m[K^[m[K
+[14.307s]       |                                      [31m[K-[m[K
+[14.328s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:41[m[K,
+[14.328s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[14.328s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[14.329s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[14.329s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[14.329s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[14.329s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[14.329s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[14.329s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[14.329s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[14.329s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[14.330s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/se3quat.h:43:38:[m[K [01;35m[Kwarning: [m[Kextra ‘[01m[K;[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
+[14.330s]    43 |       EIGEN_MAKE_ALIGNED_OPERATOR_NEW[01;35m[K;[m[K
+[14.330s]       |                                      [01;35m[K^[m[K
+[14.330s]       |                                      [31m[K-[m[K
+[15.311s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37[m[K,
+[15.311s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[15.311s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[15.311s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.311s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.311s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.312s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.312s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.312s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.312s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.312s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[15.312s] /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of ‘[01m[Kclass g2o::BaseVertex<3, Eigen::Matrix<double, 3, 1> >[m[K’:
+[15.312s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_sba.h:40:35:[m[K   required from here
+[15.313s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.313s]    62 | pedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned >  HessianBlockType;
+[15.313s]       |                                                            [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[15.313s] 
+[15.313s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[15.313s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[15.314s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[15.314s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[15.314s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[15.314s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[15.314s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.314s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.314s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.315s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.315s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.315s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.315s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.315s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[15.315s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.315s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[15.320s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[15.320s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37[m[K,
+[15.320s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[15.320s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[15.321s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.321s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.321s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.321s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.321s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.322s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.322s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.322s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[15.322s] /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of ‘[01m[Kclass g2o::BaseVertex<3, Eigen::Matrix<double, 3, 1> >[m[K’:
+[15.322s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_sba.h:40:35:[m[K   required from here
+[15.322s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.322s]    62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned >  HessianBlockType;
+[15.323s]       |                                                                  [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[15.323s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[15.323s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[15.323s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[15.323s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[15.323s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[15.324s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[15.324s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.324s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.324s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.324s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.324s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.324s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.324s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.325s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[15.325s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.325s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[15.325s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[15.399s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37[m[K,
+[15.399s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[15.399s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[15.399s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.399s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.399s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.399s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.400s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.400s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.400s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.400s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[15.400s] /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of ‘[01m[Kclass g2o::BaseVertex<6, g2o::SE3Quat>[m[K’:
+[15.400s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:59:33:[m[K   required from here
+[15.400s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.400s]    62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned >  HessianBlockType;
+[15.401s]       |                                                                  [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[15.401s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[15.401s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[15.401s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[15.401s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[15.401s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[15.401s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[15.401s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.401s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.402s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.402s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.402s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.402s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.402s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.402s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[15.402s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.402s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[15.403s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[15.405s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37[m[K,
+[15.405s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[15.405s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[15.406s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.406s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.406s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.406s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.406s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.406s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.406s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.407s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[15.407s] /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of ‘[01m[Kclass g2o::BaseVertex<6, g2o::SE3Quat>[m[K’:
+[15.407s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:59:33:[m[K   required from here
+[15.407s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.407s]    62 | pedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned >  HessianBlockType;
+[15.407s]       |                                                            [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[15.408s] 
+[15.408s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[15.408s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[15.408s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[15.408s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[15.408s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[15.408s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[15.409s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.410s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.411s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.411s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.411s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.411s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.411s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.411s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[15.411s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.412s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[15.412s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[15.475s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[15.475s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[15.475s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[15.476s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.476s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.476s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.476s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.476s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.476s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.476s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.477s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[15.477s] /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘[01m[Kclass g2o::BaseBinaryEdge<6, g2o::SE3Quat, g2o::VertexSE3Expmap, g2o::VertexSE3Expmap>[m[K’:
+[15.477s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:83:24:[m[K   required from here
+[15.477s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.477s]    59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[15.477s]       |                                                                          [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[15.478s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[15.478s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[15.478s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[15.478s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[15.478s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[15.478s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[15.478s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.479s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.479s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.479s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.479s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.479s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.479s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.480s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[15.483s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.483s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[15.483s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[15.483s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[15.484s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[15.484s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[15.484s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.484s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.484s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.485s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.485s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.485s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.485s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.485s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[15.485s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.485s]    60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[15.486s]       |                                                                          [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[15.486s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[15.486s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[15.486s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[15.486s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[15.486s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[15.486s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[15.487s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.487s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.487s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.487s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.487s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.489s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.490s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.490s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[15.490s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.490s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[15.491s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[15.491s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[15.491s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[15.491s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[15.491s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.491s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.491s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.492s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.492s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.492s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.492s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.492s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[15.492s] /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘[01m[Kclass g2o::BaseBinaryEdge<6, g2o::SE3Quat, g2o::VertexSE3Expmap, g2o::VertexSE3Expmap>[m[K’:
+[15.492s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:83:24:[m[K   required from here
+[15.493s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.493s]    59 | Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[15.493s]       |                                                            [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[15.493s] 
+[15.493s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[15.493s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[15.493s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[15.493s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[15.494s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[15.494s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[15.494s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.494s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.494s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.494s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.494s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.494s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.495s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.495s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[15.495s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.495s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[15.495s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[15.495s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[15.495s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[15.496s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[15.496s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.496s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.496s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.496s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.496s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.496s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.496s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.497s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[15.497s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.497s]    60 | Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[15.497s]       |                                                            [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[15.497s] 
+[15.497s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[15.497s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[15.497s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[15.498s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[15.498s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[15.498s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[15.498s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.500s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.501s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.501s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.501s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.501s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.501s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.501s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[15.502s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.502s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[15.502s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[15.667s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[15.667s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[15.667s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[15.667s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.667s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.668s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.668s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.668s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.668s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.668s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.668s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[15.668s] /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘[01m[Kclass g2o::BaseBinaryEdge<2, Eigen::Matrix<double, 2, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSE3Expmap>[m[K’:
+[15.669s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:114:35:[m[K   required from here
+[15.669s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.669s]    59 | Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[15.669s]       |                                                            [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[15.669s] 
+[15.675s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[15.675s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[15.675s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[15.676s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[15.677s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[15.677s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[15.677s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.677s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.677s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.677s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.677s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.678s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.678s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.678s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[15.679s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.682s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[15.682s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[15.689s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[15.689s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[15.690s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[15.690s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.690s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.690s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.690s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.691s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.691s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.691s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.691s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[15.691s] /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘[01m[Kclass g2o::BaseBinaryEdge<2, Eigen::Matrix<double, 2, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSE3Expmap>[m[K’:
+[15.691s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:114:35:[m[K   required from here
+[15.692s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.692s]    59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[15.692s]       |                                                                          [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[15.692s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[15.692s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[15.692s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[15.692s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[15.693s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[15.693s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[15.693s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.693s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.693s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.693s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.693s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.694s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.694s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.694s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[15.694s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.694s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[15.694s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[15.712s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[15.712s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[15.712s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[15.712s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.712s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.712s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.713s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.713s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.713s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.713s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.713s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[15.713s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.714s]    60 | Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[15.714s]       |                                                            [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[15.714s] 
+[15.714s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[15.714s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[15.714s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[15.714s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[15.715s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[15.715s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[15.715s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.715s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.715s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.716s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.716s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.716s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.716s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.716s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[15.716s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.716s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[15.717s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[15.738s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[15.738s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[15.739s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[15.739s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.739s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.739s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.739s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.739s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.740s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.740s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.740s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[15.740s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.740s]    60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[15.740s]       |                                                                          [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[15.740s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[15.741s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[15.741s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[15.741s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[15.741s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[15.741s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[15.741s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.742s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.742s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.742s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.742s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.742s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.742s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.742s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[15.742s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.743s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[15.743s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[15.872s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[15.872s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[15.872s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[15.872s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.872s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.873s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.873s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.873s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.873s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.873s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.873s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[15.874s] /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘[01m[Kclass g2o::BaseBinaryEdge<3, Eigen::Matrix<double, 3, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSE3Expmap>[m[K’:
+[15.874s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:146:41:[m[K   required from here
+[15.874s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.874s]    59 | Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[15.874s]       |                                                            [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[15.874s] 
+[15.874s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[15.874s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[15.875s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[15.875s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[15.875s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[15.875s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[15.875s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.875s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.875s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.876s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.876s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.876s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.876s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.876s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[15.876s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.877s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[15.877s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[15.878s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[15.878s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[15.878s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[15.878s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.879s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.879s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.879s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.879s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.879s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.879s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.879s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[15.880s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.880s]    60 | Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[15.880s]       |                                                            [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[15.880s] 
+[15.880s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[15.880s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[15.880s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[15.881s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[15.881s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[15.881s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[15.881s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.881s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.881s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.881s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.881s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.882s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.889s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.890s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[15.890s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.890s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[15.891s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[15.908s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[15.908s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[15.909s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[15.909s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.909s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.909s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.909s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.909s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.909s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.910s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.910s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[15.910s] /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘[01m[Kclass g2o::BaseBinaryEdge<3, Eigen::Matrix<double, 3, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSE3Expmap>[m[K’:
+[15.910s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:146:41:[m[K   required from here
+[15.910s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.910s]    59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[15.911s]       |                                                                          [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[15.911s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[15.911s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[15.911s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[15.911s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[15.911s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[15.911s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[15.912s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.912s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.912s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.912s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.912s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.912s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.912s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.912s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[15.913s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.913s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[15.913s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[15.913s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[15.913s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[15.913s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[15.913s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.913s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.915s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.916s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.916s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.916s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.917s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.917s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[15.917s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.917s]    60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[15.917s]       |                                                                          [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[15.917s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[15.918s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[15.918s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[15.918s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[15.918s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[15.918s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[15.918s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[15.919s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[15.919s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[15.920s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[15.920s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[15.920s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[15.920s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[15.926s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[15.927s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.927s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[15.928s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[16.519s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37[m[K,
+[16.520s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[16.520s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[16.520s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.520s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.520s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.521s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.521s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.521s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.521s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.521s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[16.522s] /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of ‘[01m[Kclass g2o::BaseVertex<7, g2o::Sim3>[m[K’:
+[16.522s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:48:35:[m[K   required from here
+[16.522s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[16.522s]    62 | pedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned >  HessianBlockType;
+[16.522s]       |                                                            [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[16.522s] 
+[16.522s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[16.522s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[16.522s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[16.523s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[16.523s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[16.523s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[16.523s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.523s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.523s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.523s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.523s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.524s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.524s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.524s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[16.524s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[16.524s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[16.525s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[16.556s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37[m[K,
+[16.556s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[16.556s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[16.556s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.556s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.556s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.557s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.557s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.557s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.557s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.557s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[16.557s] /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of ‘[01m[Kclass g2o::BaseVertex<7, g2o::Sim3>[m[K’:
+[16.557s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:48:35:[m[K   required from here
+[16.558s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[16.558s]    62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned >  HessianBlockType;
+[16.558s]       |                                                                  [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[16.558s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[16.558s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[16.558s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[16.558s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[16.559s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[16.559s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[16.559s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.559s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.559s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.559s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.560s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.560s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.560s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.560s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[16.560s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[16.560s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[16.560s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[16.623s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[16.623s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[16.623s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[16.623s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.623s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.623s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.623s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.624s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.624s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.624s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.624s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[16.624s] /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘[01m[Kclass g2o::BaseBinaryEdge<7, g2o::Sim3, g2o::VertexSim3Expmap, g2o::VertexSim3Expmap>[m[K’:
+[16.624s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:99:27:[m[K   required from here
+[16.624s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[16.624s]    59 | Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[16.625s]       |                                                            [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[16.625s] 
+[16.625s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[16.625s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[16.625s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[16.625s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[16.625s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[16.625s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[16.626s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.626s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.626s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.626s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.626s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.626s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.626s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.626s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[16.627s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[16.627s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[16.627s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[16.627s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[16.627s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[16.627s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[16.627s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.645s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.645s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.645s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.645s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.645s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.645s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.645s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[16.646s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[16.646s]    60 | Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[16.646s]       |                                                            [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[16.646s] 
+[16.646s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[16.646s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[16.646s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[16.646s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[16.647s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[16.647s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[16.647s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.647s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.658s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.659s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.660s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.660s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.660s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.660s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[16.660s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[16.661s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[16.661s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[16.661s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[16.661s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[16.661s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[16.661s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.661s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.662s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.662s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.662s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.662s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.662s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.662s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[16.662s] /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘[01m[Kclass g2o::BaseBinaryEdge<7, g2o::Sim3, g2o::VertexSim3Expmap, g2o::VertexSim3Expmap>[m[K’:
+[16.662s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:99:27:[m[K   required from here
+[16.663s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[16.663s]    59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[16.663s]       |                                                                          [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[16.663s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[16.663s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[16.663s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[16.663s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[16.663s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[16.664s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[16.664s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.664s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.664s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.664s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.664s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.665s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.665s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.665s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[16.665s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[16.665s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[16.666s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[16.666s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[16.666s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[16.667s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[16.668s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.668s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.668s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.668s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.668s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.669s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.669s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.669s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[16.669s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[16.669s]    60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[16.670s]       |                                                                          [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[16.671s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[16.671s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[16.671s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[16.671s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[16.671s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[16.671s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[16.677s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.677s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.677s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.677s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.677s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.678s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.678s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.678s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[16.678s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[16.678s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[16.678s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[16.818s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[16.818s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[16.819s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[16.819s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.819s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.819s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.819s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.819s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.819s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.819s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.820s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[16.820s] /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘[01m[Kclass g2o::BaseBinaryEdge<2, Eigen::Matrix<double, 2, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSim3Expmap>[m[K’:
+[16.820s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:130:36:[m[K   required from here
+[16.820s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[16.820s]    59 | Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[16.820s]       |                                                            [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[16.820s] 
+[16.820s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[16.821s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[16.821s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[16.821s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[16.821s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[16.821s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[16.821s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.821s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.821s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.822s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.822s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.822s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.822s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.822s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[16.822s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[16.822s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[16.823s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[16.850s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[16.851s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[16.851s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[16.851s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.851s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.851s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.851s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.852s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.852s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.852s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.852s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[16.852s] /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘[01m[Kclass g2o::BaseBinaryEdge<2, Eigen::Matrix<double, 2, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSim3Expmap>[m[K’:
+[16.852s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:130:36:[m[K   required from here
+[16.852s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[16.853s]    59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[16.853s]       |                                                                          [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[16.856s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[16.856s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[16.856s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[16.857s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[16.857s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[16.857s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[16.857s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.857s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.857s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.857s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.857s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.858s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.858s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.858s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[16.858s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[16.858s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[16.858s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[16.868s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[16.868s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[16.869s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[16.869s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.869s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.869s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.869s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.870s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.870s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.870s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.870s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[16.870s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[16.870s]    60 | Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[16.871s]       |                                                            [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[16.871s] 
+[16.871s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[16.871s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[16.871s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[16.876s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[16.876s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[16.876s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[16.876s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.876s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.876s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.877s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.877s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.877s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.877s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.877s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[16.877s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[16.877s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[16.878s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[16.903s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[16.904s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26[m[K,
+[16.904s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33[m[K,
+[16.904s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.904s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.904s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.904s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.904s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.905s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.905s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.905s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[16.905s] [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[16.905s]    60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[16.905s]       |                                                                          [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[16.905s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[16.905s]                  from [01m[K/usr/include/eigen3/Eigen/LU:11[m[K,
+[16.906s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12[m[K,
+[16.906s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7[m[K,
+[16.906s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7[m[K,
+[16.906s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28[m[K,
+[16.906s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28[m[K,
+[16.906s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23[m[K,
+[16.906s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24[m[K,
+[16.907s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[16.907s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[16.907s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[16.907s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[16.907s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[16.907s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[16.907s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[16.907s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[19.807s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Atlas.h:26[m[K,
+[19.808s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:25[m[K,
+[19.808s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[19.808s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[19.808s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[19.808s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[19.808s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[19.808s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:[m[K In member function ‘[01m[Kvirtual bool ORB_SLAM3::Pinhole::matchAndtriangulate(const cv::KeyPoint&, const cv::KeyPoint&, ORB_SLAM3::GeometricCamera*, Sophus::SE3f&, Sophus::SE3f&, float, float, Eigen::Vector3f&)[m[K’:
+[19.809s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:83:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kkp1[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.809s]    83 |         bool matchAndtriangulate([01;35m[Kconst cv::KeyPoint& kp1[m[K, const cv::KeyPoint& kp2, GeometricCamera* pOther,
+[19.809s]       |                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[19.809s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:83:79:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kkp2[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.809s]    83 | matchAndtriangulate(const cv::KeyPoint& kp1, [01;35m[Kconst cv::KeyPoint& kp2[m[K, GeometricCamera* pOther,
+[19.809s]       |                                              [01;35m[K~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[19.810s] 
+[19.810s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:83:101:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KpOther[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.810s]    83 | e(const cv::KeyPoint& kp1, const cv::KeyPoint& kp2, [01;35m[KGeometricCamera* pOther[m[K,
+[19.810s]       |                                                     [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[19.810s] 
+[19.810s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:84:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KTcw1[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.810s]    84 |                                  [01;35m[KSophus::SE3f& Tcw1[m[K, Sophus::SE3f& Tcw2,
+[19.810s]       |                                  [01;35m[K~~~~~~~~~~~~~~^~~~[m[K
+[19.811s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:84:68:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KTcw2[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.811s]    84 |                                  Sophus::SE3f& Tcw1, [01;35m[KSophus::SE3f& Tcw2[m[K,
+[19.811s]       |                                                      [01;35m[K~~~~~~~~~~~~~~^~~~[m[K
+[19.811s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:85:46:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KsigmaLevel1[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.811s]    85 |                                  [01;35m[Kconst float sigmaLevel1[m[K, const float sigmaLevel2,
+[19.811s]       |                                  [01;35m[K~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[19.811s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:85:71:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KsigmaLevel2[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.811s]    85 |                             const float sigmaLevel1, [01;35m[Kconst float sigmaLevel2[m[K,
+[19.812s]       |                                                      [01;35m[K~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[19.812s] 
+[19.812s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:86:51:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kx3Dtriangulated[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.812s]    86 |                                  [01;35m[KEigen::Vector3f& x3Dtriangulated[m[K) { return false;}
+[19.813s]       |                                  [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[19.813s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Atlas.h:27[m[K,
+[19.813s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:25[m[K,
+[19.813s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[19.813s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[19.813s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[19.813s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[19.813s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[19.814s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:[m[K In constructor ‘[01m[KORB_SLAM3::KannalaBrandt8::KannalaBrandt8(std::vector<float>)[m[K’:
+[19.814s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:102:21:[m[K [01;35m[Kwarning: [m[K‘[01m[KORB_SLAM3::KannalaBrandt8::precision[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.814s]   102 |         const float [01;35m[Kprecision[m[K;
+[19.814s]       |                     [01;35m[K^~~~~~~~~[m[K
+[19.814s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:88:26:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kstd::vector<int> ORB_SLAM3::KannalaBrandt8::mvLappingArea[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.814s]    88 |         std::vector<int> [01;35m[KmvLappingArea[m[K;
+[19.814s]       |                          [01;35m[K^~~~~~~~~~~~~[m[K
+[19.815s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Atlas.h:27[m[K,
+[19.815s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:25[m[K,
+[19.815s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[19.815s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[19.818s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[19.818s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[19.818s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[19.819s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:47:9:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.819s]    47 |         [01;35m[KKannalaBrandt8[m[K(const std::vector<float> _vParameters) : GeometricCamera(_vParameters), precision(1e-6), mvLappingArea(2,0) ,tvr(nullptr) {
+[19.819s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[19.819s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Atlas.h:27[m[K,
+[19.819s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:25[m[K,
+[19.819s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[19.819s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[19.820s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[19.820s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[19.820s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/mono.cpp:7[m[K:
+[19.820s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:[m[K In constructor ‘[01m[KORB_SLAM3::KannalaBrandt8::KannalaBrandt8(std::vector<float>, float)[m[K’:
+[19.820s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:102:21:[m[K [01;35m[Kwarning: [m[K‘[01m[KORB_SLAM3::KannalaBrandt8::precision[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.820s]   102 |         const float [01;35m[Kprecision[m[K;
+[19.821s]       |                     [01;35m[K^~~~~~~~~[m[K
+[19.821s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:88:26:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kstd::vector<int> ORB_SLAM3::KannalaBrandt8::mvLappingArea[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.821s]    88 |         std::vector<int> [01;35m[KmvLappingArea[m[K;
+[19.821s]       |                          [01;35m[K^~~~~~~~~~~~~[m[K
+[19.821s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:53:9:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.821s]    53 |         [01;35m[KKannalaBrandt8[m[K(const std::vector<float> _vParameters, const float _precision) : GeometricCamera(_vParameters),
+[19.821s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[19.821s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:[m[K In constructor ‘[01m[KORB_SLAM3::KannalaBrandt8::KannalaBrandt8(ORB_SLAM3::KannalaBrandt8*)[m[K’:
+[19.821s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:102:21:[m[K [01;35m[Kwarning: [m[K‘[01m[KORB_SLAM3::KannalaBrandt8::precision[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.822s]   102 |         const float [01;35m[Kprecision[m[K;
+[19.822s]       |                     [01;35m[K^~~~~~~~~[m[K
+[19.822s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:88:26:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kstd::vector<int> ORB_SLAM3::KannalaBrandt8::mvLappingArea[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.822s]    88 |         std::vector<int> [01;35m[KmvLappingArea[m[K;
+[19.825s]       |                          [01;35m[K^~~~~~~~~~~~~[m[K
+[19.826s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:59:9:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.826s]    59 |         [01;35m[KKannalaBrandt8[m[K(KannalaBrandt8* pKannala) : GeometricCamera(pKannala->mvParameters), precision(pKannala->precision), mvLappingArea(2,0) ,tvr(nullptr) {
+[19.826s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[19.835s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Atlas.h:26[m[K,
+[19.835s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:25[m[K,
+[19.835s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[19.835s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[19.836s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[19.836s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[19.836s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[19.836s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:[m[K In member function ‘[01m[Kvirtual bool ORB_SLAM3::Pinhole::matchAndtriangulate(const cv::KeyPoint&, const cv::KeyPoint&, ORB_SLAM3::GeometricCamera*, Sophus::SE3f&, Sophus::SE3f&, float, float, Eigen::Vector3f&)[m[K’:
+[19.836s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:83:54:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kkp1[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.837s]    83 |         bool matchAndtriangulate([01;35m[Kconst cv::KeyPoint& kp1[m[K, const cv::KeyPoint& kp2, GeometricCamera* pOther,
+[19.837s]       |                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[19.837s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:83:79:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kkp2[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.837s]    83 |         bool matchAndtriangulate(const cv::KeyPoint& kp1, [01;35m[Kconst cv::KeyPoint& kp2[m[K, GeometricCamera* pOther,
+[19.837s]       |                                                           [01;35m[K~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[19.837s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:83:101:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KpOther[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.838s]    83 |         bool matchAndtriangulate(const cv::KeyPoint& kp1, const cv::KeyPoint& kp2, [01;35m[KGeometricCamera* pOther[m[K,
+[19.838s]       |                                                                                    [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[19.838s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:84:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KTcw1[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.838s]    84 |                                  [01;35m[KSophus::SE3f& Tcw1[m[K, Sophus::SE3f& Tcw2,
+[19.838s]       |                                  [01;35m[K~~~~~~~~~~~~~~^~~~[m[K
+[19.838s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:84:68:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KTcw2[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.839s]    84 |                                  Sophus::SE3f& Tcw1, [01;35m[KSophus::SE3f& Tcw2[m[K,
+[19.839s]       |                                                      [01;35m[K~~~~~~~~~~~~~~^~~~[m[K
+[19.839s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:85:46:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KsigmaLevel1[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.839s]    85 |                                  [01;35m[Kconst float sigmaLevel1[m[K, const float sigmaLevel2,
+[19.839s]       |                                  [01;35m[K~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[19.840s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:85:71:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KsigmaLevel2[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.840s]    85 |                                  const float sigmaLevel1, [01;35m[Kconst float sigmaLevel2[m[K,
+[19.840s]       |                                                           [01;35m[K~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[19.840s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:86:51:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kx3Dtriangulated[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[19.840s]    86 |                                  [01;35m[KEigen::Vector3f& x3Dtriangulated[m[K) { return false;}
+[19.840s]       |                                  [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[19.840s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Atlas.h:27[m[K,
+[19.840s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:25[m[K,
+[19.841s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[19.841s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[19.841s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[19.841s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[19.841s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[19.841s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:[m[K In constructor ‘[01m[KORB_SLAM3::KannalaBrandt8::KannalaBrandt8(std::vector<float>)[m[K’:
+[19.845s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:102:21:[m[K [01;35m[Kwarning: [m[K‘[01m[KORB_SLAM3::KannalaBrandt8::precision[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.845s]   102 |         const float [01;35m[Kprecision[m[K;
+[19.845s]       |                     [01;35m[K^~~~~~~~~[m[K
+[19.845s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:88:26:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kstd::vector<int> ORB_SLAM3::KannalaBrandt8::mvLappingArea[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.845s]    88 |         std::vector<int> [01;35m[KmvLappingArea[m[K;
+[19.846s]       |                          [01;35m[K^~~~~~~~~~~~~[m[K
+[19.846s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Atlas.h:27[m[K,
+[19.846s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:25[m[K,
+[19.846s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[19.846s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[19.846s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[19.846s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[19.846s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[19.847s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:47:9:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.847s]    47 |         [01;35m[KKannalaBrandt8[m[K(const std::vector<float> _vParameters) : GeometricCamera(_vParameters), precision(1e-6), mvLappingArea(2,0) ,tvr(nullptr) {
+[19.847s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[19.847s] In file included from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Atlas.h:27[m[K,
+[19.848s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:25[m[K,
+[19.848s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23[m[K,
+[19.848s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26[m[K,
+[19.848s]                  from [01m[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31[m[K,
+[19.848s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:15[m[K,
+[19.849s]                  from [01m[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1[m[K:
+[19.849s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:[m[K In constructor ‘[01m[KORB_SLAM3::KannalaBrandt8::KannalaBrandt8(std::vector<float>, float)[m[K’:
+[19.849s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:102:21:[m[K [01;35m[Kwarning: [m[K‘[01m[KORB_SLAM3::KannalaBrandt8::precision[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.849s]   102 |         const float [01;35m[Kprecision[m[K;
+[19.849s]       |                     [01;35m[K^~~~~~~~~[m[K
+[19.849s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:88:26:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kstd::vector<int> ORB_SLAM3::KannalaBrandt8::mvLappingArea[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.850s]    88 |         std::vector<int> [01;35m[KmvLappingArea[m[K;
+[19.850s]       |                          [01;35m[K^~~~~~~~~~~~~[m[K
+[19.850s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:53:9:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.850s]    53 |         [01;35m[KKannalaBrandt8[m[K(const std::vector<float> _vParameters, const float _precision) : GeometricCamera(_vParameters),
+[19.850s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[19.850s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:[m[K In constructor ‘[01m[KORB_SLAM3::KannalaBrandt8::KannalaBrandt8(ORB_SLAM3::KannalaBrandt8*)[m[K’:
+[19.852s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:102:21:[m[K [01;35m[Kwarning: [m[K‘[01m[KORB_SLAM3::KannalaBrandt8::precision[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.852s]   102 |         const float [01;35m[Kprecision[m[K;
+[19.853s]       |                     [01;35m[K^~~~~~~~~[m[K
+[19.853s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:88:26:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kstd::vector<int> ORB_SLAM3::KannalaBrandt8::mvLappingArea[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.853s]    88 |         std::vector<int> [01;35m[KmvLappingArea[m[K;
+[19.853s]       |                          [01;35m[K^~~~~~~~~~~~~[m[K
+[19.853s] [01m[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:59:9:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[19.853s]    59 |         [01;35m[KKannalaBrandt8[m[K(KannalaBrandt8* pKannala) : GeometricCamera(pKannala->mvParameters), precision(pKannala->precision), mvLappingArea(2,0) ,tvr(nullptr) {
+[19.853s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[48.485s] [100%] [32m[1mLinking CXX executable mono[0m
+[52.213s] [100%] Built target mono
+[52.257s] Invoked command in '/home/arya_fadhilah/asv_ws/build/orbslam3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arya_fadhilah/asv_ws/install/turtlebot3_teleop:/home/arya_fadhilah/asv_ws/install/turtlebot3_example:/home/arya_fadhilah/asv_ws/install/semantic_segmentation_node:/home/arya_fadhilah/asv_ws/install/py_pkg:/home/arya_fadhilah/asv_ws/install/nav2_gps_waypoint_follower_demo:/opt/ros/humble /usr/bin/cmake --build /home/arya_fadhilah/asv_ws/build/orbslam3 -- -j4 -l4
+[52.284s] Invoking command in '/home/arya_fadhilah/asv_ws/build/orbslam3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arya_fadhilah/asv_ws/install/turtlebot3_teleop:/home/arya_fadhilah/asv_ws/install/turtlebot3_example:/home/arya_fadhilah/asv_ws/install/semantic_segmentation_node:/home/arya_fadhilah/asv_ws/install/py_pkg:/home/arya_fadhilah/asv_ws/install/nav2_gps_waypoint_follower_demo:/opt/ros/humble /usr/bin/cmake --install /home/arya_fadhilah/asv_ws/build/orbslam3
+[52.310s] -- Install configuration: ""
+[52.318s] -- Installing: /home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/mono
+[52.331s] -- Set runtime path of "/home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/mono" to ""
+[52.334s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/rgbd
+[52.340s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/stereo
+[52.343s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/stereo-inertial
+[52.343s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/ament_index/resource_index/package_run_dependencies/orbslam3
+[52.344s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/ament_index/resource_index/parent_prefix_path/orbslam3
+[52.344s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/environment/ament_prefix_path.sh
+[52.345s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/environment/ament_prefix_path.dsv
+[52.345s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/environment/path.sh
+[52.345s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/environment/path.dsv
+[52.345s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/local_setup.bash
+[52.345s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/local_setup.sh
+[52.345s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/local_setup.zsh
+[52.346s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/local_setup.dsv
+[52.346s] -- Installing: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/package.dsv
+[52.349s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/ament_index/resource_index/packages/orbslam3
+[52.349s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/cmake/orbslam3Config.cmake
+[52.350s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/cmake/orbslam3Config-version.cmake
+[52.350s] -- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/package.xml
+[52.358s] Invoked command in '/home/arya_fadhilah/asv_ws/build/orbslam3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arya_fadhilah/asv_ws/install/turtlebot3_teleop:/home/arya_fadhilah/asv_ws/install/turtlebot3_example:/home/arya_fadhilah/asv_ws/install/semantic_segmentation_node:/home/arya_fadhilah/asv_ws/install/py_pkg:/home/arya_fadhilah/asv_ws/install/nav2_gps_waypoint_follower_demo:/opt/ros/humble /usr/bin/cmake --install /home/arya_fadhilah/asv_ws/build/orbslam3

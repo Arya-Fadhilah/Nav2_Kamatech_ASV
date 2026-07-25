@@ -1,0 +1,242 @@
+[0.000000] (-) TimerEvent: {}
+[0.003462] (-) JobUnselected: {'identifier': 'dynamixel_sdk'}
+[0.004116] (-) JobUnselected: {'identifier': 'dynamixel_sdk_custom_interfaces'}
+[0.004566] (-) JobUnselected: {'identifier': 'dynamixel_sdk_examples'}
+[0.005262] (-) JobUnselected: {'identifier': 'nav2_costmap_filters_demo'}
+[0.005670] (-) JobUnselected: {'identifier': 'nav2_gps_waypoint_follower_demo'}
+[0.006355] (-) JobUnselected: {'identifier': 'nav2_gradient_costmap_plugin'}
+[0.007940] (-) JobUnselected: {'identifier': 'nav2_lidar_ground_segmentation_demo'}
+[0.008287] (-) JobUnselected: {'identifier': 'nav2_minimal_tb3_sim'}
+[0.008483] (-) JobUnselected: {'identifier': 'nav2_minimal_tb4_description'}
+[0.008674] (-) JobUnselected: {'identifier': 'nav2_minimal_tb4_sim'}
+[0.008859] (-) JobUnselected: {'identifier': 'nav2_pure_pursuit_controller'}
+[0.009113] (-) JobUnselected: {'identifier': 'nav2_sms_behavior'}
+[0.009210] (-) JobUnselected: {'identifier': 'nav2_straightline_planner'}
+[0.009313] (-) JobUnselected: {'identifier': 'py_pkg'}
+[0.009528] (-) JobUnselected: {'identifier': 'sam_bot_description'}
+[0.009669] (-) JobUnselected: {'identifier': 'semantic_segmentation_node'}
+[0.009799] (-) JobUnselected: {'identifier': 'semantic_segmentation_sim'}
+[0.010638] (-) JobUnselected: {'identifier': 'turtlebot3'}
+[0.012765] (-) JobUnselected: {'identifier': 'turtlebot3_bringup'}
+[0.014389] (-) JobUnselected: {'identifier': 'turtlebot3_cartographer'}
+[0.015394] (-) JobUnselected: {'identifier': 'turtlebot3_description'}
+[0.015697] (-) JobUnselected: {'identifier': 'turtlebot3_example'}
+[0.015821] (-) JobUnselected: {'identifier': 'turtlebot3_msgs'}
+[0.015940] (-) JobUnselected: {'identifier': 'turtlebot3_navigation2'}
+[0.016203] (-) JobUnselected: {'identifier': 'turtlebot3_node'}
+[0.016408] (-) JobUnselected: {'identifier': 'turtlebot3_teleop'}
+[0.016617] (orbslam3) JobQueued: {'identifier': 'orbslam3', 'dependencies': OrderedDict()}
+[0.016925] (orbslam3) JobStarted: {'identifier': 'orbslam3'}
+[0.093654] (orbslam3) JobProgress: {'identifier': 'orbslam3', 'progress': 'cmake'}
+[0.097475] (orbslam3) JobProgress: {'identifier': 'orbslam3', 'progress': 'build'}
+[0.097731] (-) TimerEvent: {}
+[0.099806] (orbslam3) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/arya_fadhilah/asv_ws/build/orbslam3', '--', '-j4', '-l4'], 'cwd': '/home/arya_fadhilah/asv_ws/build/orbslam3', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb4_description/share/'), ('USER', 'arya_fadhilah'), ('GIT_ASKPASS', '/home/arya_fadhilah/.vscode-server/bin/384ff7382de624fb94dbaf6da11977bba1ecd427/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/arya_fadhilah/asv_ws/install/turtlebot3_msgs/lib:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/arya_fadhilah/ORB_SLAM3/lib:/home/arya_fadhilah/ORB_SLAM3/lib:/home/arya_fadhilah/ORB_SLAM3/lib:/home/arya_fadhilah/ORB_SLAM3/lib'), ('HOME', '/home/arya_fadhilah'), ('OLDPWD', '/home/arya_fadhilah/asv_ws'), ('TERM_PROGRAM_VERSION', '1.94.2'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-0793d525-20a7-478d-88fe-138a8fad5d70.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/arya_fadhilah/.vscode-server/bin/384ff7382de624fb94dbaf6da11977bba1ecd427/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/arya_fadhilah/.vscode-server/bin/384ff7382de624fb94dbaf6da11977bba1ecd427/node'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/arya_fadhilah/asv_ws/install:/home/arya_fadhilah/colcon_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'arya_fadhilah'), ('NAME', 'AryaFadhilah'), ('WSL_INTEROP', '/run/WSL/566_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_SSE_PORT', '53078'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/arya_fadhilah/.pixi/bin:/home/arya_fadhilah/.vscode-server/bin/384ff7382de624fb94dbaf6da11977bba1ecd427/bin/remote-cli:/home/arya_fadhilah/.local/bin:/home/arya_fadhilah/.pixi/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python313/Scripts/:/mnt/c/Python313/:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/Common Files/Autodesk Shared/Advance/:/mnt/c/Program Files (x86)/Common Files/Autodesk Shared/Advance/:/mnt/c/Program Files/MySQL/MySQL Server 8.0/bin/:/mnt/c/Program Files/nodejs/:/mnt/c/Users/User/AppData/Roaming/npm:/mnt/d/Bitvise SSH Client:/mnt/c/Program Files/usbipd-win/:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Users/User/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/User/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/User/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/User/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/User/Infineon/LauncherService:/mnt/c/Users/User/AppData/Local/Programs/Microsoft VS Code/bin:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-631bd5ac0a.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/arya_fadhilah/asv_ws/install/turtlebot3:/home/arya_fadhilah/asv_ws/install/turtlebot3_teleop:/home/arya_fadhilah/asv_ws/install/turtlebot3_bringup:/home/arya_fadhilah/asv_ws/install/turtlebot3_node:/home/arya_fadhilah/asv_ws/install/turtlebot3_navigation2:/home/arya_fadhilah/asv_ws/install/turtlebot3_example:/home/arya_fadhilah/asv_ws/install/turtlebot3_msgs:/home/arya_fadhilah/asv_ws/install/turtlebot3_description:/home/arya_fadhilah/asv_ws/install/turtlebot3_cartographer:/home/arya_fadhilah/asv_ws/install/semantic_segmentation_node:/home/arya_fadhilah/asv_ws/install/sam_bot_description:/home/arya_fadhilah/asv_ws/install/py_pkg:/home/arya_fadhilah/asv_ws/install/orbslam3:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb4_sim:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb4_description:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb3_sim:/home/arya_fadhilah/asv_ws/install/nav2_lidar_ground_segmentation_demo:/home/arya_fadhilah/asv_ws/install/nav2_gps_waypoint_follower_demo:/home/arya_fadhilah/asv_ws/install/nav2_costmap_filters_demo:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_examples:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_custom_interfaces:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk:/home/arya_fadhilah/colcon_ws/install/orbslam3:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/arya_fadhilah/asv_ws/build/orbslam3'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/arya_fadhilah/asv_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/arya_fadhilah/asv_ws/build/turtlebot3_example:/home/arya_fadhilah/asv_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/arya_fadhilah/asv_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/arya_fadhilah/asv_ws/install/semantic_segmentation_node/lib/python3.10/site-packages:/home/arya_fadhilah/asv_ws/build/py_pkg:/home/arya_fadhilah/asv_ws/install/py_pkg/lib/python3.10/site-packages:/home/arya_fadhilah/asv_ws/install/nav2_gps_waypoint_follower_demo/lib/python3.10/site-packages:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/arya_fadhilah/asv_ws/install/turtlebot3:/home/arya_fadhilah/asv_ws/install/turtlebot3_bringup:/home/arya_fadhilah/asv_ws/install/turtlebot3_node:/home/arya_fadhilah/asv_ws/install/turtlebot3_navigation2:/home/arya_fadhilah/asv_ws/install/turtlebot3_msgs:/home/arya_fadhilah/asv_ws/install/turtlebot3_description:/home/arya_fadhilah/asv_ws/install/turtlebot3_cartographer:/home/arya_fadhilah/asv_ws/install/sam_bot_description:/home/arya_fadhilah/asv_ws/install/orbslam3:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb4_sim:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb4_description:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb3_sim:/home/arya_fadhilah/asv_ws/install/nav2_lidar_ground_segmentation_demo:/home/arya_fadhilah/asv_ws/install/nav2_costmap_filters_demo:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_examples:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_custom_interfaces:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk:/home/arya_fadhilah/colcon_ws/install/orbslam3:/home/arya_fadhilah/asv_ws/install/turtlebot3_teleop:/home/arya_fadhilah/asv_ws/install/turtlebot3_example:/home/arya_fadhilah/asv_ws/install/semantic_segmentation_node:/home/arya_fadhilah/asv_ws/install/py_pkg:/home/arya_fadhilah/asv_ws/install/nav2_gps_waypoint_follower_demo:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[0.197956] (-) TimerEvent: {}
+[0.298658] (-) TimerEvent: {}
+[0.310152] (orbslam3) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.398804] (-) TimerEvent: {}
+[0.499350] (-) TimerEvent: {}
+[0.600021] (-) TimerEvent: {}
+[0.700628] (-) TimerEvent: {}
+[0.791654] (orbslam3) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.800840] (-) TimerEvent: {}
+[0.901574] (-) TimerEvent: {}
+[1.002451] (-) TimerEvent: {}
+[1.103433] (-) TimerEvent: {}
+[1.205123] (-) TimerEvent: {}
+[1.306863] (-) TimerEvent: {}
+[1.408361] (-) TimerEvent: {}
+[1.509466] (-) TimerEvent: {}
+[1.610637] (-) TimerEvent: {}
+[1.651566] (orbslam3) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.677505] (orbslam3) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.710910] (-) TimerEvent: {}
+[1.757231] (orbslam3) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.811240] (-) TimerEvent: {}
+[1.874652] (orbslam3) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.911569] (-) TimerEvent: {}
+[2.012548] (-) TimerEvent: {}
+[2.058619] (orbslam3) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.112765] (-) TimerEvent: {}
+[2.213613] (-) TimerEvent: {}
+[2.238911] (orbslam3) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[2.253429] (orbslam3) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.313864] (-) TimerEvent: {}
+[2.414785] (-) TimerEvent: {}
+[2.515502] (-) TimerEvent: {}
+[2.616185] (-) TimerEvent: {}
+[2.716869] (-) TimerEvent: {}
+[2.817620] (-) TimerEvent: {}
+[2.918446] (-) TimerEvent: {}
+[3.019264] (-) TimerEvent: {}
+[3.120038] (-) TimerEvent: {}
+[3.220817] (-) TimerEvent: {}
+[3.321573] (-) TimerEvent: {}
+[3.422302] (-) TimerEvent: {}
+[3.523012] (-) TimerEvent: {}
+[3.623835] (-) TimerEvent: {}
+[3.724579] (-) TimerEvent: {}
+[3.825314] (-) TimerEvent: {}
+[3.925991] (-) TimerEvent: {}
+[4.026927] (-) TimerEvent: {}
+[4.127611] (-) TimerEvent: {}
+[4.228622] (-) TimerEvent: {}
+[4.329437] (-) TimerEvent: {}
+[4.430212] (-) TimerEvent: {}
+[4.531093] (-) TimerEvent: {}
+[4.632011] (-) TimerEvent: {}
+[4.732855] (-) TimerEvent: {}
+[4.833796] (-) TimerEvent: {}
+[4.934831] (-) TimerEvent: {}
+[5.035597] (-) TimerEvent: {}
+[5.136403] (-) TimerEvent: {}
+[5.237063] (-) TimerEvent: {}
+[5.337938] (-) TimerEvent: {}
+[5.438791] (-) TimerEvent: {}
+[5.539602] (-) TimerEvent: {}
+[5.640617] (-) TimerEvent: {}
+[5.741361] (-) TimerEvent: {}
+[5.841968] (-) TimerEvent: {}
+[5.942910] (-) TimerEvent: {}
+[6.043727] (-) TimerEvent: {}
+[6.144594] (-) TimerEvent: {}
+[6.245328] (-) TimerEvent: {}
+[6.345869] (-) TimerEvent: {}
+[6.446633] (-) TimerEvent: {}
+[6.547386] (-) TimerEvent: {}
+[6.648093] (-) TimerEvent: {}
+[6.748837] (-) TimerEvent: {}
+[6.849586] (-) TimerEvent: {}
+[6.950544] (-) TimerEvent: {}
+[7.051263] (-) TimerEvent: {}
+[7.152198] (-) TimerEvent: {}
+[7.253025] (-) TimerEvent: {}
+[7.353897] (-) TimerEvent: {}
+[7.454677] (-) TimerEvent: {}
+[7.555349] (-) TimerEvent: {}
+[7.656175] (-) TimerEvent: {}
+[7.757167] (-) TimerEvent: {}
+[7.857987] (-) TimerEvent: {}
+[7.959084] (-) TimerEvent: {}
+[8.059869] (-) TimerEvent: {}
+[8.160640] (-) TimerEvent: {}
+[8.261474] (-) TimerEvent: {}
+[8.362301] (-) TimerEvent: {}
+[8.463022] (-) TimerEvent: {}
+[8.563850] (-) TimerEvent: {}
+[8.664626] (-) TimerEvent: {}
+[8.765523] (-) TimerEvent: {}
+[8.866451] (-) TimerEvent: {}
+[8.967188] (-) TimerEvent: {}
+[9.068068] (-) TimerEvent: {}
+[9.168783] (-) TimerEvent: {}
+[9.269598] (-) TimerEvent: {}
+[9.371005] (-) TimerEvent: {}
+[9.471927] (-) TimerEvent: {}
+[9.572607] (-) TimerEvent: {}
+[9.673347] (-) TimerEvent: {}
+[9.774165] (-) TimerEvent: {}
+[9.874900] (-) TimerEvent: {}
+[9.975845] (-) TimerEvent: {}
+[10.076604] (-) TimerEvent: {}
+[10.177416] (-) TimerEvent: {}
+[10.278294] (-) TimerEvent: {}
+[10.379096] (-) TimerEvent: {}
+[10.480245] (-) TimerEvent: {}
+[10.581298] (-) TimerEvent: {}
+[10.682190] (-) TimerEvent: {}
+[10.782983] (-) TimerEvent: {}
+[10.883832] (-) TimerEvent: {}
+[10.984899] (-) TimerEvent: {}
+[11.085718] (-) TimerEvent: {}
+[11.186537] (-) TimerEvent: {}
+[11.287317] (-) TimerEvent: {}
+[11.388193] (-) TimerEvent: {}
+[11.488927] (-) TimerEvent: {}
+[11.589816] (-) TimerEvent: {}
+[11.690894] (-) TimerEvent: {}
+[11.791632] (-) TimerEvent: {}
+[11.892530] (-) TimerEvent: {}
+[11.993388] (-) TimerEvent: {}
+[12.094412] (-) TimerEvent: {}
+[12.195261] (-) TimerEvent: {}
+[12.296063] (-) TimerEvent: {}
+[12.397024] (-) TimerEvent: {}
+[12.497932] (-) TimerEvent: {}
+[12.598971] (-) TimerEvent: {}
+[12.699924] (-) TimerEvent: {}
+[12.800725] (-) TimerEvent: {}
+[12.901535] (-) TimerEvent: {}
+[13.002411] (-) TimerEvent: {}
+[13.103197] (-) TimerEvent: {}
+[13.204208] (-) TimerEvent: {}
+[13.305265] (-) TimerEvent: {}
+[13.406163] (-) TimerEvent: {}
+[13.506955] (-) TimerEvent: {}
+[13.607748] (-) TimerEvent: {}
+[13.708661] (-) TimerEvent: {}
+[13.809497] (-) TimerEvent: {}
+[13.910329] (-) TimerEvent: {}
+[14.011169] (-) TimerEvent: {}
+[14.111989] (-) TimerEvent: {}
+[14.212716] (-) TimerEvent: {}
+[14.313566] (-) TimerEvent: {}
+[14.414425] (-) TimerEvent: {}
+[14.515425] (-) TimerEvent: {}
+[14.616242] (-) TimerEvent: {}
+[14.717086] (-) TimerEvent: {}
+[14.787949] (orbslam3) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[14.817227] (-) TimerEvent: {}
+[14.918466] (-) TimerEvent: {}
+[15.019568] (-) TimerEvent: {}
+[15.120809] (-) TimerEvent: {}
+[15.222128] (-) TimerEvent: {}
+[15.323547] (-) TimerEvent: {}
+[15.415990] (orbslam3) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[15.423763] (-) TimerEvent: {}
+[15.524880] (-) TimerEvent: {}
+[15.626220] (-) TimerEvent: {}
+[15.715217] (orbslam3) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[15.726411] (-) TimerEvent: {}
+[15.811169] (orbslam3) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[15.826511] (-) TimerEvent: {}
+[15.876869] (orbslam3) StdoutLine: {'line': b'-- Found message_filters: 4.3.18 (/opt/ros/humble/share/message_filters/cmake)\n'}
+[15.926746] (-) TimerEvent: {}
+[16.027557] (-) TimerEvent: {}
+[16.128462] (-) TimerEvent: {}
+[16.229244] (-) TimerEvent: {}
+[16.329927] (-) TimerEvent: {}
+[16.430698] (-) TimerEvent: {}
+[16.436678] (orbslam3) StdoutLine: {'line': b'-- Configuring done\n'}
+[16.454071] (orbslam3) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:44 (add_executable):\n'}
+[16.454547] (orbslam3) StderrLine: {'line': b'  Cannot find source file:\n'}
+[16.455008] (orbslam3) StderrLine: {'line': b'\n'}
+[16.455394] (orbslam3) StderrLine: {'line': b'    src/monocular/kitti_file_debug.cpp\n'}
+[16.455612] (orbslam3) StderrLine: {'line': b'\n'}
+[16.455851] (orbslam3) StderrLine: {'line': b'  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm .h\n'}
+[16.456088] (orbslam3) StderrLine: {'line': b'  .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90 .f95 .f03 .hip .ispc\n'}
+[16.456361] (orbslam3) StderrLine: {'line': b'\n'}
+[16.456544] (orbslam3) StderrLine: {'line': b'\x1b[0m\n'}
+[16.456717] (orbslam3) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:56 (add_executable):\n'}
+[16.456942] (orbslam3) StderrLine: {'line': b'  Cannot find source file:\n'}
+[16.457119] (orbslam3) StderrLine: {'line': b'\n'}
+[16.457289] (orbslam3) StderrLine: {'line': b'    src/monocular-inertial/mono_inertial_file_debug.cpp\n'}
+[16.457459] (orbslam3) StderrLine: {'line': b'\n'}
+[16.457630] (orbslam3) StderrLine: {'line': b'  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm .h\n'}
+[16.457823] (orbslam3) StderrLine: {'line': b'  .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90 .f95 .f03 .hip .ispc\n'}
+[16.458110] (orbslam3) StderrLine: {'line': b'\n'}
+[16.458301] (orbslam3) StderrLine: {'line': b'\x1b[0m\n'}
+[16.468892] (orbslam3) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:44 (add_executable):\n'}
+[16.469326] (orbslam3) StderrLine: {'line': b'  No SOURCES given to target: kitti_file_debug\n'}
+[16.469798] (orbslam3) StderrLine: {'line': b'\n'}
+[16.470045] (orbslam3) StderrLine: {'line': b'\x1b[0m\n'}
+[16.470271] (orbslam3) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:56 (add_executable):\n'}
+[16.470474] (orbslam3) StderrLine: {'line': b'  No SOURCES given to target: mono_inertial_file_debug\n'}
+[16.470647] (orbslam3) StderrLine: {'line': b'\n'}
+[16.470824] (orbslam3) StderrLine: {'line': b'\x1b[0m\n'}
+[16.470998] (orbslam3) StderrLine: {'line': b'\x1b[0mCMake Generate step failed.  Build files cannot be regenerated correctly.\x1b[0m\n'}
+[16.488305] (orbslam3) StderrLine: {'line': b'gmake: *** [Makefile:498: cmake_check_build_system] Error 1\n'}
+[16.494639] (orbslam3) CommandEnded: {'returncode': 2}
+[16.530809] (-) TimerEvent: {}
+[16.544530] (orbslam3) JobEnded: {'identifier': 'orbslam3', 'rc': 2}
+[16.556410] (-) EventReactorShutdown: {}

@@ -1,0 +1,16 @@
+README.md
+package.xml
+setup.cfg
+setup.py
+../../../../build/semantic_segmentation_node/semantic_segmentation_node.egg-info/PKG-INFO
+../../../../build/semantic_segmentation_node/semantic_segmentation_node.egg-info/SOURCES.txt
+../../../../build/semantic_segmentation_node/semantic_segmentation_node.egg-info/dependency_links.txt
+../../../../build/semantic_segmentation_node/semantic_segmentation_node.egg-info/entry_points.txt
+../../../../build/semantic_segmentation_node/semantic_segmentation_node.egg-info/requires.txt
+../../../../build/semantic_segmentation_node/semantic_segmentation_node.egg-info/top_level.txt
+../../../../build/semantic_segmentation_node/semantic_segmentation_node.egg-info/zip-safe
+config/ontology.yaml
+models/model.onnx
+resource/semantic_segmentation_node
+semantic_segmentation_node/__init__.py
+semantic_segmentation_node/segmentation_node.py

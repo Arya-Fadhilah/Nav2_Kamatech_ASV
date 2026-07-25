@@ -1,0 +1,62 @@
+[35m[1mConsolidate compiler generated dependencies of target mono_inertial_file_debug[0m
+[35m[1mConsolidate compiler generated dependencies of target kitti_file_debug[0m
+[35m[1mConsolidate compiler generated dependencies of target mono_inertial[0m
+[35m[1mConsolidate compiler generated dependencies of target mono[0m
+[  4%] [32mBuilding CXX object CMakeFiles/kitti_file_debug.dir/src/mono_kitti/kitti_file_debug.cpp.o[0m
+[  9%] [32mBuilding CXX object CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_euroc_tum/mono_inertial_file_debug.cpp.o[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/mono_inertial.dir/src/monocular-inertial/mono_inertial.cpp.o[0m
+[ 19%] [32mBuilding CXX object CMakeFiles/mono.dir/src/monocular/mono.cpp.o[0m
+[ 23%] [32mBuilding CXX object CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_euroc_tum/mono-inertial-file-slam-node.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/kitti_file_debug.dir/src/mono_kitti/kitti-file-slam-node.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/mono.dir/src/monocular/monocular-slam-node.cpp.o[0m
+[ 38%] [32mBuilding CXX object CMakeFiles/mono_inertial.dir/src/monocular-inertial/monocular-inertial-node.cpp.o[0m
+[ 42%] [32m[1mLinking CXX executable kitti_file_debug[0m
+[ 47%] [32m[1mLinking CXX executable mono_inertial_file_debug[0m
+[ 47%] Built target kitti_file_debug
+[ 47%] Built target mono_inertial_file_debug
+[ 52%] [32m[1mLinking CXX executable mono[0m
+[ 52%] Built target mono
+[ 57%] [32m[1mLinking CXX executable mono_inertial[0m
+[ 57%] Built target mono_inertial
+[ 61%] [32mBuilding CXX object CMakeFiles/stereo-inertial.dir/src/stereo-inertial/stereo-inertial.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/stereo-inertial.dir/src/stereo-inertial/stereo-inertial-node.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/stereo.dir/src/stereo/stereo.cpp.o[0m
+[ 76%] [32mBuilding CXX object CMakeFiles/stereo.dir/src/stereo/stereo-slam-node.cpp.o[0m
+[ 80%] [32m[1mLinking CXX executable stereo-inertial[0m
+[ 80%] Built target stereo-inertial
+[ 85%] [32mBuilding CXX object CMakeFiles/rgbd.dir/src/rgbd/rgbd.cpp.o[0m
+[ 90%] [32mBuilding CXX object CMakeFiles/rgbd.dir/src/rgbd/rgbd-slam-node.cpp.o[0m
+[ 95%] [32m[1mLinking CXX executable stereo[0m
+[ 95%] Built target stereo
+[100%] [32m[1mLinking CXX executable rgbd[0m
+[100%] Built target rgbd
+-- Install configuration: ""
+-- Installing: /home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/mono
+-- Set runtime path of "/home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/mono" to ""
+-- Installing: /home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/rgbd
+-- Set runtime path of "/home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/rgbd" to ""
+-- Installing: /home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/stereo
+-- Set runtime path of "/home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/stereo" to ""
+-- Installing: /home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/stereo-inertial
+-- Set runtime path of "/home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/stereo-inertial" to ""
+-- Installing: /home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/kitti_file_debug
+-- Set runtime path of "/home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/kitti_file_debug" to ""
+-- Installing: /home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/mono_inertial
+-- Set runtime path of "/home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/mono_inertial" to ""
+-- Installing: /home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/mono_inertial_file_debug
+-- Set runtime path of "/home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/mono_inertial_file_debug" to ""
+-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/ament_index/resource_index/package_run_dependencies/orbslam3
+-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/ament_index/resource_index/parent_prefix_path/orbslam3
+-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/environment/ament_prefix_path.sh
+-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/environment/path.sh
+-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/environment/path.dsv
+-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/local_setup.bash
+-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/local_setup.sh
+-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/local_setup.zsh
+-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/local_setup.dsv
+-- Installing: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/package.dsv
+-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/ament_index/resource_index/packages/orbslam3
+-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/cmake/orbslam3Config.cmake
+-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/cmake/orbslam3Config-version.cmake
+-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/package.xml

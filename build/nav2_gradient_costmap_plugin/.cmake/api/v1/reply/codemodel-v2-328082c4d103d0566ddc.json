@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-29c33c3850ea2e6f469b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "nav2_gradient_costmap_plugin",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "nav2_gradient_costmap_plugin_core::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-nav2_gradient_costmap_plugin_core-f8133d8b3b88f21ad79f.json",
+					"name" : "nav2_gradient_costmap_plugin_core",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "nav2_gradient_costmap_plugin_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-nav2_gradient_costmap_plugin_uninstall-f337b6c9c4ecefebcf18.json",
+					"name" : "nav2_gradient_costmap_plugin_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-a7a5105272b8cd30ca1f.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/arya_fadhilah/asv_ws/build/nav2_gradient_costmap_plugin",
+		"source" : "/home/arya_fadhilah/asv_ws/src/navigation2_tutorials/nav2_gradient_costmap_plugin"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

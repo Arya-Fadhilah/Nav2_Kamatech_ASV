@@ -1,0 +1,3 @@
+[console_scripts]
+segmentation_node = semantic_segmentation_node.segmentation_node:main
+

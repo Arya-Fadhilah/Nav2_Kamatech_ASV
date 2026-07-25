@@ -1,0 +1,1080 @@
+[0.000000] (-) TimerEvent: {}
+[0.000934] (-) JobUnselected: {'identifier': 'dynamixel_sdk'}
+[0.001612] (-) JobUnselected: {'identifier': 'dynamixel_sdk_custom_interfaces'}
+[0.001686] (-) JobUnselected: {'identifier': 'dynamixel_sdk_examples'}
+[0.001755] (-) JobUnselected: {'identifier': 'nav2_costmap_filters_demo'}
+[0.001812] (-) JobUnselected: {'identifier': 'nav2_gps_waypoint_follower_demo'}
+[0.001868] (-) JobUnselected: {'identifier': 'nav2_gradient_costmap_plugin'}
+[0.001924] (-) JobUnselected: {'identifier': 'nav2_lidar_ground_segmentation_demo'}
+[0.001978] (-) JobUnselected: {'identifier': 'nav2_minimal_tb3_sim'}
+[0.002033] (-) JobUnselected: {'identifier': 'nav2_minimal_tb4_description'}
+[0.002087] (-) JobUnselected: {'identifier': 'nav2_minimal_tb4_sim'}
+[0.002140] (-) JobUnselected: {'identifier': 'nav2_pure_pursuit_controller'}
+[0.002194] (-) JobUnselected: {'identifier': 'nav2_sms_behavior'}
+[0.002249] (-) JobUnselected: {'identifier': 'nav2_straightline_planner'}
+[0.002303] (-) JobUnselected: {'identifier': 'py_pkg'}
+[0.002357] (-) JobUnselected: {'identifier': 'sam_bot_description'}
+[0.002411] (-) JobUnselected: {'identifier': 'semantic_segmentation_node'}
+[0.002462] (-) JobUnselected: {'identifier': 'semantic_segmentation_sim'}
+[0.002517] (-) JobUnselected: {'identifier': 'turtlebot3'}
+[0.002576] (-) JobUnselected: {'identifier': 'turtlebot3_bringup'}
+[0.002649] (-) JobUnselected: {'identifier': 'turtlebot3_cartographer'}
+[0.002986] (-) JobUnselected: {'identifier': 'turtlebot3_description'}
+[0.003046] (-) JobUnselected: {'identifier': 'turtlebot3_example'}
+[0.003097] (-) JobUnselected: {'identifier': 'turtlebot3_msgs'}
+[0.003149] (-) JobUnselected: {'identifier': 'turtlebot3_navigation2'}
+[0.003204] (-) JobUnselected: {'identifier': 'turtlebot3_node'}
+[0.003258] (-) JobUnselected: {'identifier': 'turtlebot3_teleop'}
+[0.003316] (orbslam3) JobQueued: {'identifier': 'orbslam3', 'dependencies': OrderedDict()}
+[0.003422] (orbslam3) JobStarted: {'identifier': 'orbslam3'}
+[0.037438] (orbslam3) JobProgress: {'identifier': 'orbslam3', 'progress': 'cmake'}
+[0.040496] (orbslam3) JobProgress: {'identifier': 'orbslam3', 'progress': 'build'}
+[0.041725] (orbslam3) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/arya_fadhilah/asv_ws/build/orbslam3', '--', '-j4', '-l4'], 'cwd': '/home/arya_fadhilah/asv_ws/build/orbslam3', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb4_description/share/'), ('USER', 'arya_fadhilah'), ('GIT_ASKPASS', '/home/arya_fadhilah/.vscode-server/bin/384ff7382de624fb94dbaf6da11977bba1ecd427/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/arya_fadhilah/asv_ws/install/turtlebot3_msgs/lib:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/arya_fadhilah/ORB_SLAM3/lib:/home/arya_fadhilah/ORB_SLAM3/lib'), ('HOME', '/home/arya_fadhilah'), ('OLDPWD', '/home/arya_fadhilah/asv_ws/hasil'), ('TERM_PROGRAM_VERSION', '1.94.2'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-56b765b8-1343-4cc1-9485-fa7b197dfe94.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/arya_fadhilah/.vscode-server/bin/384ff7382de624fb94dbaf6da11977bba1ecd427/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/arya_fadhilah/.vscode-server/bin/384ff7382de624fb94dbaf6da11977bba1ecd427/node'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/arya_fadhilah/colcon_ws/install:/home/arya_fadhilah/asv_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'arya_fadhilah'), ('NAME', 'AryaFadhilah'), ('WSL_INTEROP', '/run/WSL/566_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_SSE_PORT', '57909'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/arya_fadhilah/.pixi/bin:/home/arya_fadhilah/.vscode-server/bin/384ff7382de624fb94dbaf6da11977bba1ecd427/bin/remote-cli:/home/arya_fadhilah/.local/bin:/home/arya_fadhilah/.pixi/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python313/Scripts/:/mnt/c/Python313/:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/Common Files/Autodesk Shared/Advance/:/mnt/c/Program Files (x86)/Common Files/Autodesk Shared/Advance/:/mnt/c/Program Files/MySQL/MySQL Server 8.0/bin/:/mnt/c/Program Files/nodejs/:/mnt/c/Users/User/AppData/Roaming/npm:/mnt/d/Bitvise SSH Client:/mnt/c/Program Files/usbipd-win/:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Users/User/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/User/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/User/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/User/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/User/Infineon/LauncherService:/mnt/c/Users/User/AppData/Local/Programs/Microsoft VS Code/bin:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-631bd5ac0a.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/arya_fadhilah/asv_ws/install/turtlebot3:/home/arya_fadhilah/asv_ws/install/turtlebot3_teleop:/home/arya_fadhilah/asv_ws/install/turtlebot3_bringup:/home/arya_fadhilah/asv_ws/install/turtlebot3_node:/home/arya_fadhilah/asv_ws/install/turtlebot3_navigation2:/home/arya_fadhilah/asv_ws/install/turtlebot3_example:/home/arya_fadhilah/asv_ws/install/turtlebot3_msgs:/home/arya_fadhilah/asv_ws/install/turtlebot3_description:/home/arya_fadhilah/asv_ws/install/turtlebot3_cartographer:/home/arya_fadhilah/asv_ws/install/semantic_segmentation_node:/home/arya_fadhilah/asv_ws/install/sam_bot_description:/home/arya_fadhilah/asv_ws/install/py_pkg:/home/arya_fadhilah/asv_ws/install/orbslam3:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb4_sim:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb4_description:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb3_sim:/home/arya_fadhilah/asv_ws/install/nav2_lidar_ground_segmentation_demo:/home/arya_fadhilah/asv_ws/install/nav2_gps_waypoint_follower_demo:/home/arya_fadhilah/asv_ws/install/nav2_costmap_filters_demo:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_examples:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_custom_interfaces:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk:/home/arya_fadhilah/colcon_ws/install/orbslam3:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/arya_fadhilah/asv_ws/build/orbslam3'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/arya_fadhilah/asv_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/arya_fadhilah/asv_ws/build/turtlebot3_example:/home/arya_fadhilah/asv_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/arya_fadhilah/asv_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/arya_fadhilah/asv_ws/install/semantic_segmentation_node/lib/python3.10/site-packages:/home/arya_fadhilah/asv_ws/build/py_pkg:/home/arya_fadhilah/asv_ws/install/py_pkg/lib/python3.10/site-packages:/home/arya_fadhilah/asv_ws/install/nav2_gps_waypoint_follower_demo/lib/python3.10/site-packages:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/arya_fadhilah/asv_ws/install/turtlebot3:/home/arya_fadhilah/asv_ws/install/turtlebot3_bringup:/home/arya_fadhilah/asv_ws/install/turtlebot3_node:/home/arya_fadhilah/asv_ws/install/turtlebot3_navigation2:/home/arya_fadhilah/asv_ws/install/turtlebot3_msgs:/home/arya_fadhilah/asv_ws/install/turtlebot3_description:/home/arya_fadhilah/asv_ws/install/turtlebot3_cartographer:/home/arya_fadhilah/asv_ws/install/sam_bot_description:/home/arya_fadhilah/asv_ws/install/orbslam3:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb4_sim:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb4_description:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb3_sim:/home/arya_fadhilah/asv_ws/install/nav2_lidar_ground_segmentation_demo:/home/arya_fadhilah/asv_ws/install/nav2_costmap_filters_demo:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_examples:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_custom_interfaces:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk:/home/arya_fadhilah/colcon_ws/install/orbslam3:/home/arya_fadhilah/asv_ws/install/turtlebot3_teleop:/home/arya_fadhilah/asv_ws/install/turtlebot3_example:/home/arya_fadhilah/asv_ws/install/semantic_segmentation_node:/home/arya_fadhilah/asv_ws/install/py_pkg:/home/arya_fadhilah/asv_ws/install/nav2_gps_waypoint_follower_demo:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[0.098345] (-) TimerEvent: {}
+[0.198897] (-) TimerEvent: {}
+[0.299385] (-) TimerEvent: {}
+[0.327428] (orbslam3) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target mono\x1b[0m\n'}
+[0.399560] (-) TimerEvent: {}
+[0.468041] (orbslam3) StdoutLine: {'line': b'[ 25%] Built target stereo\n'}
+[0.470731] (orbslam3) StdoutLine: {'line': b'[ 50%] Built target stereo-inertial\n'}
+[0.475278] (orbslam3) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/mono.dir/src/monocular/monocular-slam-node.cpp.o\x1b[0m\n'}
+[0.479319] (orbslam3) StdoutLine: {'line': b'[ 83%] Built target rgbd\n'}
+[0.499708] (-) TimerEvent: {}
+[0.600146] (-) TimerEvent: {}
+[0.700661] (-) TimerEvent: {}
+[0.801137] (-) TimerEvent: {}
+[0.901679] (-) TimerEvent: {}
+[1.002221] (-) TimerEvent: {}
+[1.102768] (-) TimerEvent: {}
+[1.203216] (-) TimerEvent: {}
+[1.303724] (-) TimerEvent: {}
+[1.404255] (-) TimerEvent: {}
+[1.504763] (-) TimerEvent: {}
+[1.605264] (-) TimerEvent: {}
+[1.705740] (-) TimerEvent: {}
+[1.806177] (-) TimerEvent: {}
+[1.906612] (-) TimerEvent: {}
+[2.007142] (-) TimerEvent: {}
+[2.107575] (-) TimerEvent: {}
+[2.208020] (-) TimerEvent: {}
+[2.308423] (-) TimerEvent: {}
+[2.408870] (-) TimerEvent: {}
+[2.509333] (-) TimerEvent: {}
+[2.609772] (-) TimerEvent: {}
+[2.710215] (-) TimerEvent: {}
+[2.810740] (-) TimerEvent: {}
+[2.911284] (-) TimerEvent: {}
+[3.011809] (-) TimerEvent: {}
+[3.112358] (-) TimerEvent: {}
+[3.212872] (-) TimerEvent: {}
+[3.313418] (-) TimerEvent: {}
+[3.414068] (-) TimerEvent: {}
+[3.514474] (-) TimerEvent: {}
+[3.615084] (-) TimerEvent: {}
+[3.715651] (-) TimerEvent: {}
+[3.816186] (-) TimerEvent: {}
+[3.916983] (-) TimerEvent: {}
+[4.017533] (-) TimerEvent: {}
+[4.117994] (-) TimerEvent: {}
+[4.218465] (-) TimerEvent: {}
+[4.319018] (-) TimerEvent: {}
+[4.419513] (-) TimerEvent: {}
+[4.519954] (-) TimerEvent: {}
+[4.620424] (-) TimerEvent: {}
+[4.720896] (-) TimerEvent: {}
+[4.821422] (-) TimerEvent: {}
+[4.921923] (-) TimerEvent: {}
+[5.022385] (-) TimerEvent: {}
+[5.122896] (-) TimerEvent: {}
+[5.223376] (-) TimerEvent: {}
+[5.323776] (-) TimerEvent: {}
+[5.424327] (-) TimerEvent: {}
+[5.524829] (-) TimerEvent: {}
+[5.625336] (-) TimerEvent: {}
+[5.725806] (-) TimerEvent: {}
+[5.826301] (-) TimerEvent: {}
+[5.926759] (-) TimerEvent: {}
+[6.027233] (-) TimerEvent: {}
+[6.127656] (-) TimerEvent: {}
+[6.228139] (-) TimerEvent: {}
+[6.328591] (-) TimerEvent: {}
+[6.429025] (-) TimerEvent: {}
+[6.529496] (-) TimerEvent: {}
+[6.629918] (-) TimerEvent: {}
+[6.730584] (-) TimerEvent: {}
+[6.831102] (-) TimerEvent: {}
+[6.931548] (-) TimerEvent: {}
+[7.032060] (-) TimerEvent: {}
+[7.132642] (-) TimerEvent: {}
+[7.233271] (-) TimerEvent: {}
+[7.333716] (-) TimerEvent: {}
+[7.434220] (-) TimerEvent: {}
+[7.534676] (-) TimerEvent: {}
+[7.635121] (-) TimerEvent: {}
+[7.735683] (-) TimerEvent: {}
+[7.836260] (-) TimerEvent: {}
+[7.936787] (-) TimerEvent: {}
+[8.037241] (-) TimerEvent: {}
+[8.137731] (-) TimerEvent: {}
+[8.238181] (-) TimerEvent: {}
+[8.338621] (-) TimerEvent: {}
+[8.439121] (-) TimerEvent: {}
+[8.539580] (-) TimerEvent: {}
+[8.640161] (-) TimerEvent: {}
+[8.740686] (-) TimerEvent: {}
+[8.841173] (-) TimerEvent: {}
+[8.941649] (-) TimerEvent: {}
+[9.042098] (-) TimerEvent: {}
+[9.142612] (-) TimerEvent: {}
+[9.243121] (-) TimerEvent: {}
+[9.343564] (-) TimerEvent: {}
+[9.444061] (-) TimerEvent: {}
+[9.544561] (-) TimerEvent: {}
+[9.645048] (-) TimerEvent: {}
+[9.745467] (-) TimerEvent: {}
+[9.846049] (-) TimerEvent: {}
+[9.946624] (-) TimerEvent: {}
+[10.047227] (-) TimerEvent: {}
+[10.147701] (-) TimerEvent: {}
+[10.248232] (-) TimerEvent: {}
+[10.348705] (-) TimerEvent: {}
+[10.449138] (-) TimerEvent: {}
+[10.549578] (-) TimerEvent: {}
+[10.647645] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:30\x1b[m\x1b[K,\n'}
+[10.647900] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[10.647989] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[10.648061] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[10.648129] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[10.648199] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[10.648312] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[10.648451] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[10.648566] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[10.648637] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/ImuTypes.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ORB_SLAM3::IMU::Preintegrated::printMeasurements() const\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[10.648727] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/ImuTypes.h:204:23:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<ORB_SLAM3::IMU::Preintegrated::integrable>::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.648803] (orbslam3) StderrLine: {'line': b'  204 |         for(int i=0; \x1b[01;35m\x1b[Ki<mvMeasurements.size()\x1b[m\x1b[K; i++){\n'}
+[10.648871] (orbslam3) StderrLine: {'line': b'      |                      \x1b[01;35m\x1b[K~^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.649730] (-) TimerEvent: {}
+[10.750106] (-) TimerEvent: {}
+[10.827731] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37\x1b[m\x1b[K,\n'}
+[10.828300] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[10.828596] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[10.828745] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[10.828892] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[10.829051] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[10.829300] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[10.829413] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[10.829516] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[10.829588] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[10.829657] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[10.829726] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:\x1b[m\x1b[K At global scope:\n'}
+[10.829796] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:74:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.829883] (orbslam3) StderrLine: {'line': b'   62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::Flags & \x1b[01;35m\x1b[KAlignedBit\x1b[m\x1b[K ? Aligned : Unaligned >  HessianBlockType;\n'}
+[10.829953] (orbslam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.830051] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[10.830134] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/LU:11\x1b[m\x1b[K,\n'}
+[10.830283] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12\x1b[m\x1b[K,\n'}
+[10.830416] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7\x1b[m\x1b[K,\n'}
+[10.830488] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7\x1b[m\x1b[K,\n'}
+[10.830557] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28\x1b[m\x1b[K,\n'}
+[10.830651] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[10.830783] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[10.830858] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[10.830934] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[10.831130] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[10.831208] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[10.831274] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[10.831343] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[10.831411] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[10.831479] (orbslam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[10.831546] (orbslam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.850263] (-) TimerEvent: {}
+[10.871204] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[10.871912] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[10.872092] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[10.872247] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[10.872381] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[10.872509] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[10.872706] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[10.872986] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[10.873130] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[10.873273] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[10.873412] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[10.873569] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:82:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.873725] (orbslam3) StderrLine: {'line': b'   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::Flags & \x1b[01;35m\x1b[KAlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockType;\n'}
+[10.873908] (orbslam3) StderrLine: {'line': b'      |                                                                                  \x1b[01;35m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.874157] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[10.874453] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/LU:11\x1b[m\x1b[K,\n'}
+[10.874642] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12\x1b[m\x1b[K,\n'}
+[10.874842] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7\x1b[m\x1b[K,\n'}
+[10.875112] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7\x1b[m\x1b[K,\n'}
+[10.875373] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28\x1b[m\x1b[K,\n'}
+[10.875560] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[10.875755] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[10.876027] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[10.876225] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[10.876390] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[10.876574] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[10.876744] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[10.876907] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[10.877285] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[10.877404] (orbslam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[10.877520] (orbslam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.877713] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[10.878005] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[10.879173] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[10.879393] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[10.880624] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[10.880803] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[10.881049] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[10.881225] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[10.881317] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[10.881389] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[10.881464] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[10.881533] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:82:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[10.881607] (orbslam3) StderrLine: {'line': b'   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::Flags & \x1b[01;35m\x1b[KAlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockTransposedType;\n'}
+[10.881676] (orbslam3) StderrLine: {'line': b'      |                                                                                  \x1b[01;35m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.881745] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[10.881814] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/LU:11\x1b[m\x1b[K,\n'}
+[10.881881] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12\x1b[m\x1b[K,\n'}
+[10.881950] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7\x1b[m\x1b[K,\n'}
+[10.882018] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7\x1b[m\x1b[K,\n'}
+[10.882085] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28\x1b[m\x1b[K,\n'}
+[10.882162] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[10.882297] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[10.882572] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[10.883085] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[10.883362] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[10.883815] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[10.883919] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[10.884006] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[10.884075] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[10.884144] (orbslam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[10.884212] (orbslam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[10.950390] (-) TimerEvent: {}
+[11.003023] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:41\x1b[m\x1b[K,\n'}
+[11.003377] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[11.003557] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[11.003676] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[11.003795] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[11.003907] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[11.004020] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[11.004145] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[11.004265] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[11.004384] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[11.004661] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[11.004865] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/se3quat.h:43:38:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kextra \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic\x07-Wpedantic\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[11.005058] (orbslam3) StderrLine: {'line': b'   43 |       EIGEN_MAKE_ALIGNED_OPERATOR_NEW\x1b[01;35m\x1b[K;\x1b[m\x1b[K\n'}
+[11.005210] (orbslam3) StderrLine: {'line': b'      |                                      \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[11.005364] (orbslam3) StderrLine: {'line': b'      |                                      \x1b[31m\x1b[K-\x1b[m\x1b[K\n'}
+[11.050502] (-) TimerEvent: {}
+[11.151079] (-) TimerEvent: {}
+[11.251567] (-) TimerEvent: {}
+[11.352108] (-) TimerEvent: {}
+[11.452556] (-) TimerEvent: {}
+[11.553000] (-) TimerEvent: {}
+[11.653421] (-) TimerEvent: {}
+[11.708862] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37\x1b[m\x1b[K,\n'}
+[11.709205] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[11.709367] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[11.709577] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[11.709718] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[11.709891] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[11.709996] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[11.710070] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[11.710141] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[11.710211] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[11.710281] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[11.710350] (orbslam3) StderrLine: {'line': b'/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kclass g2o::BaseVertex<3, Eigen::Matrix<double, 3, 1> >\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[11.710464] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_sba.h:40:35:\x1b[m\x1b[K   required from here\n'}
+[11.710638] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[11.710858] (orbslam3) StderrLine: {'line': b'   62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned >  HessianBlockType;\n'}
+[11.711033] (orbslam3) StderrLine: {'line': b'      |                                                                  \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[11.711194] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[11.711444] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/LU:11\x1b[m\x1b[K,\n'}
+[11.711609] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12\x1b[m\x1b[K,\n'}
+[11.711775] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7\x1b[m\x1b[K,\n'}
+[11.711899] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7\x1b[m\x1b[K,\n'}
+[11.711973] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28\x1b[m\x1b[K,\n'}
+[11.712044] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[11.712113] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[11.712182] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[11.712249] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[11.712318] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[11.712432] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[11.712516] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[11.712587] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[11.712661] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[11.712732] (orbslam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[11.712804] (orbslam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[11.753566] (-) TimerEvent: {}
+[11.758981] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37\x1b[m\x1b[K,\n'}
+[11.759477] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[11.759601] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[11.759678] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[11.759759] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[11.759906] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[11.760039] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[11.760202] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[11.760356] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[11.760500] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[11.760648] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[11.760794] (orbslam3) StderrLine: {'line': b'/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kclass g2o::BaseVertex<6, g2o::SE3Quat>\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[11.760947] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:59:33:\x1b[m\x1b[K   required from here\n'}
+[11.761082] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[11.761243] (orbslam3) StderrLine: {'line': b'   62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned >  HessianBlockType;\n'}
+[11.761409] (orbslam3) StderrLine: {'line': b'      |                                                                  \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[11.761546] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[11.761687] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/LU:11\x1b[m\x1b[K,\n'}
+[11.761834] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12\x1b[m\x1b[K,\n'}
+[11.761974] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7\x1b[m\x1b[K,\n'}
+[11.762291] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7\x1b[m\x1b[K,\n'}
+[11.762451] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28\x1b[m\x1b[K,\n'}
+[11.762592] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[11.762765] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[11.762903] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[11.763044] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[11.763180] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[11.763324] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[11.763460] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[11.763633] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[11.763788] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[11.763952] (orbslam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[11.764136] (orbslam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[11.823026] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[11.823546] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[11.823695] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[11.823792] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[11.823867] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[11.823937] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[11.824012] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[11.824082] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[11.824150] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[11.824218] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[11.824285] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[11.824459] (orbslam3) StderrLine: {'line': b'/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kclass g2o::BaseBinaryEdge<6, g2o::SE3Quat, g2o::VertexSE3Expmap, g2o::VertexSE3Expmap>\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[11.824638] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:83:24:\x1b[m\x1b[K   required from here\n'}
+[11.824815] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[11.824899] (orbslam3) StderrLine: {'line': b'   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockType;\n'}
+[11.824979] (orbslam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[11.825050] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[11.825118] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/LU:11\x1b[m\x1b[K,\n'}
+[11.825186] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12\x1b[m\x1b[K,\n'}
+[11.825255] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7\x1b[m\x1b[K,\n'}
+[11.825320] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7\x1b[m\x1b[K,\n'}
+[11.825386] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28\x1b[m\x1b[K,\n'}
+[11.825718] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[11.825874] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[11.826056] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[11.826242] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[11.826430] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[11.826714] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[11.826914] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[11.827074] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[11.827210] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[11.827345] (orbslam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[11.827503] (orbslam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[11.827663] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[11.827829] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[11.827969] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[11.828097] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[11.828319] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[11.828464] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[11.828600] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[11.828736] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[11.828887] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[11.829028] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[11.829167] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[11.829442] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[11.829661] (orbslam3) StderrLine: {'line': b'   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockTransposedType;\n'}
+[11.829842] (orbslam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[11.829982] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[11.830109] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/LU:11\x1b[m\x1b[K,\n'}
+[11.830251] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12\x1b[m\x1b[K,\n'}
+[11.830414] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7\x1b[m\x1b[K,\n'}
+[11.830550] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7\x1b[m\x1b[K,\n'}
+[11.830726] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28\x1b[m\x1b[K,\n'}
+[11.830876] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[11.831147] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[11.831344] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[11.831486] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[11.831637] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[11.831774] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[11.831898] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[11.832021] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[11.832306] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[11.832453] (orbslam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[11.832595] (orbslam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[11.853735] (-) TimerEvent: {}
+[11.954152] (-) TimerEvent: {}
+[11.961869] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[11.962383] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[11.962546] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[11.962761] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[11.962896] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[11.963013] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[11.963129] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[11.963239] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[11.963352] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[11.963466] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[11.963580] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[11.963738] (orbslam3) StderrLine: {'line': b'/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kclass g2o::BaseBinaryEdge<2, Eigen::Matrix<double, 2, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSE3Expmap>\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[11.963937] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:114:35:\x1b[m\x1b[K   required from here\n'}
+[11.964072] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[11.964212] (orbslam3) StderrLine: {'line': b'   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockType;\n'}
+[11.964379] (orbslam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[11.964496] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[11.964609] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/LU:11\x1b[m\x1b[K,\n'}
+[11.964727] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12\x1b[m\x1b[K,\n'}
+[11.964845] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7\x1b[m\x1b[K,\n'}
+[11.964957] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7\x1b[m\x1b[K,\n'}
+[11.965080] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28\x1b[m\x1b[K,\n'}
+[11.965239] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[11.965364] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[11.965477] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[11.965618] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[11.965753] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[11.965869] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[11.965979] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[11.966093] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[11.966208] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[11.966321] (orbslam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[11.966480] (orbslam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.042827] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[12.043173] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[12.043323] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[12.043443] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[12.043559] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[12.043674] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[12.043787] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[12.043900] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[12.044024] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[12.044137] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[12.044248] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[12.044380] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[12.044505] (orbslam3) StderrLine: {'line': b'   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockTransposedType;\n'}
+[12.044623] (orbslam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.044736] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[12.044885] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/LU:11\x1b[m\x1b[K,\n'}
+[12.045007] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12\x1b[m\x1b[K,\n'}
+[12.045123] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7\x1b[m\x1b[K,\n'}
+[12.045237] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7\x1b[m\x1b[K,\n'}
+[12.045373] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28\x1b[m\x1b[K,\n'}
+[12.045513] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[12.045631] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[12.045751] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[12.045864] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[12.045981] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[12.046096] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[12.046205] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[12.046318] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[12.046427] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[12.046538] (orbslam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[12.046710] (orbslam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.054269] (-) TimerEvent: {}
+[12.154813] (-) TimerEvent: {}
+[12.193581] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[12.193959] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[12.194155] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[12.194306] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[12.194483] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[12.194627] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[12.194948] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[12.195499] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[12.195676] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[12.195819] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[12.195956] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[12.196085] (orbslam3) StderrLine: {'line': b'/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kclass g2o::BaseBinaryEdge<3, Eigen::Matrix<double, 3, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSE3Expmap>\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[12.196274] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:146:41:\x1b[m\x1b[K   required from here\n'}
+[12.196426] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[12.196580] (orbslam3) StderrLine: {'line': b'   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockType;\n'}
+[12.196716] (orbslam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.196857] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[12.197014] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/LU:11\x1b[m\x1b[K,\n'}
+[12.197165] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12\x1b[m\x1b[K,\n'}
+[12.197338] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7\x1b[m\x1b[K,\n'}
+[12.197471] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7\x1b[m\x1b[K,\n'}
+[12.197602] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28\x1b[m\x1b[K,\n'}
+[12.197738] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[12.197886] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[12.198024] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[12.198160] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[12.198370] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[12.198517] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[12.198720] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[12.198877] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[12.199024] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[12.199158] (orbslam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[12.202325] (orbslam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.202730] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[12.203303] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[12.204944] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[12.205779] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[12.205958] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[12.206130] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[12.206287] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[12.206443] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[12.206625] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[12.206811] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[12.206954] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[12.207124] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[12.207265] (orbslam3) StderrLine: {'line': b'   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockTransposedType;\n'}
+[12.207417] (orbslam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.207553] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[12.207685] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/LU:11\x1b[m\x1b[K,\n'}
+[12.207821] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12\x1b[m\x1b[K,\n'}
+[12.207973] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7\x1b[m\x1b[K,\n'}
+[12.208118] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7\x1b[m\x1b[K,\n'}
+[12.208251] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28\x1b[m\x1b[K,\n'}
+[12.208389] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[12.208523] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[12.210124] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[12.210348] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[12.210515] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[12.210644] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[12.210792] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[12.210939] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[12.211086] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[12.211221] (orbslam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[12.211368] (orbslam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.254964] (-) TimerEvent: {}
+[12.355475] (-) TimerEvent: {}
+[12.455959] (-) TimerEvent: {}
+[12.556504] (-) TimerEvent: {}
+[12.657002] (-) TimerEvent: {}
+[12.757527] (-) TimerEvent: {}
+[12.802751] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37\x1b[m\x1b[K,\n'}
+[12.803100] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[12.803303] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[12.803426] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[12.803567] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[12.803711] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[12.803846] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[12.804037] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[12.804193] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[12.804337] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[12.804475] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[12.804613] (orbslam3) StderrLine: {'line': b'/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kclass g2o::BaseVertex<7, g2o::Sim3>\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[12.806697] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:48:35:\x1b[m\x1b[K   required from here\n'}
+[12.807249] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[12.807620] (orbslam3) StderrLine: {'line': b'   62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned >  HessianBlockType;\n'}
+[12.808336] (orbslam3) StderrLine: {'line': b'      |                                                                  \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.808516] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[12.808648] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/LU:11\x1b[m\x1b[K,\n'}
+[12.808770] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12\x1b[m\x1b[K,\n'}
+[12.808907] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7\x1b[m\x1b[K,\n'}
+[12.809074] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7\x1b[m\x1b[K,\n'}
+[12.809217] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28\x1b[m\x1b[K,\n'}
+[12.809357] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[12.809478] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[12.809781] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[12.811748] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[12.812025] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[12.812220] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[12.812370] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[12.812542] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[12.812749] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[12.812970] (orbslam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[12.813108] (orbslam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.857736] (-) TimerEvent: {}
+[12.929332] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[12.929671] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[12.929872] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[12.930020] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[12.930169] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[12.930303] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[12.930431] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[12.932117] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[12.932421] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[12.932565] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[12.932712] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[12.932872] (orbslam3) StderrLine: {'line': b'/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kclass g2o::BaseBinaryEdge<7, g2o::Sim3, g2o::VertexSim3Expmap, g2o::VertexSim3Expmap>\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[12.933016] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:99:27:\x1b[m\x1b[K   required from here\n'}
+[12.933154] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[12.933313] (orbslam3) StderrLine: {'line': b'   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockType;\n'}
+[12.933481] (orbslam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.933626] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[12.933765] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/LU:11\x1b[m\x1b[K,\n'}
+[12.933897] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12\x1b[m\x1b[K,\n'}
+[12.934579] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7\x1b[m\x1b[K,\n'}
+[12.934982] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7\x1b[m\x1b[K,\n'}
+[12.935125] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28\x1b[m\x1b[K,\n'}
+[12.935261] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[12.935383] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[12.935514] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[12.935641] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[12.935747] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[12.935875] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[12.935995] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[12.936107] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[12.936821] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[12.937021] (orbslam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[12.937143] (orbslam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.937257] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[12.937369] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[12.937482] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[12.937590] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[12.937713] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[12.937827] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[12.937983] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[12.938109] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[12.938221] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[12.938331] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[12.938439] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[12.938550] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[12.939027] (orbslam3) StderrLine: {'line': b'   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockTransposedType;\n'}
+[12.939173] (orbslam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.946802] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[12.946978] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/LU:11\x1b[m\x1b[K,\n'}
+[12.947137] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12\x1b[m\x1b[K,\n'}
+[12.947289] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7\x1b[m\x1b[K,\n'}
+[12.947440] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7\x1b[m\x1b[K,\n'}
+[12.947596] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28\x1b[m\x1b[K,\n'}
+[12.947770] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[12.947937] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[12.948110] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[12.948249] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[12.948367] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[12.948483] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[12.948598] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[12.948712] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[12.948827] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[12.948940] (orbslam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[12.949054] (orbslam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[12.957889] (-) TimerEvent: {}
+[13.058522] (-) TimerEvent: {}
+[13.067419] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[13.067773] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[13.067990] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[13.068178] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[13.068372] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[13.068548] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[13.068735] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[13.068894] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[13.069029] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[13.069205] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[13.069346] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[13.069480] (orbslam3) StderrLine: {'line': b'/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kclass g2o::BaseBinaryEdge<2, Eigen::Matrix<double, 2, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSim3Expmap>\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[13.069665] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:130:36:\x1b[m\x1b[K   required from here\n'}
+[13.069801] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[13.069946] (orbslam3) StderrLine: {'line': b'   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockType;\n'}
+[13.070087] (orbslam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[13.070292] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[13.070508] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/LU:11\x1b[m\x1b[K,\n'}
+[13.071955] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12\x1b[m\x1b[K,\n'}
+[13.072197] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7\x1b[m\x1b[K,\n'}
+[13.072338] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7\x1b[m\x1b[K,\n'}
+[13.072455] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28\x1b[m\x1b[K,\n'}
+[13.072570] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[13.072749] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[13.072873] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[13.072985] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[13.073146] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[13.073265] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[13.073393] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[13.073582] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[13.073702] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[13.073819] (orbslam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[13.073941] (orbslam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[13.130813] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[13.131137] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[13.131294] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[13.131433] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[13.131561] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[13.131685] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[13.131810] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[13.131923] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[13.132034] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[13.132155] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[13.132350] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[13.132527] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[13.132676] (orbslam3) StderrLine: {'line': b'   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockTransposedType;\n'}
+[13.132835] (orbslam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[13.132994] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[13.133144] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/LU:11\x1b[m\x1b[K,\n'}
+[13.133320] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/so2.hpp:12\x1b[m\x1b[K,\n'}
+[13.133455] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/se2.hpp:7\x1b[m\x1b[K,\n'}
+[13.133590] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/Thirdparty/Sophus/sophus/geometry.hpp:7\x1b[m\x1b[K,\n'}
+[13.133712] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Frame.h:28\x1b[m\x1b[K,\n'}
+[13.133876] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[13.134048] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[13.134177] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[13.134351] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[13.134680] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[13.134867] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[13.135077] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[13.135237] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[13.135386] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[13.135537] (orbslam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[13.135686] (orbslam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[13.158753] (-) TimerEvent: {}
+[13.259240] (-) TimerEvent: {}
+[13.359732] (-) TimerEvent: {}
+[13.460190] (-) TimerEvent: {}
+[13.560731] (-) TimerEvent: {}
+[13.661205] (-) TimerEvent: {}
+[13.761724] (-) TimerEvent: {}
+[13.862194] (-) TimerEvent: {}
+[13.962856] (-) TimerEvent: {}
+[14.063357] (-) TimerEvent: {}
+[14.163860] (-) TimerEvent: {}
+[14.264368] (-) TimerEvent: {}
+[14.364804] (-) TimerEvent: {}
+[14.465226] (-) TimerEvent: {}
+[14.565698] (-) TimerEvent: {}
+[14.666169] (-) TimerEvent: {}
+[14.766715] (-) TimerEvent: {}
+[14.867298] (-) TimerEvent: {}
+[14.967762] (-) TimerEvent: {}
+[15.068194] (-) TimerEvent: {}
+[15.133263] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Atlas.h:26\x1b[m\x1b[K,\n'}
+[15.133477] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:25\x1b[m\x1b[K,\n'}
+[15.133562] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[15.133634] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[15.133704] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[15.133771] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[15.133841] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[15.133908] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual bool ORB_SLAM3::Pinhole::matchAndtriangulate(const cv::KeyPoint&, const cv::KeyPoint&, ORB_SLAM3::GeometricCamera*, Sophus::SE3f&, Sophus::SE3f&, float, float, Eigen::Vector3f&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.133994] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:83:54:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kkp1\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.134065] (orbslam3) StderrLine: {'line': b'   83 |         bool matchAndtriangulate(\x1b[01;35m\x1b[Kconst cv::KeyPoint& kp1\x1b[m\x1b[K, const cv::KeyPoint& kp2, GeometricCamera* pOther,\n'}
+[15.134135] (orbslam3) StderrLine: {'line': b'      |                                  \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[15.134231] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:83:79:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kkp2\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.134319] (orbslam3) StderrLine: {'line': b'   83 |         bool matchAndtriangulate(const cv::KeyPoint& kp1, \x1b[01;35m\x1b[Kconst cv::KeyPoint& kp2\x1b[m\x1b[K, GeometricCamera* pOther,\n'}
+[15.134389] (orbslam3) StderrLine: {'line': b'      |                                                           \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[15.134456] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:83:101:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KpOther\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.134526] (orbslam3) StderrLine: {'line': b'   83 |         bool matchAndtriangulate(const cv::KeyPoint& kp1, const cv::KeyPoint& kp2, \x1b[01;35m\x1b[KGeometricCamera* pOther\x1b[m\x1b[K,\n'}
+[15.134592] (orbslam3) StderrLine: {'line': b'      |                                                                                    \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[15.134718] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:84:48:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KTcw1\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.134804] (orbslam3) StderrLine: {'line': b'   84 |                                  \x1b[01;35m\x1b[KSophus::SE3f& Tcw1\x1b[m\x1b[K, Sophus::SE3f& Tcw2,\n'}
+[15.134873] (orbslam3) StderrLine: {'line': b'      |                                  \x1b[01;35m\x1b[K~~~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[15.134942] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:84:68:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KTcw2\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.135010] (orbslam3) StderrLine: {'line': b'   84 |                                  Sophus::SE3f& Tcw1, \x1b[01;35m\x1b[KSophus::SE3f& Tcw2\x1b[m\x1b[K,\n'}
+[15.135078] (orbslam3) StderrLine: {'line': b'      |                                                      \x1b[01;35m\x1b[K~~~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[15.135152] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:85:46:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KsigmaLevel1\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.135267] (orbslam3) StderrLine: {'line': b'   85 |                                  \x1b[01;35m\x1b[Kconst float sigmaLevel1\x1b[m\x1b[K, const float sigmaLevel2,\n'}
+[15.135644] (orbslam3) StderrLine: {'line': b'      |                                  \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.135725] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:85:71:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[KsigmaLevel2\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.135802] (orbslam3) StderrLine: {'line': b'   85 |                                  const float sigmaLevel1, \x1b[01;35m\x1b[Kconst float sigmaLevel2\x1b[m\x1b[K,\n'}
+[15.135869] (orbslam3) StderrLine: {'line': b'      |                                                           \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.135937] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/Pinhole.h:86:51:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kx3Dtriangulated\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.136007] (orbslam3) StderrLine: {'line': b'   86 |                                  \x1b[01;35m\x1b[KEigen::Vector3f& x3Dtriangulated\x1b[m\x1b[K) { return false;}\n'}
+[15.136075] (orbslam3) StderrLine: {'line': b'      |                                  \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.136177] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Atlas.h:27\x1b[m\x1b[K,\n'}
+[15.136532] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:25\x1b[m\x1b[K,\n'}
+[15.136804] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[15.137161] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[15.137258] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[15.137330] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[15.137397] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[15.137465] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KORB_SLAM3::KannalaBrandt8::KannalaBrandt8(std::vector<float>)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.137534] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:102:21:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KORB_SLAM3::KannalaBrandt8::precision\x1b[m\x1b[K\xe2\x80\x99 will be initialized after [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.137613] (orbslam3) StderrLine: {'line': b'  102 |         const float \x1b[01;35m\x1b[Kprecision\x1b[m\x1b[K;\n'}
+[15.137684] (orbslam3) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[15.137753] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:88:26:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int> ORB_SLAM3::KannalaBrandt8::mvLappingArea\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.137828] (orbslam3) StderrLine: {'line': b'   88 |         std::vector<int> \x1b[01;35m\x1b[KmvLappingArea\x1b[m\x1b[K;\n'}
+[15.137896] (orbslam3) StderrLine: {'line': b'      |                          \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.137963] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Atlas.h:27\x1b[m\x1b[K,\n'}
+[15.138029] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:25\x1b[m\x1b[K,\n'}
+[15.138145] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[15.138230] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[15.138301] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[15.138366] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[15.138443] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[15.138511] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:47:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  when initialized here [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.138588] (orbslam3) StderrLine: {'line': b'   47 |         \x1b[01;35m\x1b[KKannalaBrandt8\x1b[m\x1b[K(const std::vector<float> _vParameters) : GeometricCamera(_vParameters), precision(1e-6), mvLappingArea(2,0) ,tvr(nullptr) {\n'}
+[15.138777] (orbslam3) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.138858] (orbslam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Atlas.h:27\x1b[m\x1b[K,\n'}
+[15.138928] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/FrameDrawer.h:25\x1b[m\x1b[K,\n'}
+[15.138998] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[15.139065] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[15.139168] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/System.h:31\x1b[m\x1b[K,\n'}
+[15.139260] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.hpp:13\x1b[m\x1b[K,\n'}
+[15.139333] (orbslam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/arya_fadhilah/asv_ws/src/orbslam3_ros2/src/monocular/monocular-slam-node.cpp:1\x1b[m\x1b[K:\n'}
+[15.139403] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KORB_SLAM3::KannalaBrandt8::KannalaBrandt8(std::vector<float>, float)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.139472] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:102:21:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KORB_SLAM3::KannalaBrandt8::precision\x1b[m\x1b[K\xe2\x80\x99 will be initialized after [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.139551] (orbslam3) StderrLine: {'line': b'  102 |         const float \x1b[01;35m\x1b[Kprecision\x1b[m\x1b[K;\n'}
+[15.139620] (orbslam3) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[15.139690] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:88:26:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int> ORB_SLAM3::KannalaBrandt8::mvLappingArea\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.139762] (orbslam3) StderrLine: {'line': b'   88 |         std::vector<int> \x1b[01;35m\x1b[KmvLappingArea\x1b[m\x1b[K;\n'}
+[15.139830] (orbslam3) StderrLine: {'line': b'      |                          \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.139897] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:53:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  when initialized here [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.139966] (orbslam3) StderrLine: {'line': b'   53 |         \x1b[01;35m\x1b[KKannalaBrandt8\x1b[m\x1b[K(const std::vector<float> _vParameters, const float _precision) : GeometricCamera(_vParameters),\n'}
+[15.140033] (orbslam3) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.140100] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KORB_SLAM3::KannalaBrandt8::KannalaBrandt8(ORB_SLAM3::KannalaBrandt8*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.140204] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:102:21:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KORB_SLAM3::KannalaBrandt8::precision\x1b[m\x1b[K\xe2\x80\x99 will be initialized after [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.140279] (orbslam3) StderrLine: {'line': b'  102 |         const float \x1b[01;35m\x1b[Kprecision\x1b[m\x1b[K;\n'}
+[15.140348] (orbslam3) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[15.140417] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:88:26:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int> ORB_SLAM3::KannalaBrandt8::mvLappingArea\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.140487] (orbslam3) StderrLine: {'line': b'   88 |         std::vector<int> \x1b[01;35m\x1b[KmvLappingArea\x1b[m\x1b[K;\n'}
+[15.140554] (orbslam3) StderrLine: {'line': b'      |                          \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.140620] (orbslam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arya_fadhilah/ORB_SLAM3/include/CameraModels/KannalaBrandt8.h:59:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  when initialized here [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[15.140688] (orbslam3) StderrLine: {'line': b'   59 |         \x1b[01;35m\x1b[KKannalaBrandt8\x1b[m\x1b[K(KannalaBrandt8* pKannala) : GeometricCamera(pKannala->mvParameters), precision(pKannala->precision), mvLappingArea(2,0) ,tvr(nullptr) {\n'}
+[15.140755] (orbslam3) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[15.168331] (-) TimerEvent: {}
+[15.268803] (-) TimerEvent: {}
+[15.369235] (-) TimerEvent: {}
+[15.469728] (-) TimerEvent: {}
+[15.570139] (-) TimerEvent: {}
+[15.670575] (-) TimerEvent: {}
+[15.771008] (-) TimerEvent: {}
+[15.871556] (-) TimerEvent: {}
+[15.972080] (-) TimerEvent: {}
+[16.072586] (-) TimerEvent: {}
+[16.173089] (-) TimerEvent: {}
+[16.273630] (-) TimerEvent: {}
+[16.374175] (-) TimerEvent: {}
+[16.474777] (-) TimerEvent: {}
+[16.575273] (-) TimerEvent: {}
+[16.675696] (-) TimerEvent: {}
+[16.776218] (-) TimerEvent: {}
+[16.876676] (-) TimerEvent: {}
+[16.977157] (-) TimerEvent: {}
+[17.077609] (-) TimerEvent: {}
+[17.178039] (-) TimerEvent: {}
+[17.278460] (-) TimerEvent: {}
+[17.379073] (-) TimerEvent: {}
+[17.479667] (-) TimerEvent: {}
+[17.580176] (-) TimerEvent: {}
+[17.680716] (-) TimerEvent: {}
+[17.781252] (-) TimerEvent: {}
+[17.881706] (-) TimerEvent: {}
+[17.982174] (-) TimerEvent: {}
+[18.082603] (-) TimerEvent: {}
+[18.183146] (-) TimerEvent: {}
+[18.283591] (-) TimerEvent: {}
+[18.384028] (-) TimerEvent: {}
+[18.484476] (-) TimerEvent: {}
+[18.584912] (-) TimerEvent: {}
+[18.685395] (-) TimerEvent: {}
+[18.785828] (-) TimerEvent: {}
+[18.886243] (-) TimerEvent: {}
+[18.986745] (-) TimerEvent: {}
+[19.087165] (-) TimerEvent: {}
+[19.187632] (-) TimerEvent: {}
+[19.288084] (-) TimerEvent: {}
+[19.388515] (-) TimerEvent: {}
+[19.488963] (-) TimerEvent: {}
+[19.589454] (-) TimerEvent: {}
+[19.689988] (-) TimerEvent: {}
+[19.790538] (-) TimerEvent: {}
+[19.891030] (-) TimerEvent: {}
+[19.991512] (-) TimerEvent: {}
+[20.092119] (-) TimerEvent: {}
+[20.192573] (-) TimerEvent: {}
+[20.293061] (-) TimerEvent: {}
+[20.393546] (-) TimerEvent: {}
+[20.494056] (-) TimerEvent: {}
+[20.594494] (-) TimerEvent: {}
+[20.694905] (-) TimerEvent: {}
+[20.795424] (-) TimerEvent: {}
+[20.895885] (-) TimerEvent: {}
+[20.996355] (-) TimerEvent: {}
+[21.096775] (-) TimerEvent: {}
+[21.197236] (-) TimerEvent: {}
+[21.297933] (-) TimerEvent: {}
+[21.398436] (-) TimerEvent: {}
+[21.498914] (-) TimerEvent: {}
+[21.599393] (-) TimerEvent: {}
+[21.699974] (-) TimerEvent: {}
+[21.800558] (-) TimerEvent: {}
+[21.901045] (-) TimerEvent: {}
+[22.001451] (-) TimerEvent: {}
+[22.101990] (-) TimerEvent: {}
+[22.202531] (-) TimerEvent: {}
+[22.303078] (-) TimerEvent: {}
+[22.403650] (-) TimerEvent: {}
+[22.504248] (-) TimerEvent: {}
+[22.605451] (-) TimerEvent: {}
+[22.705918] (-) TimerEvent: {}
+[22.806370] (-) TimerEvent: {}
+[22.906937] (-) TimerEvent: {}
+[23.007386] (-) TimerEvent: {}
+[23.107842] (-) TimerEvent: {}
+[23.208307] (-) TimerEvent: {}
+[23.308777] (-) TimerEvent: {}
+[23.409726] (-) TimerEvent: {}
+[23.510392] (-) TimerEvent: {}
+[23.610991] (-) TimerEvent: {}
+[23.711486] (-) TimerEvent: {}
+[23.811960] (-) TimerEvent: {}
+[23.912483] (-) TimerEvent: {}
+[24.012960] (-) TimerEvent: {}
+[24.113443] (-) TimerEvent: {}
+[24.213879] (-) TimerEvent: {}
+[24.314326] (-) TimerEvent: {}
+[24.414818] (-) TimerEvent: {}
+[24.515278] (-) TimerEvent: {}
+[24.615779] (-) TimerEvent: {}
+[24.716246] (-) TimerEvent: {}
+[24.816618] (-) TimerEvent: {}
+[24.917140] (-) TimerEvent: {}
+[25.017621] (-) TimerEvent: {}
+[25.118215] (-) TimerEvent: {}
+[25.218878] (-) TimerEvent: {}
+[25.319344] (-) TimerEvent: {}
+[25.419987] (-) TimerEvent: {}
+[25.520893] (-) TimerEvent: {}
+[25.621561] (-) TimerEvent: {}
+[25.722313] (-) TimerEvent: {}
+[25.822830] (-) TimerEvent: {}
+[25.923851] (-) TimerEvent: {}
+[26.024854] (-) TimerEvent: {}
+[26.125977] (-) TimerEvent: {}
+[26.226990] (-) TimerEvent: {}
+[26.328110] (-) TimerEvent: {}
+[26.429335] (-) TimerEvent: {}
+[26.530783] (-) TimerEvent: {}
+[26.631236] (-) TimerEvent: {}
+[26.731756] (-) TimerEvent: {}
+[26.832970] (-) TimerEvent: {}
+[26.933966] (-) TimerEvent: {}
+[27.035386] (-) TimerEvent: {}
+[27.136238] (-) TimerEvent: {}
+[27.237285] (-) TimerEvent: {}
+[27.337869] (-) TimerEvent: {}
+[27.438896] (-) TimerEvent: {}
+[27.540028] (-) TimerEvent: {}
+[27.640584] (-) TimerEvent: {}
+[27.742655] (-) TimerEvent: {}
+[27.844800] (-) TimerEvent: {}
+[27.945362] (-) TimerEvent: {}
+[28.045922] (-) TimerEvent: {}
+[28.146501] (-) TimerEvent: {}
+[28.247181] (-) TimerEvent: {}
+[28.348442] (-) TimerEvent: {}
+[28.449569] (-) TimerEvent: {}
+[28.550723] (-) TimerEvent: {}
+[28.651230] (-) TimerEvent: {}
+[28.752275] (-) TimerEvent: {}
+[28.853316] (-) TimerEvent: {}
+[28.954446] (-) TimerEvent: {}
+[29.055539] (-) TimerEvent: {}
+[29.156574] (-) TimerEvent: {}
+[29.258065] (-) TimerEvent: {}
+[29.359230] (-) TimerEvent: {}
+[29.460122] (-) TimerEvent: {}
+[29.560772] (-) TimerEvent: {}
+[29.661295] (-) TimerEvent: {}
+[29.761881] (-) TimerEvent: {}
+[29.863221] (-) TimerEvent: {}
+[29.963740] (-) TimerEvent: {}
+[30.064559] (-) TimerEvent: {}
+[30.165583] (-) TimerEvent: {}
+[30.266740] (-) TimerEvent: {}
+[30.368026] (-) TimerEvent: {}
+[30.469073] (-) TimerEvent: {}
+[30.570109] (-) TimerEvent: {}
+[30.670916] (-) TimerEvent: {}
+[30.772196] (-) TimerEvent: {}
+[30.872744] (-) TimerEvent: {}
+[30.973303] (-) TimerEvent: {}
+[31.073809] (-) TimerEvent: {}
+[31.174216] (-) TimerEvent: {}
+[31.274742] (-) TimerEvent: {}
+[31.375263] (-) TimerEvent: {}
+[31.475773] (-) TimerEvent: {}
+[31.576198] (-) TimerEvent: {}
+[31.676657] (-) TimerEvent: {}
+[31.777108] (-) TimerEvent: {}
+[31.877610] (-) TimerEvent: {}
+[31.978162] (-) TimerEvent: {}
+[32.078757] (-) TimerEvent: {}
+[32.179196] (-) TimerEvent: {}
+[32.279688] (-) TimerEvent: {}
+[32.380130] (-) TimerEvent: {}
+[32.480578] (-) TimerEvent: {}
+[32.581034] (-) TimerEvent: {}
+[32.681469] (-) TimerEvent: {}
+[32.781871] (-) TimerEvent: {}
+[32.882371] (-) TimerEvent: {}
+[32.983067] (-) TimerEvent: {}
+[33.083560] (-) TimerEvent: {}
+[33.184046] (-) TimerEvent: {}
+[33.284474] (-) TimerEvent: {}
+[33.384929] (-) TimerEvent: {}
+[33.487911] (-) TimerEvent: {}
+[33.588873] (-) TimerEvent: {}
+[33.695388] (-) TimerEvent: {}
+[33.796972] (-) TimerEvent: {}
+[33.899708] (-) TimerEvent: {}
+[34.001976] (-) TimerEvent: {}
+[34.103784] (-) TimerEvent: {}
+[34.204355] (-) TimerEvent: {}
+[34.305013] (-) TimerEvent: {}
+[34.407861] (-) TimerEvent: {}
+[34.509581] (-) TimerEvent: {}
+[34.611689] (-) TimerEvent: {}
+[34.714747] (-) TimerEvent: {}
+[34.816357] (-) TimerEvent: {}
+[34.918364] (-) TimerEvent: {}
+[35.021251] (-) TimerEvent: {}
+[35.124571] (-) TimerEvent: {}
+[35.225354] (-) TimerEvent: {}
+[35.331800] (-) TimerEvent: {}
+[35.433427] (-) TimerEvent: {}
+[35.533915] (-) TimerEvent: {}
+[35.637099] (-) TimerEvent: {}
+[35.737789] (-) TimerEvent: {}
+[35.838568] (-) TimerEvent: {}
+[35.941520] (-) TimerEvent: {}
+[36.044711] (-) TimerEvent: {}
+[36.146417] (-) TimerEvent: {}
+[36.246966] (-) TimerEvent: {}
+[36.347457] (-) TimerEvent: {}
+[36.447937] (-) TimerEvent: {}
+[36.548387] (-) TimerEvent: {}
+[36.562877] (orbslam3) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking CXX executable mono\x1b[0m\n'}
+[36.648574] (-) TimerEvent: {}
+[36.749158] (-) TimerEvent: {}
+[36.849710] (-) TimerEvent: {}
+[36.950503] (-) TimerEvent: {}
+[37.051182] (-) TimerEvent: {}
+[37.151806] (-) TimerEvent: {}
+[37.252472] (-) TimerEvent: {}
+[37.353011] (-) TimerEvent: {}
+[37.453501] (-) TimerEvent: {}
+[37.553932] (-) TimerEvent: {}
+[37.654451] (-) TimerEvent: {}
+[37.755017] (-) TimerEvent: {}
+[37.855539] (-) TimerEvent: {}
+[37.956075] (-) TimerEvent: {}
+[38.056559] (-) TimerEvent: {}
+[38.157012] (-) TimerEvent: {}
+[38.257510] (-) TimerEvent: {}
+[38.358088] (-) TimerEvent: {}
+[38.458717] (-) TimerEvent: {}
+[38.559209] (-) TimerEvent: {}
+[38.659711] (-) TimerEvent: {}
+[38.760245] (-) TimerEvent: {}
+[38.860747] (-) TimerEvent: {}
+[38.971528] (-) TimerEvent: {}
+[39.047195] (orbslam3) StdoutLine: {'line': b'[100%] Built target mono\n'}
+[39.071604] (orbslam3) CommandEnded: {'returncode': 0}
+[39.072387] (-) TimerEvent: {}
+[39.074165] (orbslam3) JobProgress: {'identifier': 'orbslam3', 'progress': 'install'}
+[39.099628] (orbslam3) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/arya_fadhilah/asv_ws/build/orbslam3'], 'cwd': '/home/arya_fadhilah/asv_ws/build/orbslam3', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb4_description/share/'), ('USER', 'arya_fadhilah'), ('GIT_ASKPASS', '/home/arya_fadhilah/.vscode-server/bin/384ff7382de624fb94dbaf6da11977bba1ecd427/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/arya_fadhilah/asv_ws/install/turtlebot3_msgs/lib:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/arya_fadhilah/ORB_SLAM3/lib:/home/arya_fadhilah/ORB_SLAM3/lib'), ('HOME', '/home/arya_fadhilah'), ('OLDPWD', '/home/arya_fadhilah/asv_ws/hasil'), ('TERM_PROGRAM_VERSION', '1.94.2'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-56b765b8-1343-4cc1-9485-fa7b197dfe94.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/arya_fadhilah/.vscode-server/bin/384ff7382de624fb94dbaf6da11977bba1ecd427/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/arya_fadhilah/.vscode-server/bin/384ff7382de624fb94dbaf6da11977bba1ecd427/node'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/arya_fadhilah/colcon_ws/install:/home/arya_fadhilah/asv_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'arya_fadhilah'), ('NAME', 'AryaFadhilah'), ('WSL_INTEROP', '/run/WSL/566_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('CLAUDE_CODE_SSE_PORT', '57909'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/arya_fadhilah/.pixi/bin:/home/arya_fadhilah/.vscode-server/bin/384ff7382de624fb94dbaf6da11977bba1ecd427/bin/remote-cli:/home/arya_fadhilah/.local/bin:/home/arya_fadhilah/.pixi/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python313/Scripts/:/mnt/c/Python313/:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/Common Files/Autodesk Shared/Advance/:/mnt/c/Program Files (x86)/Common Files/Autodesk Shared/Advance/:/mnt/c/Program Files/MySQL/MySQL Server 8.0/bin/:/mnt/c/Program Files/nodejs/:/mnt/c/Users/User/AppData/Roaming/npm:/mnt/d/Bitvise SSH Client:/mnt/c/Program Files/usbipd-win/:/mnt/c/Program Files/PuTTY/:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Users/User/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/User/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/User/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/User/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/User/Infineon/LauncherService:/mnt/c/Users/User/AppData/Local/Programs/Microsoft VS Code/bin:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-631bd5ac0a.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/arya_fadhilah/asv_ws/install/turtlebot3:/home/arya_fadhilah/asv_ws/install/turtlebot3_teleop:/home/arya_fadhilah/asv_ws/install/turtlebot3_bringup:/home/arya_fadhilah/asv_ws/install/turtlebot3_node:/home/arya_fadhilah/asv_ws/install/turtlebot3_navigation2:/home/arya_fadhilah/asv_ws/install/turtlebot3_example:/home/arya_fadhilah/asv_ws/install/turtlebot3_msgs:/home/arya_fadhilah/asv_ws/install/turtlebot3_description:/home/arya_fadhilah/asv_ws/install/turtlebot3_cartographer:/home/arya_fadhilah/asv_ws/install/semantic_segmentation_node:/home/arya_fadhilah/asv_ws/install/sam_bot_description:/home/arya_fadhilah/asv_ws/install/py_pkg:/home/arya_fadhilah/asv_ws/install/orbslam3:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb4_sim:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb4_description:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb3_sim:/home/arya_fadhilah/asv_ws/install/nav2_lidar_ground_segmentation_demo:/home/arya_fadhilah/asv_ws/install/nav2_gps_waypoint_follower_demo:/home/arya_fadhilah/asv_ws/install/nav2_costmap_filters_demo:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_examples:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_custom_interfaces:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk:/home/arya_fadhilah/colcon_ws/install/orbslam3:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/arya_fadhilah/asv_ws/build/orbslam3'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/arya_fadhilah/asv_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/arya_fadhilah/asv_ws/build/turtlebot3_example:/home/arya_fadhilah/asv_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/arya_fadhilah/asv_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/arya_fadhilah/asv_ws/install/semantic_segmentation_node/lib/python3.10/site-packages:/home/arya_fadhilah/asv_ws/build/py_pkg:/home/arya_fadhilah/asv_ws/install/py_pkg/lib/python3.10/site-packages:/home/arya_fadhilah/asv_ws/install/nav2_gps_waypoint_follower_demo/lib/python3.10/site-packages:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/arya_fadhilah/asv_ws/install/turtlebot3:/home/arya_fadhilah/asv_ws/install/turtlebot3_bringup:/home/arya_fadhilah/asv_ws/install/turtlebot3_node:/home/arya_fadhilah/asv_ws/install/turtlebot3_navigation2:/home/arya_fadhilah/asv_ws/install/turtlebot3_msgs:/home/arya_fadhilah/asv_ws/install/turtlebot3_description:/home/arya_fadhilah/asv_ws/install/turtlebot3_cartographer:/home/arya_fadhilah/asv_ws/install/sam_bot_description:/home/arya_fadhilah/asv_ws/install/orbslam3:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb4_sim:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb4_description:/home/arya_fadhilah/asv_ws/install/nav2_minimal_tb3_sim:/home/arya_fadhilah/asv_ws/install/nav2_lidar_ground_segmentation_demo:/home/arya_fadhilah/asv_ws/install/nav2_costmap_filters_demo:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_examples:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk_custom_interfaces:/home/arya_fadhilah/asv_ws/install/dynamixel_sdk:/home/arya_fadhilah/colcon_ws/install/orbslam3:/home/arya_fadhilah/asv_ws/install/turtlebot3_teleop:/home/arya_fadhilah/asv_ws/install/turtlebot3_example:/home/arya_fadhilah/asv_ws/install/semantic_segmentation_node:/home/arya_fadhilah/asv_ws/install/py_pkg:/home/arya_fadhilah/asv_ws/install/nav2_gps_waypoint_follower_demo:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[39.113801] (orbslam3) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[39.115604] (orbslam3) StdoutLine: {'line': b'-- Installing: /home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/mono\n'}
+[39.153060] (orbslam3) StdoutLine: {'line': b'-- Set runtime path of "/home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/mono" to ""\n'}
+[39.159319] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/rgbd\n'}
+[39.162854] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/stereo\n'}
+[39.165498] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/lib/orbslam3/stereo-inertial\n'}
+[39.166035] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/ament_index/resource_index/package_run_dependencies/orbslam3\n'}
+[39.166447] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/ament_index/resource_index/parent_prefix_path/orbslam3\n'}
+[39.167018] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/environment/ament_prefix_path.sh\n'}
+[39.167470] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/environment/ament_prefix_path.dsv\n'}
+[39.167650] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/environment/path.sh\n'}
+[39.167786] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/environment/path.dsv\n'}
+[39.167916] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/local_setup.bash\n'}
+[39.168038] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/local_setup.sh\n'}
+[39.168154] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/local_setup.zsh\n'}
+[39.168269] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/local_setup.dsv\n'}
+[39.168385] (orbslam3) StdoutLine: {'line': b'-- Installing: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/package.dsv\n'}
+[39.169086] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/ament_index/resource_index/packages/orbslam3\n'}
+[39.169623] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/cmake/orbslam3Config.cmake\n'}
+[39.169787] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/cmake/orbslam3Config-version.cmake\n'}
+[39.169920] (orbslam3) StdoutLine: {'line': b'-- Up-to-date: /home/arya_fadhilah/asv_ws/install/orbslam3/share/orbslam3/package.xml\n'}
+[39.172528] (-) TimerEvent: {}
+[39.174921] (orbslam3) CommandEnded: {'returncode': 0}
+[39.270555] (orbslam3) JobEnded: {'identifier': 'orbslam3', 'rc': 0}
+[39.273901] (-) TimerEvent: {}
+[39.274156] (-) EventReactorShutdown: {}

@@ -1,0 +1,1 @@
+/home/arya_fadhilah/asv_ws/build/dynamixel_sdk_custom_interfaces/rosidl_generator_rs/dynamixel_sdk_custom_interfaces/rust/build.rs

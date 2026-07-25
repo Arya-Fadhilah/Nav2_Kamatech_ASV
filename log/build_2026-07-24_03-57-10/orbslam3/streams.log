@@ -1,0 +1,6 @@
+[0.064s] Invoking command in '/home/arya_fadhilah/asv_ws/build/orbslam3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arya_fadhilah/asv_ws/install/turtlebot3_teleop:/home/arya_fadhilah/asv_ws/install/turtlebot3_example:/home/arya_fadhilah/asv_ws/install/semantic_segmentation_node:/home/arya_fadhilah/asv_ws/install/py_pkg:/home/arya_fadhilah/asv_ws/install/nav2_gps_waypoint_follower_demo:/opt/ros/humble /usr/bin/cmake --build /home/arya_fadhilah/asv_ws/build/orbslam3 -- -j4 -l4
+[0.484s] [35m[1mConsolidate compiler generated dependencies of target mono[0m
+[0.638s] [  8%] [32mBuilding CXX object CMakeFiles/mono.dir/src/monocular/monocular-slam-node.cpp.o[0m
+[0.656s] [ 33%] Built target rgbd
+[0.658s] [ 58%] Built target stereo
+[0.668s] [ 83%] Built target stereo-inertial
