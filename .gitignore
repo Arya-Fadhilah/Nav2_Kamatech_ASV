@@ -1,0 +1,48 @@
+# =========================================================
+# Hasil build ROS2 (colcon) — regenerate otomatis via colcon build
+# =========================================================
+build/
+install/
+log/
+
+# =========================================================
+# Hasil build ORB_SLAM3 native (cmake) + Thirdparty
+# =========================================================
+src/ORB_SLAM3/build/
+src/ORB_SLAM3/Thirdparty/DBoW2/build/
+src/ORB_SLAM3/Thirdparty/g2o/build/
+src/ORB_SLAM3/Thirdparty/Sophus/build/
+
+# =========================================================
+# Dependency eksternal — clone terpisah sesuai README ORB-SLAM3 asli
+# =========================================================
+src/ORB_SLAM3/Pangolin/
+
+# =========================================================
+# Vocabulary file besar (>100MB, GitHub akan menolak push)
+# =========================================================
+src/ORB_SLAM3/Vocabulary/*.txt
+
+# =========================================================
+# Dataset — JANGAN di-track, download terpisah dari sumber resmi
+# (KITTI odometry benchmark, EuRoC MAV dataset, TUM-VI dataset)
+# =========================================================
+src/ORB_SLAM3/Examples/Monocular/sequences/
+src/ORB_SLAM3/Examples/Monocular-Inertial/TUM_IMU/
+src/ORB_SLAM3/Examples/Stereo-Inertial/TUM_IMU/
+
+# =========================================================
+# Backup lama & hasil eksperimen — sesuaikan lagi kalau ternyata
+# ada file penting yang perlu ikut (konfirmasi dulu isinya)
+# =========================================================
+src/ORB_SLAM3/Examples_old/
+hasil/
+
+# =========================================================
+# Umum
+# =========================================================
+*.pyc
+__pycache__/
+*.so
+*.o
+.vscode/
