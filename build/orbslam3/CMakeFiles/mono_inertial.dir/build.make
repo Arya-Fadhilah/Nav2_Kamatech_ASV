@@ -116,9 +116,9 @@ mono_inertial: /opt/ros/humble/lib/libnav_msgs__rosidl_typesupport_introspection
 mono_inertial: /opt/ros/humble/lib/libnav_msgs__rosidl_typesupport_cpp.so
 mono_inertial: /opt/ros/humble/lib/libnav_msgs__rosidl_generator_py.so
 mono_inertial: /opt/ros/humble/lib/libcv_bridge.so
-mono_inertial: /home/arya_fadhilah/ORB_SLAM3/lib/libORB_SLAM3.so
-mono_inertial: /home/arya_fadhilah/ORB_SLAM3/Thirdparty/DBoW2/lib/libDBoW2.so
-mono_inertial: /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/lib/libg2o.so
+mono_inertial: /home/arya_fadhilah/asv_ws/src/ORB_SLAM3/lib/libORB_SLAM3.so
+mono_inertial: /home/arya_fadhilah/asv_ws/src/ORB_SLAM3/Thirdparty/DBoW2/lib/libDBoW2.so
+mono_inertial: /home/arya_fadhilah/asv_ws/src/ORB_SLAM3/Thirdparty/g2o/lib/libg2o.so
 mono_inertial: /usr/local/lib/libpango_glgeometry.so.0.9.5
 mono_inertial: /usr/local/lib/libpango_python.so.0.9.5
 mono_inertial: /usr/local/lib/libpango_scene.so.0.9.5

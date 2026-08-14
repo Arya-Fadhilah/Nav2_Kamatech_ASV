@@ -1,1 +1,0 @@
-/home/arya_fadhilah/asv_ws/src/py_pkg/setup.py

@@ -1,1 +1,0 @@
-/home/arya_fadhilah/asv_ws/build/nav2_lidar_ground_segmentation_demo/ament_cmake_environment_hooks/local_setup.bash

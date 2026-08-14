@@ -151,9 +151,9 @@ stereo: /usr/lib/x86_64-linux-gnu/libopencv_viz.so.4.5.4d
 stereo: /usr/lib/x86_64-linux-gnu/libopencv_wechat_qrcode.so.4.5.4d
 stereo: /usr/lib/x86_64-linux-gnu/libopencv_xobjdetect.so.4.5.4d
 stereo: /usr/lib/x86_64-linux-gnu/libopencv_xphoto.so.4.5.4d
-stereo: /home/arya_fadhilah/ORB_SLAM3/lib/libORB_SLAM3.so
-stereo: /home/arya_fadhilah/ORB_SLAM3/Thirdparty/DBoW2/lib/libDBoW2.so
-stereo: /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/lib/libg2o.so
+stereo: /home/arya_fadhilah/asv_ws/src/ORB_SLAM3/lib/libORB_SLAM3.so
+stereo: /home/arya_fadhilah/asv_ws/src/ORB_SLAM3/Thirdparty/DBoW2/lib/libDBoW2.so
+stereo: /home/arya_fadhilah/asv_ws/src/ORB_SLAM3/Thirdparty/g2o/lib/libg2o.so
 stereo: /usr/local/lib/libpango_glgeometry.so.0.9.5
 stereo: /usr/local/lib/libpango_python.so.0.9.5
 stereo: /usr/local/lib/libpango_scene.so.0.9.5

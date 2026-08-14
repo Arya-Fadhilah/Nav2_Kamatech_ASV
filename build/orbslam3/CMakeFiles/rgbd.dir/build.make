@@ -116,9 +116,9 @@ rgbd: /opt/ros/humble/lib/libnav_msgs__rosidl_typesupport_cpp.so
 rgbd: /opt/ros/humble/lib/libnav_msgs__rosidl_generator_py.so
 rgbd: /opt/ros/humble/lib/libcv_bridge.so
 rgbd: /opt/ros/humble/lib/libmessage_filters.so
-rgbd: /home/arya_fadhilah/ORB_SLAM3/lib/libORB_SLAM3.so
-rgbd: /home/arya_fadhilah/ORB_SLAM3/Thirdparty/DBoW2/lib/libDBoW2.so
-rgbd: /home/arya_fadhilah/ORB_SLAM3/Thirdparty/g2o/lib/libg2o.so
+rgbd: /home/arya_fadhilah/asv_ws/src/ORB_SLAM3/lib/libORB_SLAM3.so
+rgbd: /home/arya_fadhilah/asv_ws/src/ORB_SLAM3/Thirdparty/DBoW2/lib/libDBoW2.so
+rgbd: /home/arya_fadhilah/asv_ws/src/ORB_SLAM3/Thirdparty/g2o/lib/libg2o.so
 rgbd: /usr/local/lib/libpango_glgeometry.so.0.9.5
 rgbd: /usr/local/lib/libpango_python.so.0.9.5
 rgbd: /usr/local/lib/libpango_scene.so.0.9.5

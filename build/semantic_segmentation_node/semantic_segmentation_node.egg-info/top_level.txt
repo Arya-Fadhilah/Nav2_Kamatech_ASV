@@ -1,1 +1,0 @@
-semantic_segmentation_node

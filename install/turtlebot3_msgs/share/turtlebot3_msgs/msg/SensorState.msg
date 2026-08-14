@@ -1,1 +1,0 @@
-/home/arya_fadhilah/asv_ws/src/turtlebot3_msgs/msg/SensorState.msg

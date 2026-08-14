@@ -1,1 +1,0 @@
-/home/arya_fadhilah/asv_ws/src/DynamixelSDK/ros/dynamixel_sdk_custom_interfaces/msg/SetPosition.msg
