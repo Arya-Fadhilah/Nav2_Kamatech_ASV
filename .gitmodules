@@ -7,3 +7,9 @@
 [submodule "src/navigation2_tutorials"]
 	path = src/navigation2_tutorials
 	url = https://github.com/Arya-Fadhilah/navigation2_tutorials.git
+[submodule "src/DynamixelSDK"]
+	path = src/DynamixelSDK
+	url = https://github.com/ROBOTIS-GIT/DynamixelSDK.git
+[submodule "src/nav2_minimal_turtlebot_simulation"]
+	path = src/nav2_minimal_turtlebot_simulation
+	url = https://github.com/ros-navigation/nav2_minimal_turtlebot_simulation.git
