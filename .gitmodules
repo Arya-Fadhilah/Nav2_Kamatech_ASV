@@ -13,3 +13,6 @@
 [submodule "src/nav2_minimal_turtlebot_simulation"]
 	path = src/nav2_minimal_turtlebot_simulation
 	url = https://github.com/ros-navigation/nav2_minimal_turtlebot_simulation.git
+[submodule "src/turtlebot3"]
+	path = src/turtlebot3
+	url = https://github.com/ROBOTIS-GIT/turtlebot3.git
