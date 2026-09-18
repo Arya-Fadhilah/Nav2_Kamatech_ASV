@@ -1,8 +1,8 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_euroc_tum/mono-inertial-file-slam-node.cpp.o"
-  "CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_euroc_tum/mono-inertial-file-slam-node.cpp.o.d"
-  "CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_euroc_tum/mono_inertial_file_debug.cpp.o"
-  "CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_euroc_tum/mono_inertial_file_debug.cpp.o.d"
+  "CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_testing/mono-inertial-file-slam-node.cpp.o"
+  "CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_testing/mono-inertial-file-slam-node.cpp.o.d"
+  "CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_testing/mono_inertial_file_debug.cpp.o"
+  "CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_testing/mono_inertial_file_debug.cpp.o.d"
   "mono_inertial_file_debug"
   "mono_inertial_file_debug.pdb"
 )

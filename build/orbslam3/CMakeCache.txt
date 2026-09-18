@@ -313,9 +313,6 @@ Python3_EXECUTABLE:FILEPATH=/usr/bin/python3
 //Name of the computer/site where compile is being run
 SITE:STRING=AryaFadhilah
 
-//No help, variable specified on the command line.
-Sophus_DIR:UNINITIALIZED=/home/arya_fadhilah/asv_ws/src/ORB_SLAM3/Thirdparty/Sophus/build
-
 //Path to a file.
 Sophus_INCLUDE_DIR:PATH=/home/arya_fadhilah/asv_ws/src/ORB_SLAM3/Thirdparty/Sophus
 

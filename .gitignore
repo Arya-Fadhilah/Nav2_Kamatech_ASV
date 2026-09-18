@@ -1,7 +1,11 @@
-# Build artifacts colcon
 build/
 install/
 log/
-
-# Hasil testing/eksekusi SLAM - tidak masuk git
-usvinland_results/
+logs/
+bags/
+*.ply
+*.pgm
+CameraTrajectory.txt
+KeyFrameTrajectory.txt
+frames_*.gv
+frames_*.pdf

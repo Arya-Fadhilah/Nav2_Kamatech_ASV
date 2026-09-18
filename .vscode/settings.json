@@ -1,4 +1,4 @@
 {
     "cmake.ignoreCMakeListsMissing": true,
-    "gitdoc.enabled": true
+    "gitdoc.enabled": false
 }

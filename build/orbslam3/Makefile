@@ -288,101 +288,101 @@ stereo-inertial/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/stereo-inertial.dir/build.make CMakeFiles/stereo-inertial.dir/build
 .PHONY : stereo-inertial/fast
 
-src/mono_imu_euroc_tum/mono-inertial-file-slam-node.o: src/mono_imu_euroc_tum/mono-inertial-file-slam-node.cpp.o
-.PHONY : src/mono_imu_euroc_tum/mono-inertial-file-slam-node.o
+src/mono_imu_testing/mono-inertial-file-slam-node.o: src/mono_imu_testing/mono-inertial-file-slam-node.cpp.o
+.PHONY : src/mono_imu_testing/mono-inertial-file-slam-node.o
 
 # target to build an object file
-src/mono_imu_euroc_tum/mono-inertial-file-slam-node.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mono_inertial_file_debug.dir/build.make CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_euroc_tum/mono-inertial-file-slam-node.cpp.o
-.PHONY : src/mono_imu_euroc_tum/mono-inertial-file-slam-node.cpp.o
+src/mono_imu_testing/mono-inertial-file-slam-node.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mono_inertial_file_debug.dir/build.make CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_testing/mono-inertial-file-slam-node.cpp.o
+.PHONY : src/mono_imu_testing/mono-inertial-file-slam-node.cpp.o
 
-src/mono_imu_euroc_tum/mono-inertial-file-slam-node.i: src/mono_imu_euroc_tum/mono-inertial-file-slam-node.cpp.i
-.PHONY : src/mono_imu_euroc_tum/mono-inertial-file-slam-node.i
+src/mono_imu_testing/mono-inertial-file-slam-node.i: src/mono_imu_testing/mono-inertial-file-slam-node.cpp.i
+.PHONY : src/mono_imu_testing/mono-inertial-file-slam-node.i
 
 # target to preprocess a source file
-src/mono_imu_euroc_tum/mono-inertial-file-slam-node.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mono_inertial_file_debug.dir/build.make CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_euroc_tum/mono-inertial-file-slam-node.cpp.i
-.PHONY : src/mono_imu_euroc_tum/mono-inertial-file-slam-node.cpp.i
+src/mono_imu_testing/mono-inertial-file-slam-node.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mono_inertial_file_debug.dir/build.make CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_testing/mono-inertial-file-slam-node.cpp.i
+.PHONY : src/mono_imu_testing/mono-inertial-file-slam-node.cpp.i
 
-src/mono_imu_euroc_tum/mono-inertial-file-slam-node.s: src/mono_imu_euroc_tum/mono-inertial-file-slam-node.cpp.s
-.PHONY : src/mono_imu_euroc_tum/mono-inertial-file-slam-node.s
+src/mono_imu_testing/mono-inertial-file-slam-node.s: src/mono_imu_testing/mono-inertial-file-slam-node.cpp.s
+.PHONY : src/mono_imu_testing/mono-inertial-file-slam-node.s
 
 # target to generate assembly for a file
-src/mono_imu_euroc_tum/mono-inertial-file-slam-node.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mono_inertial_file_debug.dir/build.make CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_euroc_tum/mono-inertial-file-slam-node.cpp.s
-.PHONY : src/mono_imu_euroc_tum/mono-inertial-file-slam-node.cpp.s
+src/mono_imu_testing/mono-inertial-file-slam-node.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mono_inertial_file_debug.dir/build.make CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_testing/mono-inertial-file-slam-node.cpp.s
+.PHONY : src/mono_imu_testing/mono-inertial-file-slam-node.cpp.s
 
-src/mono_imu_euroc_tum/mono_inertial_file_debug.o: src/mono_imu_euroc_tum/mono_inertial_file_debug.cpp.o
-.PHONY : src/mono_imu_euroc_tum/mono_inertial_file_debug.o
+src/mono_imu_testing/mono_inertial_file_debug.o: src/mono_imu_testing/mono_inertial_file_debug.cpp.o
+.PHONY : src/mono_imu_testing/mono_inertial_file_debug.o
 
 # target to build an object file
-src/mono_imu_euroc_tum/mono_inertial_file_debug.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mono_inertial_file_debug.dir/build.make CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_euroc_tum/mono_inertial_file_debug.cpp.o
-.PHONY : src/mono_imu_euroc_tum/mono_inertial_file_debug.cpp.o
+src/mono_imu_testing/mono_inertial_file_debug.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mono_inertial_file_debug.dir/build.make CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_testing/mono_inertial_file_debug.cpp.o
+.PHONY : src/mono_imu_testing/mono_inertial_file_debug.cpp.o
 
-src/mono_imu_euroc_tum/mono_inertial_file_debug.i: src/mono_imu_euroc_tum/mono_inertial_file_debug.cpp.i
-.PHONY : src/mono_imu_euroc_tum/mono_inertial_file_debug.i
+src/mono_imu_testing/mono_inertial_file_debug.i: src/mono_imu_testing/mono_inertial_file_debug.cpp.i
+.PHONY : src/mono_imu_testing/mono_inertial_file_debug.i
 
 # target to preprocess a source file
-src/mono_imu_euroc_tum/mono_inertial_file_debug.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mono_inertial_file_debug.dir/build.make CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_euroc_tum/mono_inertial_file_debug.cpp.i
-.PHONY : src/mono_imu_euroc_tum/mono_inertial_file_debug.cpp.i
+src/mono_imu_testing/mono_inertial_file_debug.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mono_inertial_file_debug.dir/build.make CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_testing/mono_inertial_file_debug.cpp.i
+.PHONY : src/mono_imu_testing/mono_inertial_file_debug.cpp.i
 
-src/mono_imu_euroc_tum/mono_inertial_file_debug.s: src/mono_imu_euroc_tum/mono_inertial_file_debug.cpp.s
-.PHONY : src/mono_imu_euroc_tum/mono_inertial_file_debug.s
+src/mono_imu_testing/mono_inertial_file_debug.s: src/mono_imu_testing/mono_inertial_file_debug.cpp.s
+.PHONY : src/mono_imu_testing/mono_inertial_file_debug.s
 
 # target to generate assembly for a file
-src/mono_imu_euroc_tum/mono_inertial_file_debug.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mono_inertial_file_debug.dir/build.make CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_euroc_tum/mono_inertial_file_debug.cpp.s
-.PHONY : src/mono_imu_euroc_tum/mono_inertial_file_debug.cpp.s
+src/mono_imu_testing/mono_inertial_file_debug.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mono_inertial_file_debug.dir/build.make CMakeFiles/mono_inertial_file_debug.dir/src/mono_imu_testing/mono_inertial_file_debug.cpp.s
+.PHONY : src/mono_imu_testing/mono_inertial_file_debug.cpp.s
 
-src/mono_kitti/kitti-file-slam-node.o: src/mono_kitti/kitti-file-slam-node.cpp.o
-.PHONY : src/mono_kitti/kitti-file-slam-node.o
+src/mono_testing/kitti-file-slam-node.o: src/mono_testing/kitti-file-slam-node.cpp.o
+.PHONY : src/mono_testing/kitti-file-slam-node.o
 
 # target to build an object file
-src/mono_kitti/kitti-file-slam-node.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/kitti_file_debug.dir/build.make CMakeFiles/kitti_file_debug.dir/src/mono_kitti/kitti-file-slam-node.cpp.o
-.PHONY : src/mono_kitti/kitti-file-slam-node.cpp.o
+src/mono_testing/kitti-file-slam-node.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kitti_file_debug.dir/build.make CMakeFiles/kitti_file_debug.dir/src/mono_testing/kitti-file-slam-node.cpp.o
+.PHONY : src/mono_testing/kitti-file-slam-node.cpp.o
 
-src/mono_kitti/kitti-file-slam-node.i: src/mono_kitti/kitti-file-slam-node.cpp.i
-.PHONY : src/mono_kitti/kitti-file-slam-node.i
+src/mono_testing/kitti-file-slam-node.i: src/mono_testing/kitti-file-slam-node.cpp.i
+.PHONY : src/mono_testing/kitti-file-slam-node.i
 
 # target to preprocess a source file
-src/mono_kitti/kitti-file-slam-node.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/kitti_file_debug.dir/build.make CMakeFiles/kitti_file_debug.dir/src/mono_kitti/kitti-file-slam-node.cpp.i
-.PHONY : src/mono_kitti/kitti-file-slam-node.cpp.i
+src/mono_testing/kitti-file-slam-node.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kitti_file_debug.dir/build.make CMakeFiles/kitti_file_debug.dir/src/mono_testing/kitti-file-slam-node.cpp.i
+.PHONY : src/mono_testing/kitti-file-slam-node.cpp.i
 
-src/mono_kitti/kitti-file-slam-node.s: src/mono_kitti/kitti-file-slam-node.cpp.s
-.PHONY : src/mono_kitti/kitti-file-slam-node.s
+src/mono_testing/kitti-file-slam-node.s: src/mono_testing/kitti-file-slam-node.cpp.s
+.PHONY : src/mono_testing/kitti-file-slam-node.s
 
 # target to generate assembly for a file
-src/mono_kitti/kitti-file-slam-node.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/kitti_file_debug.dir/build.make CMakeFiles/kitti_file_debug.dir/src/mono_kitti/kitti-file-slam-node.cpp.s
-.PHONY : src/mono_kitti/kitti-file-slam-node.cpp.s
+src/mono_testing/kitti-file-slam-node.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kitti_file_debug.dir/build.make CMakeFiles/kitti_file_debug.dir/src/mono_testing/kitti-file-slam-node.cpp.s
+.PHONY : src/mono_testing/kitti-file-slam-node.cpp.s
 
-src/mono_kitti/kitti_file_debug.o: src/mono_kitti/kitti_file_debug.cpp.o
-.PHONY : src/mono_kitti/kitti_file_debug.o
+src/mono_testing/kitti_file_debug.o: src/mono_testing/kitti_file_debug.cpp.o
+.PHONY : src/mono_testing/kitti_file_debug.o
 
 # target to build an object file
-src/mono_kitti/kitti_file_debug.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/kitti_file_debug.dir/build.make CMakeFiles/kitti_file_debug.dir/src/mono_kitti/kitti_file_debug.cpp.o
-.PHONY : src/mono_kitti/kitti_file_debug.cpp.o
+src/mono_testing/kitti_file_debug.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kitti_file_debug.dir/build.make CMakeFiles/kitti_file_debug.dir/src/mono_testing/kitti_file_debug.cpp.o
+.PHONY : src/mono_testing/kitti_file_debug.cpp.o
 
-src/mono_kitti/kitti_file_debug.i: src/mono_kitti/kitti_file_debug.cpp.i
-.PHONY : src/mono_kitti/kitti_file_debug.i
+src/mono_testing/kitti_file_debug.i: src/mono_testing/kitti_file_debug.cpp.i
+.PHONY : src/mono_testing/kitti_file_debug.i
 
 # target to preprocess a source file
-src/mono_kitti/kitti_file_debug.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/kitti_file_debug.dir/build.make CMakeFiles/kitti_file_debug.dir/src/mono_kitti/kitti_file_debug.cpp.i
-.PHONY : src/mono_kitti/kitti_file_debug.cpp.i
+src/mono_testing/kitti_file_debug.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kitti_file_debug.dir/build.make CMakeFiles/kitti_file_debug.dir/src/mono_testing/kitti_file_debug.cpp.i
+.PHONY : src/mono_testing/kitti_file_debug.cpp.i
 
-src/mono_kitti/kitti_file_debug.s: src/mono_kitti/kitti_file_debug.cpp.s
-.PHONY : src/mono_kitti/kitti_file_debug.s
+src/mono_testing/kitti_file_debug.s: src/mono_testing/kitti_file_debug.cpp.s
+.PHONY : src/mono_testing/kitti_file_debug.s
 
 # target to generate assembly for a file
-src/mono_kitti/kitti_file_debug.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/kitti_file_debug.dir/build.make CMakeFiles/kitti_file_debug.dir/src/mono_kitti/kitti_file_debug.cpp.s
-.PHONY : src/mono_kitti/kitti_file_debug.cpp.s
+src/mono_testing/kitti_file_debug.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kitti_file_debug.dir/build.make CMakeFiles/kitti_file_debug.dir/src/mono_testing/kitti_file_debug.cpp.s
+.PHONY : src/mono_testing/kitti_file_debug.cpp.s
 
 src/monocular-inertial/mono_inertial.o: src/monocular-inertial/mono_inertial.cpp.o
 .PHONY : src/monocular-inertial/mono_inertial.o
@@ -646,18 +646,18 @@ help:
 	@echo "... rgbd"
 	@echo "... stereo"
 	@echo "... stereo-inertial"
-	@echo "... src/mono_imu_euroc_tum/mono-inertial-file-slam-node.o"
-	@echo "... src/mono_imu_euroc_tum/mono-inertial-file-slam-node.i"
-	@echo "... src/mono_imu_euroc_tum/mono-inertial-file-slam-node.s"
-	@echo "... src/mono_imu_euroc_tum/mono_inertial_file_debug.o"
-	@echo "... src/mono_imu_euroc_tum/mono_inertial_file_debug.i"
-	@echo "... src/mono_imu_euroc_tum/mono_inertial_file_debug.s"
-	@echo "... src/mono_kitti/kitti-file-slam-node.o"
-	@echo "... src/mono_kitti/kitti-file-slam-node.i"
-	@echo "... src/mono_kitti/kitti-file-slam-node.s"
-	@echo "... src/mono_kitti/kitti_file_debug.o"
-	@echo "... src/mono_kitti/kitti_file_debug.i"
-	@echo "... src/mono_kitti/kitti_file_debug.s"
+	@echo "... src/mono_imu_testing/mono-inertial-file-slam-node.o"
+	@echo "... src/mono_imu_testing/mono-inertial-file-slam-node.i"
+	@echo "... src/mono_imu_testing/mono-inertial-file-slam-node.s"
+	@echo "... src/mono_imu_testing/mono_inertial_file_debug.o"
+	@echo "... src/mono_imu_testing/mono_inertial_file_debug.i"
+	@echo "... src/mono_imu_testing/mono_inertial_file_debug.s"
+	@echo "... src/mono_testing/kitti-file-slam-node.o"
+	@echo "... src/mono_testing/kitti-file-slam-node.i"
+	@echo "... src/mono_testing/kitti-file-slam-node.s"
+	@echo "... src/mono_testing/kitti_file_debug.o"
+	@echo "... src/mono_testing/kitti_file_debug.i"
+	@echo "... src/mono_testing/kitti_file_debug.s"
 	@echo "... src/monocular-inertial/mono_inertial.o"
 	@echo "... src/monocular-inertial/mono_inertial.i"
 	@echo "... src/monocular-inertial/mono_inertial.s"

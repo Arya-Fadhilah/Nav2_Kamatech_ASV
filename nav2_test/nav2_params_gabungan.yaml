@@ -190,16 +190,29 @@ local_costmap:
       obstacle_layer:
         plugin: "nav2_costmap_2d::ObstacleLayer"
         enabled: True
-        observation_sources: orb_slam3_points
-        orb_slam3_points:
+        observation_sources: orb_tracked orb_map
+
+        orb_tracked:
           topic: /point_cloud
+          sensor_frame: base_link
           data_type: "PointCloud2"
           marking: true
-          clearing: false    # <- sengaja false, sesuai diskusi soal sparse VSLAM points
-          min_obstacle_height: 0.05
-          max_obstacle_height: 2.0
-          obstacle_range: 8.0
-          raytrace_range: 8.0
+          clearing: true
+          min_obstacle_height: -2.5
+          max_obstacle_height: 1.0
+          obstacle_max_range: 30.0
+          raytrace_max_range: 30.0
+
+        orb_map:
+          topic: /point_cloud_map
+          sensor_frame: base_link
+          data_type: "PointCloud2"
+          marking: true
+          clearing: false
+          min_obstacle_height: -1.1
+          max_obstacle_height: -0.61
+          obstacle_max_range: 30.0
+          raytrace_max_range: 30.0
       always_send_full_costmap: True
  
 global_costmap:
@@ -213,23 +226,36 @@ global_costmap:
       robot_radius: 0.22   # <- TODO: ganti ke radius ASV asli
       resolution: 0.1
       rolling_window: true    
-      width: 50               
+      width: 50              
       height: 50
       track_unknown_space: true
       plugins: ["obstacle_layer", "inflation_layer"]   # <- static_layer dihapus juga di sini
       obstacle_layer:
         plugin: "nav2_costmap_2d::ObstacleLayer"
         enabled: True
-        observation_sources: orb_slam3_points
-        orb_slam3_points:
+        observation_sources: orb_map orb_tracked
+
+        orb_tracked:
           topic: /point_cloud
+          sensor_frame: base_link
+          data_type: "PointCloud2"
+          marking: true
+          clearing: true
+          min_obstacle_height: -2.5
+          max_obstacle_height: 1.0
+          obstacle_max_range: 30.0
+          raytrace_max_range: 30.0
+
+        orb_map:
+          topic: /point_cloud_map
+          sensor_frame: base_link
           data_type: "PointCloud2"
           marking: true
           clearing: false
-          min_obstacle_height: 0.05
-          max_obstacle_height: 2.0
-          obstacle_range: 8.0
-          raytrace_range: 8.0
+          min_obstacle_height: -1.1
+          max_obstacle_height: -0.61
+          obstacle_max_range: 30.0
+          raytrace_max_range: 30.0
       inflation_layer:
         plugin: "nav2_costmap_2d::InflationLayer"
         cost_scaling_factor: 3.0
