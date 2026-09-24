@@ -16,3 +16,12 @@ log/
 *.bak
 __pycache__/
 *.pyc
+
+# Dependensi Nav2 yang dibangun dari sumber di Jetson — jangan di-track
+/src/behaviortree_cpp_v3/
+/src/bond_core/
+/src/geographic_info/
+/src/diagnostics/
+/src/navigation2/
+/deps/
+/src/gscam2/
