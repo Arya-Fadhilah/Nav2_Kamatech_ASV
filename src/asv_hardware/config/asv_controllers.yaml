@@ -1,0 +1,107 @@
+# =============================================================================
+#  Konfigurasi controller_manager untuk ASV katamaran dua thruster.
+#
+#  Rantai perintah:
+#    Nav2 -> /cmd_vel -> diff_drive_controller -> perintah kecepatan sendi
+#    -> AsvSystemHardware::write() -> effort [-1,1] -> backend.
+# =============================================================================
+
+controller_manager:
+  ros__parameters:
+    # 50 Hz. write() dipanggil sesering ini, jadi di backend serial
+    # inilah laju frame yang masuk ke Raspi. Samakan dengan ekspektasi
+    # watchdog firmware: timeout firmware harus beberapa kali 1/50 s,
+    # bukan sepersekian.
+    update_rate: 50
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    asv_base_controller:
+      type: diff_drive_controller/DiffDriveController
+
+
+asv_base_controller:
+  ros__parameters:
+
+    # Nama sendi harus sama dengan <joint> di tag <ros2_control>, dan
+    # urutannya menentukan indeks LEFT/RIGHT di kode C++.
+    left_wheel_names:  ["prop_joint_left"]
+    right_wheel_names: ["prop_joint_right"]
+
+    # FIKSI YANG DISENGAJA, BUKAN BESARAN FISIK.
+    # diff_drive_controller menghitung perintah sendi sebagai
+    # v_sisi / wheel_radius, dalam rad/s. Dengan wheel_radius = 1.0,
+    # angka yang masuk ke hw_commands_ secara NUMERIK sama dengan v_sisi
+    # dalam m/s, dan itulah yang diasumsikan VelocityToEffort().
+    # Propeler ASV ini diameternya 60 mm, bukan 2 m.
+    # JANGAN pernah menyebut 1.0 ini sebagai radius fisik di naskah;
+    # sebut sebagai faktor skala satuan.
+    wheel_radius: 1.0
+
+    # Ini BESARAN FISIK: jarak antar lambung dari CAD, 0.35 m.
+    # Sama dengan parameter 'beam' di thrust_allocator lama.
+    wheel_separation: 0.35
+
+    wheel_separation_multiplier: 1.0
+    left_wheel_radius_multiplier: 1.0
+    right_wheel_radius_multiplier: 1.0
+
+    # WAJIB true. read() tidak punya umpan balik sama sekali (tidak ada
+    # encoder di thruster, dan topic thrust VRX tulis-saja), jadi state
+    # hanyalah gema dari perintah. Dengan open_loop true, controller
+    # menghitung odometri dari perintah, bukan dari "umpan balik" palsu itu.
+    open_loop: true
+
+    # WAJIB false. Kalau true, diff_drive_controller jadi PENERBIT KETIGA
+    # transform odom -> base_link, bertabrakan dengan odom_from_sim dan
+    # nanti dengan ORB-SLAM3. Satu edge TF dengan beberapa penerbit
+    # berkedip TANPA pesan error apa pun.
+    enable_odom_tf: false
+
+    # Odometri dari controller ini tidak dipakai sama sekali; dia
+    # diterbitkan ke topic terpisah supaya tidak menimpa /odom.
+    # Sumber odometri yang dipakai: /odom dari odom_from_sim (tahap uji)
+    # atau dari ORB-SLAM3 (tahap akhir).
+    odom_frame_id: odom_wheel_unused
+    base_frame_id: wamv/base_link
+    publish_rate: 50.0
+
+    # Nav2 Humble menerbitkan geometry_msgs/Twist di /cmd_vel, bukan
+    # TwistStamped. Kalau true, controller tidak akan menerima apa pun
+    # dan kapal diam tanpa pesan error.
+    use_stamped_vel: false
+
+    # ASV underactuated: tidak bisa menyamping, jadi vy diabaikan oleh
+    # kinematika diferensial. Pastikan controller Nav2 dikonfigurasi
+    # sebagai differential, bukan omni.
+    cmd_vel_timeout: 0.5
+
+    # Pembatas di sisi controller. Ini LAPISAN KEEMPAT pembatas kecepatan
+    # setelah desired_linear_vel Nav2, velocity_smoother, dan clamp effort
+    # di write(). Kalau kapal terasa lebih lambat dari perintah, periksa
+    # keempatnya, jangan cuma satu.
+    linear:
+      x:
+        has_velocity_limits: true
+        max_velocity: 0.6          # m/s, samakan dengan desired_linear_vel Nav2
+        min_velocity: -0.3
+        has_acceleration_limits: true
+        max_acceleration: 0.5
+        min_acceleration: -0.5
+    angular:
+      z:
+        has_velocity_limits: true
+        max_velocity: 0.8          # rad/s
+        min_velocity: -0.8
+        has_acceleration_limits: true
+        max_acceleration: 1.0
+        min_acceleration: -1.0
+
+
+joint_state_broadcaster:
+  ros__parameters:
+    # Dibiarkan tanpa parameter: default-nya menyiarkan semua interface
+    # yang tersedia, yaitu dua sendi propeler. Sendi lain di model
+    # semuanya fixed, jadi tidak muncul di sini.
+    {}

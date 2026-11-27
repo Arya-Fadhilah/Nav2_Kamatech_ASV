@@ -10,3 +10,7 @@ KeyFrameTrajectory.txt
 frames_*.gv
 frames_*.pdf
 allan_raw.csv
+build/
+install/
+log/
+*.bak

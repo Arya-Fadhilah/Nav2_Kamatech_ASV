@@ -1,0 +1,77 @@
+# =============================================================================
+#  ekf_global.yaml  --  EKF global, mengisi TF  map -> odom
+# =============================================================================
+#
+#  PERAN: menahan hanyut jangka panjang memakai GPS. Filter ini BOLEH
+#  melompat; itu memang tugasnya. Lompatan diserap di map -> odom, sehingga
+#  odom -> base_link yang dipakai costmap lokal tetap mulus.
+#
+#  MASUKAN:
+#    odom0 = /odometry/gps    (posisi absolut hasil navsat_transform)
+#    imu0  = IMU              (yaw absolut + laju yaw + percepatan)
+#    odom1 = /odometry/model  (kecepatan, sama seperti di ekf lokal)
+#
+#  Perhatikan imu0_relative DI SINI false, berbeda dengan ekf lokal.
+#  Di frame map kita butuh heading ABSOLUT, bukan relatif terhadap pose awal,
+#  karena posisi GPS datang dalam ENU absolut. Kalau yaw-nya relatif,
+#  lintasan akan terotasi terhadap GPS dan EKF akan terus bertengkar
+#  dengan dirinya sendiri.
+# =============================================================================
+
+ekf_filter_node_map:
+  ros__parameters:
+    use_sim_time: true
+
+    frequency: 30.0
+    sensor_timeout: 0.2
+    two_d_mode: true
+
+    transform_time_offset: 0.0
+    transform_timeout: 0.0
+
+    print_diagnostics: true
+    debug: false
+    publish_tf: true
+
+    map_frame: map
+    odom_frame: odom
+    base_link_frame: wamv/base_link
+    world_frame: map          # <- ini yang membuatnya jadi EKF GLOBAL
+
+    # ------------------------------------------------------ posisi dari GPS
+    odom0: /odometry/gps
+    odom0_config: [true,  true,  false,
+                   false, false, false,
+                   false, false, false,
+                   false, false, false,
+                   false, false, false]
+    odom0_differential: false
+    odom0_relative: false
+    odom0_queue_size: 10
+    # Bobotnya datang dari kovarians pesan. Kovarians itu berasal dari
+    # node gps_covariance, bukan dari Gazebo: msgs::NavSat tidak punya
+    # medan kovarians sama sekali, jadi tanpa node itu nilainya nol dan
+    # EKF akan menganggap GPS sempurna.
+
+    # ---------------------------------------------------------------- IMU
+    imu0: /imu/data
+    imu0_config: [false, false, false,
+                  false, false, true,
+                  false, false, false,
+                  false, false, true,
+                  true,  false, false]
+    imu0_differential: false
+    imu0_relative: false
+    imu0_queue_size: 50
+    imu0_remove_gravitational_acceleration: true
+
+    # ------------------------------------------------- kecepatan dari model
+    odom1: /odometry/model
+    odom1_config: [false, false, false,
+                   false, false, false,
+                   true,  true,  false,
+                   false, false, true,
+                   false, false, false]
+    odom1_differential: false
+    odom1_relative: false
+    odom1_queue_size: 10

@@ -1,0 +1,105 @@
+capture_directory: "~"
+fixed_frame: map
+target_frame: map
+fix_orientation: false
+rotate_90: false
+enable_antialiasing: true
+show_displays: true
+show_status_bar: true
+show_capture_tools: true
+window_width: 1354
+window_height: 695
+panel_width: 380
+view_scale: 0.0957567915
+min_view_scale: 9.99999975e-06
+max_view_scale: 100000
+offset_x: -16.128973
+offset_y: -19.0391922
+use_latest_transforms: true
+background: "#a0a0a4"
+image_transport: raw
+displays:
+  - type: mapviz_plugins/tile_map
+    name: citra satelit
+    config:
+      visible: true
+      collapsed: false
+      custom_sources:
+        - base_url: https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{level}/{y}/{x}
+          max_zoom: 19
+          name: esri_world_imagery
+          type: wmts
+      bing_api_key: ""
+      stadia_api_key: ""
+      source: esri_world_imagery
+  - type: mapviz_plugins/point_click_publisher
+    name: klik waypoint
+    config:
+      visible: true
+      collapsed: false
+      topic: clicked_point
+      output_frame: wgs84
+  - type: mapviz_plugins/tf_frame
+    name: posisi kapal
+    config:
+      visible: true
+      collapsed: false
+      frame: wamv/base_link
+      color: "#00ff00"
+      draw_style: arrows
+      position_tolerance: 0
+      buffer_size: 0
+      static_arrow_sizes: true
+      arrow_size: 30
+  - type: mapviz_plugins/navsat
+    name: fix GPS
+    config:
+      visible: true
+      collapsed: false
+      topic: /gps/fix
+      color: "#80d0ff"
+      draw_style: points
+      position_tolerance: 0
+      buffer_size: 0
+      qos_depth: 10
+      qos_history: 1
+      qos_reliability: 1
+      qos_durability: 2
+  - type: mapviz_plugins/draw_marker
+    name: new display
+    config:
+      visible: true
+      collapsed: false
+      frame: map
+      topic: /mapviz_waypoints
+      type: 0
+      namespace: mapviz_drawn
+      id: 0
+      color: "#00ff00"
+      alpha: 1
+      scale: 1
+      vertices:
+        - [3.0908711999654841, 7.9474881291389465]
+        - [10.736972615122802, 6.7711648344993591]
+  - type: mapviz_plugins/marker
+    name: new display
+    config:
+      visible: true
+      collapsed: false
+      topic: /mission_markers
+      use_pixel_scale: false
+      qos_depth: 10
+      qos_history: 1
+      qos_reliability: 1
+      qos_durability: 1
+  - type: mapviz_plugins/path
+    name: new display
+    config:
+      visible: true
+      collapsed: false
+      topic: /mission_plan
+      color: "#00ff00"
+      qos_depth: 10
+      qos_history: 1
+      qos_reliability: 1
+      qos_durability: 2

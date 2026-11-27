@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<!-- Descriptor pluginlib.
+     Nilai atribut path="asv_hardware" harus sama dengan nama target
+     add_library() di CMakeLists.txt, dan atribut name="..." harus sama
+     dengan string yang ditulis di <plugin> di dalam tag <ros2_control>
+     pada xacro. Kalau salah satu tidak cocok, controller_manager gagal
+     dengan "class not found" tanpa menyebut mana yang keliru. -->
+<library path="asv_hardware">
+  <class
+    name="asv_hardware/AsvSystemHardware"
+    type="asv_hardware::AsvSystemHardware"
+    base_class_type="hardware_interface::SystemInterface">
+    <description>
+      SystemInterface ASV dua thruster. Memetakan perintah kecepatan per
+      sisi menjadi effort ternormalisasi [-1, 1], lalu mengirimkannya ke
+      salah satu dari dua backend: topic gaya dorong VRX (newton) untuk
+      simulasi, atau serial teks untuk Raspi di hardware.
+    </description>
+  </class>
+</library>

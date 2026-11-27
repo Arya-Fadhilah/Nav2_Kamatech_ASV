@@ -1,0 +1,81 @@
+# =============================================================================
+#  ekf_local.yaml  --  EKF lokal, mengisi TF  odom -> wamv/base_link
+# =============================================================================
+#
+#  PERAN: menghasilkan pose yang HALUS dan KONTINU untuk costmap lokal Nav2.
+#  Filter ini TIDAK BOLEH menerima koreksi absolut (GPS). Kalau GPS masuk ke
+#  sini, pose-nya akan melompat setiap fix datang, dan costmap lokal ikut
+#  melompat. Semua koreksi absolut ditaruh di ekf_global.
+#
+#  MASUKAN:
+#    imu0  = IMU simulasi (yaw relatif, laju yaw, percepatan x)
+#    odom0 = /odometry/model, kecepatan hasil model dari perintah cmd_vel
+#
+#  KENAPA odom0 ADA DAN KENAPA INI PERLU KAMU TULIS DI SKRIPSI:
+#    Kapal ini tidak punya enkoder roda. Tanpa satu pun sumber KECEPATAN,
+#    EKF lokal hanya punya akselerometer, dan posisi lahir dari integrasi
+#    ganda. Galat percepatan sekecil apa pun tumbuh kuadratik; di sesi
+#    sebelumnya terukur hanyut sekitar 0,06 m/s saat kapal diam.
+#    /odometry/model menutup lubang itu dengan "pseudo-measurement" kecepatan
+#    yang diturunkan dari perintah, BUKAN dari ground truth. Ini sah karena
+#    cmd_vel juga tersedia di kapal asli; yang TIDAK sah adalah memakai
+#    /odom_ground_truth sebagai masukan estimator.
+#    Konsekuensi yang harus kamu nyatakan terbuka: estimasi kecepatan jadi
+#    optimistis, karena slip dan arus tidak termodelkan.
+# =============================================================================
+
+ekf_filter_node_odom:
+  ros__parameters:
+    use_sim_time: true
+
+    frequency: 30.0
+    sensor_timeout: 0.2
+    two_d_mode: true          # air tenang, gelombang gain 0 -> gerak bidang.
+                              # Ini asumsi, dan asumsinya sah HANYA selama
+                              # kondisi uji tetap air tenang.
+
+    transform_time_offset: 0.0
+    transform_timeout: 0.0
+
+    print_diagnostics: true
+    debug: false
+    publish_tf: true
+
+    map_frame: map
+    odom_frame: odom
+    base_link_frame: wamv/base_link
+    world_frame: odom         # <- ini yang membuatnya jadi EKF LOKAL
+
+    # ---------------------------------------------------------------- IMU
+    imu0: /imu/data
+    # urutan state: x, y, z, roll, pitch, yaw, vx, vy, vz,
+    #               vroll, vpitch, vyaw, ax, ay, az
+    imu0_config: [false, false, false,
+                  false, false, true,
+                  false, false, false,
+                  false, false, true,
+                  true,  false, false]
+    imu0_differential: false
+    imu0_relative: true       # yaw dihitung relatif terhadap pembacaan
+                              # pertama -> frame odom mulai di nol, dan
+                              # odom tetap jadi frame yang "lahir" di titik
+                              # start, sesuai REP-105.
+    imu0_queue_size: 50
+    imu0_remove_gravitational_acceleration: true
+
+    # ------------------------------------------------- kecepatan dari model
+    odom0: /odometry/model
+    odom0_config: [false, false, false,
+                   false, false, false,
+                   true,  true,  false,
+                   false, false, true,
+                   false, false, false]
+    odom0_differential: false
+    odom0_relative: false
+    odom0_queue_size: 10
+
+    # process_noise_covariance dan initial_estimate_covariance sengaja
+    # dibiarkan default. Menyalin matriks 15x15 dengan tangan itu sumber
+    # typo diam-diam, dan defaultnya sudah masuk akal untuk kasus ini.
+    # Kalau nanti perlu disetel, setel SETELAH ada data hanyut terukur,
+    # bukan sebelumnya.

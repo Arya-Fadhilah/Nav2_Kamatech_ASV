@@ -1,0 +1,53 @@
+<!--
+  Salinan navigate_through_poses_w_replanning_and_recovery.xml bawaan Nav2
+  Humble, dengan SATU perubahan:
+
+      <RemovePassedGoals ... robot_base_frame="wamv/base_link"/>
+
+  Kenapa perlu: port `robot_base_frame` di RemovePassedGoals punya default
+  "base_link" yang ditulis mati di remove_passed_goals_action.hpp, dan
+  bt_navigator TIDAK pernah menaruh parameter robot_base_frame miliknya ke
+  blackboard. Jadi nilai di nav2_asv.yaml tidak pernah sampai ke node ini,
+  dan navigasi gagal dengan:
+
+      No Transform available Error looking up target frame: "base_link"
+
+  BT node ini hanya ada di pohon navigate_through_poses, bukan di
+  navigate_to_pose, dan itu sebabnya misi satu-goal selama ini jalan normal.
+
+  Ganti "wamv/base_link" kalau nama frame kapalmu berbeda. Cek dengan:
+      ros2 param get /local_costmap/local_costmap robot_base_frame
+-->
+<root main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <RecoveryNode number_of_retries="6" name="NavigateRecovery">
+      <PipelineSequence name="NavigateWithReplanning">
+        <RateController hz="0.333">
+          <RecoveryNode number_of_retries="1" name="ComputePathThroughPoses">
+            <ReactiveSequence>
+              <RemovePassedGoals input_goals="{goals}" output_goals="{goals}" radius="0.7" robot_base_frame="wamv/base_link"/>
+              <ComputePathThroughPoses goals="{goals}" path="{path}" planner_id="GridBased"/>
+            </ReactiveSequence>
+            <ClearEntireCostmap name="ClearGlobalCostmap-Context" service_name="global_costmap/clear_entirely_global_costmap"/>
+          </RecoveryNode>
+        </RateController>
+        <RecoveryNode number_of_retries="1" name="FollowPath">
+          <FollowPath path="{path}" controller_id="FollowPath"/>
+          <ClearEntireCostmap name="ClearLocalCostmap-Context" service_name="local_costmap/clear_entirely_local_costmap"/>
+        </RecoveryNode>
+      </PipelineSequence>
+      <ReactiveFallback name="RecoveryFallback">
+        <GoalUpdated/>
+        <RoundRobin name="RecoveryActions">
+          <Sequence name="ClearingActions">
+            <ClearEntireCostmap name="ClearLocalCostmap-Subtree" service_name="local_costmap/clear_entirely_local_costmap"/>
+            <ClearEntireCostmap name="ClearGlobalCostmap-Subtree" service_name="global_costmap/clear_entirely_global_costmap"/>
+          </Sequence>
+          <Spin spin_dist="1.57"/>
+          <Wait wait_duration="5"/>
+          <BackUp backup_dist="0.30" backup_speed="0.05"/>
+        </RoundRobin>
+      </ReactiveFallback>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>

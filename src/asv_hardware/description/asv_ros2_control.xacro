@@ -1,0 +1,203 @@
+<?xml version="1.0"?>
+<!-- =============================================================================
+     asv_ros2_control.xacro
+
+     HANYA berisi blok <ros2_control>. Geometri robot (link, joint, massa,
+     inersia, sensor, plugin VRX) TETAP tinggal di
+     asv_description/urdf/asv.urdf.xacro.
+
+     KENAPA TIDAK MENYALIN URDF KE SINI.
+     Rancangan awal menaruh description/asv.urdf.xacro di dalam paket ini,
+     yang berarti ada DUA salinan geometri ASV di dua paket. Dua salinan
+     akan menyimpang diam-diam begitu salah satunya diubah, misalnya
+     posisi kamera digeser di satu file saja, lalu ekstrinsik kamera-IMU
+     yang dipakai ORB-SLAM3 jadi salah tanpa gejala yang kelihatan.
+     Jadi satu sumber kebenaran: geometri di asv_description, blok
+     ros2_control di sini, disatukan lewat xacro:include.
+
+     CARA MEMAKAI. Di asv_description/urdf/asv.urdf.xacro, tambahkan:
+
+       <xacro:arg name="use_ros2_control" default="false"/>
+       <xacro:arg name="hw_backend"      default="gz_topic"/>
+       <xacro:arg name="max_speed"       default="0.6"/>
+
+       <xacro:if value="$(arg use_ros2_control)">
+         <xacro:include filename="$(find asv_hardware)/description/asv_ros2_control.xacro"/>
+         <xacro:asv_ros2_control
+             backend="$(arg hw_backend)"
+             max_speed="$(arg max_speed)"/>
+       </xacro:if>
+
+     Taruh blok itu SETELAH kedua prop_joint_* terdefinisi, dan pastikan
+     enable_thrusters bernilai true, sebab tanpa sendi propeler, nama joint di
+     bawah tidak punya pasangan di URDF dan robot_state_publisher akan
+     mengeluh.
+
+     CATATAN PENTING SOAL SIMULASI.
+     Blok ini TIDAK memakai gz_ros2_control. Sudah diverifikasi di sumber
+     gz-sim (systems/thruster/Thruster.cc): gaya dorong dihasilkan plugin
+     lewat link.AddWorldWrench(), bukan akibat sendi propeler berputar.
+     Link prop_* cuma cakram dummy tanpa model hidrodinamika. Jadi kalau
+     gz_ros2_control mengklaim prop_joint_* dan plugin Thruster VRX
+     dilepas, propelernya berputar dan kapal TIDAK bergerak. Plugin
+     Thruster VRX di asv.urdf.xacro WAJIB tetap ada, dan AsvSystemHardware
+     berbicara ke topic thrust-nya.
+     ============================================================================= -->
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:macro name="asv_ros2_control"
+               params="backend:=gz_topic
+                       max_speed:=2.72
+                       max_yaw_rate:=1.285
+                       cmd_vel_topic:=/cmd_vel
+                       beam:=0.35
+                       max_linear_vel:=0.6
+                       min_linear_vel:=-0.3
+                       max_angular_vel:=0.8
+                       max_linear_accel:=0.5
+                       max_angular_accel:=1.0
+                       cmd_timeout:=0.5
+                       max_thrust:=25.0
+                       min_thrust:=-18.0
+                       thrust_exponent:=2.0
+                       left_pwm_min:=1000
+                       left_pwm_neutral:=1500
+                       left_pwm_max:=2000
+                       right_pwm_min:=1000
+                       right_pwm_neutral:=1500
+                       right_pwm_max:=2000
+                       publish_pwm:=true
+                       left_pwm_topic:=/asv/thrusters/left/pwm
+                       right_pwm_topic:=/asv/thrusters/right/pwm
+                       effort_deadband:=0.0
+                       left_reversed:=false
+                       right_reversed:=false
+                       serial_device:=/dev/ttyUSB0
+                       serial_baud:=115200
+                       left_thrust_topic:=/wamv/thrusters/left/thrust
+                       right_thrust_topic:=/wamv/thrusters/right/thrust">
+
+    <ros2_control name="AsvSystem" type="system">
+
+      <hardware>
+        <!-- String ini harus sama persis dengan atribut name="..." di
+             asv_hardware.xml. -->
+        <plugin>asv_hardware/AsvSystemHardware</plugin>
+
+        <!-- "gz_topic" untuk simulasi VRX, "serial" untuk hardware.
+             Ini SATU-SATUNYA yang membedakan sim dan robot asli. -->
+        <param name="backend">${backend}</param>
+
+        <!-- Kecepatan maju (m/s) yang dianggap setara effort 1.0.
+             BELUM TERUKUR, lihat catatan di asv_controllers.yaml.
+             Nilai ini adalah pembagi; nol akan ditolak saat on_init. -->
+        <param name="max_speed">${max_speed}</param>
+        
+        <!-- Normalisasi kanal yaw, TERPISAH dari max_speed.
+             max_speed    2.72  m/s   dari thrust penuh 50 N
+             max_yaw_rate 1.285 rad/s dari effort diferensial penuh
+             Keduanya diturunkan dari koefisien drag yang masih
+             placeholder; ganti dengan hasil ukur. -->
+        <param name="max_yaw_rate">${max_yaw_rate}</param>
+
+        <!-- Hardware ini BERLANGGANAN /cmd_vel sendiri; tidak ada
+             diff_drive_controller dan tidak ada relay topic. -->
+        <param name="cmd_vel_topic">${cmd_vel_topic}</param>
+
+        <!-- Jarak antar lambung (m) dari CAD. Besaran fisik, dipakai untuk
+             mixing diferensial: v_sisi = vx +- wz*beam/2. -->
+        <param name="beam">${beam}</param>
+
+        <!-- Pembatas kecepatan dan percepatan. Dulu ini disediakan
+             diff_drive_controller; sekarang tanggung jawab file C++-nya.
+             min_linear_vel negatif dan berbeda dari max: propeler kurang
+             efisien saat mundur. -->
+        <param name="max_linear_vel">${max_linear_vel}</param>
+        <param name="min_linear_vel">${min_linear_vel}</param>
+        <param name="max_angular_vel">${max_angular_vel}</param>
+        <param name="max_linear_accel">${max_linear_accel}</param>
+        <param name="max_angular_accel">${max_angular_accel}</param>
+
+        <!-- Detik tanpa cmd_vel -> thrust dinolkan. Untuk kapal ini bukan
+             fitur opsional. Di hardware, watchdog firmware tetap WAJIB ada
+             terpisah, karena skenario bahayanya adalah proses ini mati. -->
+        <param name="cmd_timeout">${cmd_timeout}</param>
+
+        <!-- Harus sama dengan max_thrust_cmd dan min_thrust_cmd di plugin
+             Thruster pada asv.urdf.xacro. Kalau tidak, Gazebo memotong
+             nilainya diam-diam dan effort 1.0 tidak menghasilkan dorongan
+             penuh. Asimetris karena propeler kurang efisien saat mundur. -->
+        <param name="max_thrust">${max_thrust}</param>
+        <param name="min_thrust">${min_thrust}</param>
+
+        <!-- Pangkat kurva PWM ke thrust. 2.0 = kuadratik, sesuai fisika
+             propeler (T = k*rho*D^4*w^2 dengan putaran ESC open-loop
+             kira-kira sebanding duty). 1.0 mengembalikan perilaku linear
+             versi sebelumnya, untuk pembanding. -->
+        <param name="thrust_exponent">${thrust_exponent}</param>
+
+        <!-- Kalibrasi ESC per sisi, diambil dari esc_config.txt di Raspi.
+             Rumus pemetaannya salinan speed_to_pulse_width() di firmware:
+             linear, tanpa deadband, asimetris maju dan mundur.
+
+             PERINGATAN: esc_config.txt yang ada sekarang memakai
+             LEFT_PWM_MAX=1500, yang SAMA dengan LEFT_PWM_NEUTRAL. Dengan
+             nilai itu span maju sisi kiri nol dan thruster kiri tidak bisa
+             maju sama sekali (perintah 'up' membuat kapal berputar, bukan
+             maju). Default di sini memakai 2000 (nilai yang benar);
+             masukkan 1500 lewat argumen kalau sengaja mau membuktikan
+             efek konfig yang rusak itu di simulasi. -->
+        <param name="left_pwm_min">${left_pwm_min}</param>
+        <param name="left_pwm_neutral">${left_pwm_neutral}</param>
+        <param name="left_pwm_max">${left_pwm_max}</param>
+        <param name="right_pwm_min">${right_pwm_min}</param>
+        <param name="right_pwm_neutral">${right_pwm_neutral}</param>
+        <param name="right_pwm_max">${right_pwm_max}</param>
+
+        <!-- Terbitkan lebar pulsa yang dihitung. Di backend serial ini
+             PREDIKSI atas apa yang mestinya dikeluarkan Raspi dengan
+             kalibrasi yang sama, bukan hasil ukur. Berguna untuk
+             dibandingkan dengan log Raspi saat validasi nanti. -->
+        <param name="publish_pwm">${publish_pwm}</param>
+        <param name="left_pwm_topic">${left_pwm_topic}</param>
+        <param name="right_pwm_topic">${right_pwm_topic}</param>
+
+        <!-- DEFAULT 0.0, karena firmware Raspi tidak punya deadband sama
+             sekali. Nilai bukan-nol membuat simulasi berbeda dari hardware
+             pada effort kecil. -->
+        <param name="effort_deadband">${effort_deadband}</param>
+
+        <!-- Satu thruster sering terpasang cermin dari yang lain, dan itu
+             tidak kelihatan dari kode. Sediakan sejak awal, lebih mudah
+             daripada mengejar bug "kapal berputar padahal diminta maju". -->
+        <param name="left_reversed">${left_reversed}</param>
+        <param name="right_reversed">${right_reversed}</param>
+
+        <!-- Dipakai hanya kalau backend = serial. -->
+        <param name="serial_device">${serial_device}</param>
+        <param name="serial_baud">${serial_baud}</param>
+
+        <!-- Dipakai hanya kalau backend = gz_topic. -->
+        <param name="left_thrust_topic">${left_thrust_topic}</param>
+        <param name="right_thrust_topic">${right_thrust_topic}</param>
+      </hardware>
+
+      <!-- Urutan joint menentukan indeks LEFT=0 dan RIGHT=1 di kode C++.
+           Jangan ditukar. -->
+      <joint name="prop_joint_left">
+        <command_interface name="velocity"/>
+        <state_interface name="position"/>
+        <state_interface name="velocity"/>
+      </joint>
+
+      <joint name="prop_joint_right">
+        <command_interface name="velocity"/>
+        <state_interface name="position"/>
+        <state_interface name="velocity"/>
+      </joint>
+
+    </ros2_control>
+
+  </xacro:macro>
+
+</robot>
