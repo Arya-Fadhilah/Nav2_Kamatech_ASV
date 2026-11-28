@@ -1,0 +1,5 @@
+distro: 22.04
+gcc:    11
+glibc:  2.35
+python: 3.10.12
+cmake:  3.22.1
