@@ -115,17 +115,20 @@ hardware_interface::CallbackReturn AsvSystemHardware::on_init(
 
   RCLCPP_INFO(
     logger_,
-    "AsvSystemHardware siap. backend=%s cmd_vel=%s max_speed=%.3f m/s "
-    "beam=%.3f m thrust=[%.1f, %.1f] N deadband=%.3f reversed=[%d, %d]",
-    backend_.c_str(), cmd_vel_topic_.c_str(), max_speed_, beam_,
-    min_thrust_, max_thrust_, effort_deadband_,
-    static_cast<int>(left_reversed_), static_cast<int>(right_reversed_));
+    "AsvSystemHardware siap. backend=%s thrust=[%.1f, %.1f] N "
+    "exponent=%.2f deadband=%.3f reversed=[%d, %d] timeout=%.2f s",
+    backend_.c_str(), min_thrust_, max_thrust_, thrust_exponent_,
+    effort_deadband_, static_cast<int>(left_reversed_),
+    static_cast<int>(right_reversed_), cmd_timeout_);
   RCLCPP_INFO(
     logger_,
-    "Batas: vx [%.2f, %.2f] m/s, wz +-%.2f rad/s, "
-    "accel vx %.2f m/s^2, accel wz %.2f rad/s^2, timeout %.2f s",
-    min_linear_vel_, max_linear_vel_, max_angular_vel_,
-    max_linear_accel_, max_angular_accel_, cmd_timeout_);
+    "Masukan: effort ternormalisasi per sisi. Dinamika balik, alokasi, dan "
+    "inversi propeler dikerjakan node asv_control/thrust_allocator. Kelas "
+    "ini MENSIMULASIKAN ESC, motor, propeler, dan air.");
+  if (max_effort_rate_ > 0.0) {
+    RCLCPP_INFO(
+      logger_, "Pembatas laju effort aktif: %.2f per detik.", max_effort_rate_);
+  }
   RCLCPP_INFO(
     logger_,
     "PWM kiri  %.0f/%.0f/%.0f us (min/neutral/max), span maju %.0f us",
@@ -156,19 +159,14 @@ bool AsvSystemHardware::ReadParams()
   }
 
   try {
-    max_speed_         = std::stod(ParamStr(p, "max_speed", "2.72"));
-    max_yaw_rate_      = std::stod(ParamStr(p, "max_yaw_rate", "1.285"));
-    beam_              = std::stod(ParamStr(p, "beam", "0.35"));
-    max_linear_vel_    = std::stod(ParamStr(p, "max_linear_vel", "0.6"));
-    min_linear_vel_    = std::stod(ParamStr(p, "min_linear_vel", "-0.3"));
-    max_angular_vel_   = std::stod(ParamStr(p, "max_angular_vel", "0.8"));
-    max_linear_accel_  = std::stod(ParamStr(p, "max_linear_accel", "0.5"));
-    max_angular_accel_ = std::stod(ParamStr(p, "max_angular_accel", "1.0"));
     cmd_timeout_       = std::stod(ParamStr(p, "cmd_timeout", "0.5"));
     max_thrust_        = std::stod(ParamStr(p, "max_thrust", "25.0"));
     min_thrust_        = std::stod(ParamStr(p, "min_thrust", "-18.0"));
     effort_deadband_   = std::stod(ParamStr(p, "effort_deadband", "0.0"));
     thrust_exponent_   = std::stod(ParamStr(p, "thrust_exponent", "2.0"));
+
+    // Batas AKTUATOR, bukan batas manuver. 0.0 = mati.
+    max_effort_rate_   = std::stod(ParamStr(p, "max_effort_rate", "0.0"));
     serial_baud_       = std::stoi(ParamStr(p, "serial_baud", "115200"));
 
     pwm_cal_[LEFT].min      = std::stod(ParamStr(p, "left_pwm_min",      "1000.0"));
@@ -188,32 +186,12 @@ bool AsvSystemHardware::ReadParams()
   left_pwm_topic_  = ParamStr(p, "left_pwm_topic",  "/asv/thrusters/left/pwm");
   right_pwm_topic_ = ParamStr(p, "right_pwm_topic", "/asv/thrusters/right/pwm");
   serial_device_  = ParamStr(p, "serial_device", "/dev/ttyUSB0");
-  cmd_vel_topic_  = ParamStr(p, "cmd_vel_topic", "/cmd_vel");
+  left_effort_cmd_topic_  =
+    ParamStr(p, "left_effort_cmd_topic",  "/asv/thrusters/left/effort");
+  right_effort_cmd_topic_ =
+    ParamStr(p, "right_effort_cmd_topic", "/asv/thrusters/right/effort");
   left_topic_     = ParamStr(p, "left_thrust_topic",  "/wamv/thrusters/left/thrust");
   right_topic_    = ParamStr(p, "right_thrust_topic", "/wamv/thrusters/right/thrust");
-
-  // max_speed adalah pembagi. Nol atau negatif bikin pembagian nol, dan
-  // inf/nan akan mengalir sampai ke thruster -- tolak di sini.
-  if (max_speed_ <= 1e-6) {
-    RCLCPP_FATAL(
-      logger_,
-      "max_speed=%.6f tidak sah. Nilai ini pembagi normalisasi "
-      "(effort = v_sisi / max_speed) dan harus > 0.", max_speed_);
-    return false;
-  }
-  
-  if (max_yaw_rate_ <= 1e-6) {
-    RCLCPP_FATAL(
-      logger_,
-      "max_yaw_rate=%.6f tidak sah. Nilai ini pembagi normalisasi yaw "
-      "(e_yaw = wz / max_yaw_rate) dan harus > 0.", max_yaw_rate_);
-    return false;
-  }
-
-  if (beam_ <= 1e-6) {
-    RCLCPP_FATAL(logger_, "beam=%.6f tidak sah, harus > 0.", beam_);
-    return false;
-  }
 
   if (min_thrust_ >= 0.0 || max_thrust_ <= 0.0) {
     RCLCPP_FATAL(
@@ -273,17 +251,15 @@ hardware_interface::CallbackReturn AsvSystemHardware::on_activate(
 {
   hw_commands_.fill(0.0);
   hw_velocities_.fill(0.0);
-  applied_vx_ = 0.0;
-  applied_wz_ = 0.0;
+  applied_effort_.fill(0.0);
   have_cmd_ = false;
   warned_stale_ = false;
   {
     std::lock_guard<std::mutex> lk(cmd_mutex_);
-    cmd_vx_ = 0.0;
-    cmd_wz_ = 0.0;
+    effort_cmd_.fill(0.0);
   }
 
-  // Node dulu: dia yang memegang subscription /cmd_vel di KEDUA backend,
+  // Node dulu: dia yang memegang subscription effort di KEDUA backend,
   // dan juga publisher thrust di backend gz_topic.
   if (SetupNode() != hardware_interface::CallbackReturn::SUCCESS) {
     return hardware_interface::CallbackReturn::ERROR;
@@ -323,7 +299,8 @@ hardware_interface::CallbackReturn AsvSystemHardware::on_deactivate(
   pub_right_.reset();
   pub_pwm_left_.reset();
   pub_pwm_right_.reset();
-  sub_cmd_vel_.reset();
+  sub_effort_left_.reset();
+  sub_effort_right_.reset();
   executor_.reset();
   node_.reset();
 
@@ -346,9 +323,12 @@ hardware_interface::CallbackReturn AsvSystemHardware::SetupNode()
   // QoS sama dengan yang dipakai diff_drive_controller (SystemDefaults:
   // reliable, depth 10), supaya perilakunya cocok dengan publisher yang
   // sudah terbukti bekerja -- Nav2 dan 'ros2 topic pub'.
-  sub_cmd_vel_ = node_->create_subscription<geometry_msgs::msg::Twist>(
-    cmd_vel_topic_, rclcpp::SystemDefaultsQoS(),
-    std::bind(&AsvSystemHardware::OnCmdVel, this, std::placeholders::_1));
+  sub_effort_left_ = node_->create_subscription<std_msgs::msg::Float64>(
+    left_effort_cmd_topic_, rclcpp::SystemDefaultsQoS(),
+    [this](const std_msgs::msg::Float64::SharedPtr m) { OnEffortCmd(m, LEFT); });
+  sub_effort_right_ = node_->create_subscription<std_msgs::msg::Float64>(
+    right_effort_cmd_topic_, rclcpp::SystemDefaultsQoS(),
+    [this](const std_msgs::msg::Float64::SharedPtr m) { OnEffortCmd(m, RIGHT); });
 
   // Subscription WAJIB di-spin. Executor ditaruh di thread sendiri supaya
   // tidak mengganggu loop real-time controller_manager.
@@ -369,35 +349,28 @@ hardware_interface::CallbackReturn AsvSystemHardware::SetupNode()
       (backend_ == "serial") ? " [PREDIKSI, bukan hasil ukur Raspi]" : "");
   }
 
-  RCLCPP_INFO(logger_, "Berlangganan %s", cmd_vel_topic_.c_str());
+  RCLCPP_INFO(
+    logger_, "Berlangganan perintah effort: %s dan %s ([-1, 1])",
+    left_effort_cmd_topic_.c_str(), right_effort_cmd_topic_.c_str());
   return hardware_interface::CallbackReturn::SUCCESS;
 }
 
-void AsvSystemHardware::OnCmdVel(const geometry_msgs::msg::Twist::SharedPtr msg)
+void AsvSystemHardware::OnEffortCmd(
+  const std_msgs::msg::Float64::SharedPtr msg, std::size_t side)
 {
-  // Dipanggil dari thread executor. Jangan lakukan apa pun yang berat,
-  // dan jangan menyentuh jam -- pewaktuan dikerjakan di write() dengan
-  // jam controller_manager.
-  if (!std::isfinite(msg->linear.x) || !std::isfinite(msg->angular.z)) {
+  // Dipanggil dari thread executor. Jangan lakukan apa pun yang berat, dan
+  // jangan menyentuh jam -- pewaktuan dikerjakan di write() dengan jam
+  // controller_manager.
+  if (!std::isfinite(msg->data)) {
     RCLCPP_WARN_THROTTLE(
       logger_, clock_, 2000,
-      "cmd_vel memuat nilai non-finite, diabaikan.");
+      "Perintah effort sisi %zu bukan nilai berhingga, diabaikan.", side);
     return;
-  }
-
-  if (std::fabs(msg->linear.y) > 1e-6 && !warned_vy_) {
-    RCLCPP_WARN(
-      logger_,
-      "cmd_vel memuat linear.y=%.3f dan diabaikan. ASV dua thruster tidak "
-      "bisa bergerak menyamping. Pastikan controller Nav2 dikonfigurasi "
-      "sebagai differential, bukan omni.", msg->linear.y);
-    warned_vy_ = true;
   }
 
   {
     std::lock_guard<std::mutex> lk(cmd_mutex_);
-    cmd_vx_ = msg->linear.x;
-    cmd_wz_ = msg->angular.z;
+    effort_cmd_[side] = msg->data;
   }
   cmd_seq_.fetch_add(1, std::memory_order_release);
 }
@@ -439,20 +412,22 @@ AsvSystemHardware::export_command_interfaces()
 hardware_interface::return_type AsvSystemHardware::read(
   const rclcpp::Time & /*time*/, const rclcpp::Duration & period)
 {
-  // Tidak ada encoder di thruster, dan topic thrust VRX bersifat tulis-saja.
-  // Jadi tidak ada umpan balik: state adalah kecepatan per sisi yang
-  // DITERAPKAN setelah pembatasan, bukan yang diminta. Itu angka paling
-  // informatif yang tersedia, dan membuat joint_state_broadcaster berguna.
+  // TIDAK ADA UMPAN BALIK. Thruster tanpa enkoder, topic thrust VRX
+  // tulis-saja, dan serial ke Raspi satu arah. Yang dilaporkan di sini
+  // adalah EFFORT yang terakhir diterapkan -- bukan kecepatan sendi, bukan
+  // besaran fisik apa pun. Dia dipasang di interface "velocity" semata
+  // karena joint_state_broadcaster menuntut ada isinya, dan nilai itu yang
+  // paling informatif di antara yang tersedia.
+  //
+  // Jangan memakai angka ini sebagai pengukuran di Bab 4.
   const double dt = period.seconds();
-  const double v_left  = applied_vx_ - applied_wz_ * beam_ / 2.0;
-  const double v_right = applied_vx_ + applied_wz_ * beam_ / 2.0;
 
-  hw_velocities_[LEFT]  = v_left;
-  hw_velocities_[RIGHT] = v_right;
-
-  if (dt > 0.0 && dt < 1.0) {
-    hw_positions_[LEFT]  += v_left * dt;
-    hw_positions_[RIGHT] += v_right * dt;
+  for (std::size_t i = 0; i < N_SIDES; ++i) {
+    hw_velocities_[i] = applied_effort_[i];
+    if (dt > 0.0 && dt < 1.0) {
+      // Akumulator pembukuan, bukan sudut propeler.
+      hw_positions_[i] += applied_effort_[i] * dt;
+    }
   }
   return hardware_interface::return_type::OK;
 }
@@ -464,7 +439,7 @@ hardware_interface::return_type AsvSystemHardware::read(
 hardware_interface::return_type AsvSystemHardware::write(
   const rclcpp::Time & time, const rclcpp::Duration & period)
 {
-  // --- 1. ambil perintah terakhir dan tentukan apakah masih segar ---
+  // --- 1. ambil perintah gaya terakhir dan tentukan apakah masih segar ---
   const uint64_t seq = cmd_seq_.load(std::memory_order_acquire);
   if (seq != last_seen_seq_) {
     last_seen_seq_ = seq;
@@ -473,8 +448,7 @@ hardware_interface::return_type AsvSystemHardware::write(
     warned_stale_ = false;
   }
 
-  double target_vx = 0.0;
-  double target_wz = 0.0;
+  std::array<double, N_SIDES> target{};   // effort [-1, 1]
 
   bool stale = true;
   if (have_cmd_) {
@@ -482,39 +456,52 @@ hardware_interface::return_type AsvSystemHardware::write(
     stale = (age > cmd_timeout_);
     if (!stale) {
       std::lock_guard<std::mutex> lk(cmd_mutex_);
-      target_vx = cmd_vx_;
-      target_wz = cmd_wz_;
+      target = effort_cmd_;
     } else if (!warned_stale_) {
       RCLCPP_WARN(
         logger_,
-        "Tidak ada cmd_vel selama %.2f s (> timeout %.2f s). Thrust dinolkan.",
+        "Tidak ada perintah effort selama %.2f s (> timeout %.2f s). Thrust "
+        "dinolkan. Cek apakah node thrust_allocator masih hidup.",
         age, cmd_timeout_);
       warned_stale_ = true;
     }
   }
 
-  // --- 2. batas kecepatan lalu batas percepatan ---
-  ApplyLimits(target_vx, target_wz, period.seconds());
+  // --- 2. klem defensif ke [-1, 1] dan deadband.
+  //         Allocator sudah membatasi effort secara konstruksi; ini jaring
+  //         pengaman kalau sumbernya lain (misal 'ros2 topic pub'). ---
+  for (std::size_t i = 0; i < N_SIDES; ++i) {
+    if (!std::isfinite(target[i])) { target[i] = 0.0; }
+    target[i] = std::max(-1.0, std::min(1.0, target[i]));
+    if (std::fabs(target[i]) < effort_deadband_) { target[i] = 0.0; }
+  }
 
-  // --- 3. mixing DI RUANG EFFORT, dua normalisasi terpisah.
-  //         Lapisan IDENTIK di sim dan hardware; inilah yang transfer. ---
-  std::array<double, N_SIDES> effort = MixToEffort(applied_vx_, applied_wz_);
+  // --- 3. pembatas laju effort, kalau dinyalakan. Melindungi ESC, bukan
+  //         membatasi manuver -- batas manuver ada di allocator. ---
+  const double dt = period.seconds();
+  std::array<double, N_SIDES> effort{};
+  for (std::size_t i = 0; i < N_SIDES; ++i) {
+    effort[i] = (max_effort_rate_ > 0.0)
+      ? RateLimit(applied_effort_[i], target[i], max_effort_rate_, dt)
+      : target[i];
+  }
 
   if (left_reversed_)  { effort[LEFT]  = -effort[LEFT]; }
   if (right_reversed_) { effort[RIGHT] = -effort[RIGHT]; }
+  applied_effort_ = effort;   // dilaporkan read()
 
-  // --- 4. effort -> PWM. Rumusnya salinan firmware Raspi. ---
+  // --- 4. TAHAP 4: effort -> PWM. Rumusnya salinan firmware Raspi. ---
   std::array<double, N_SIDES> pwm{};
   pwm[LEFT]  = EffortToPwm(effort[LEFT],  LEFT);
   pwm[RIGHT] = EffortToPwm(effort[RIGHT], RIGHT);
 
   if (publish_pwm_) { PublishPwm(pwm); }
 
-  // --- 5. backend: SATU-SATUNYA tempat sim dan hardware berbeda ---
+  // --- 5. backend ---
   if (backend_ == "serial") {
-    // Yang menyeberangi serial adalah EFFORT, bukan PWM: kalibrasi ESC
-    // hidup di Raspi, dan itu keputusan yang diambil 10 Oktober. PWM di
-    // atas cuma prediksi untuk dibandingkan dengan log Raspi.
+    // Yang menyeberangi tautan adalah EFFORT, bukan PWM: kalibrasi ESC
+    // hidup di Raspi. PWM di atas cuma prediksi untuk dibandingkan dengan
+    // log Raspi.
     WriteSerial(effort);
   } else {
     // Di simulasi, PWM -> newton dikerjakan di sini, menggantikan peran
@@ -529,46 +516,9 @@ hardware_interface::return_type AsvSystemHardware::write(
 //  Pembatas -- pengganti blok linear/angular diff_drive_controller
 // =============================================================================
 
-void AsvSystemHardware::ApplyLimits(double target_vx, double target_wz, double dt)
-{
-  // Batas kecepatan. min_linear_vel negatif, jadi maju dan mundur punya
-  // batas yang berbeda -- sesuai propeler yang tidak simetris.
-  target_vx = std::max(min_linear_vel_, std::min(max_linear_vel_, target_vx));
-  target_wz = std::max(-max_angular_vel_, std::min(max_angular_vel_, target_wz));
-
-  // Batas percepatan. Tanpa ini, perintah yang melompat dari 0 ke 0,6 m/s
-  // membuat thrust melonjak penuh dalam satu siklus, dan di kapal nyata
-  // itu lonjakan arus ke ESC.
-  applied_vx_ = RateLimit(applied_vx_, target_vx, max_linear_accel_, dt);
-  applied_wz_ = RateLimit(applied_wz_, target_wz, max_angular_accel_, dt);
-}
 
 // =============================================================================
 //  Pemetaan
-// =============================================================================
-
-std::array<double, N_SIDES> AsvSystemHardware::MixToEffort(
-  double vx, double wz) const
-{
-  const double e_surge = std::isfinite(vx) ? (vx / max_speed_)    : 0.0;
-  const double e_yaw   = std::isfinite(wz) ? (wz / max_yaw_rate_) : 0.0;
-
-  std::array<double, N_SIDES> out{};
-  out[LEFT]  = e_surge - e_yaw;
-  out[RIGHT] = e_surge + e_yaw;
-
-  for (auto & e : out) {
-    // Clamp per sisi. Kalau |e_surge| + |e_yaw| > 1, pemotongan ini
-    // mengubah rasio belok: kapal kurang berbelok saat maju kencang
-    // sambil menikung. Dibiarkan sederhana karena alokasi cmd_vel ke
-    // thruster di luar lingkup tesis; kalau jadi masalah, skalakan kedua
-    // sisi bersama alih-alih memotong.
-    e = std::max(-1.0, std::min(1.0, e));
-    if (std::fabs(e) < effort_deadband_) { e = 0.0; }
-  }
-  return out;
-}
-
 double AsvSystemHardware::EffortToPwm(double effort, std::size_t side) const
 {
   // Salinan persis speed_to_pulse_width() di program Raspi:
@@ -761,8 +711,7 @@ void AsvSystemHardware::SendNeutral()
   const std::array<double, N_SIDES> neutral_pwm{
     pwm_cal_[LEFT].neutral, pwm_cal_[RIGHT].neutral};
 
-  applied_vx_ = 0.0;
-  applied_wz_ = 0.0;
+  applied_effort_.fill(0.0);
 
   // Kirim beberapa kali: satu frame bisa hilang, dan konsekuensi
   // kehilangan frame netral jauh lebih besar daripada frame biasa.

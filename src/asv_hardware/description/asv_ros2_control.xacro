@@ -4,35 +4,47 @@
 
      HANYA berisi blok <ros2_control>. Geometri robot (link, joint, massa,
      inersia, sensor, plugin VRX) TETAP tinggal di
-     asv_description/urdf/asv.urdf.xacro.
-
-     KENAPA TIDAK MENYALIN URDF KE SINI.
-     Rancangan awal menaruh description/asv.urdf.xacro di dalam paket ini,
-     yang berarti ada DUA salinan geometri ASV di dua paket. Dua salinan
-     akan menyimpang diam-diam begitu salah satunya diubah, misalnya
-     posisi kamera digeser di satu file saja, lalu ekstrinsik kamera-IMU
-     yang dipakai ORB-SLAM3 jadi salah tanpa gejala yang kelihatan.
-     Jadi satu sumber kebenaran: geometri di asv_description, blok
-     ros2_control di sini, disatukan lewat xacro:include.
+     asv_description/urdf/asv.urdf.xacro, sebagai satu sumber kebenaran.
 
      CARA MEMAKAI. Di asv_description/urdf/asv.urdf.xacro, tambahkan:
 
        <xacro:arg name="use_ros2_control" default="false"/>
        <xacro:arg name="hw_backend"      default="gz_topic"/>
-       <xacro:arg name="max_speed"       default="0.6"/>
 
        <xacro:if value="$(arg use_ros2_control)">
          <xacro:include filename="$(find asv_hardware)/description/asv_ros2_control.xacro"/>
-         <xacro:asv_ros2_control
-             backend="$(arg hw_backend)"
-             max_speed="$(arg max_speed)"/>
+         <xacro:asv_ros2_control backend="$(arg hw_backend)"/>
        </xacro:if>
 
      Taruh blok itu SETELAH kedua prop_joint_* terdefinisi, dan pastikan
-     enable_thrusters bernilai true, sebab tanpa sendi propeler, nama joint di
-     bawah tidak punya pasangan di URDF dan robot_state_publisher akan
-     mengeluh.
+     enable_thrusters bernilai true.
 
+     ===========================================================================
+     PERAN BLOK INI (berubah Nov 2026): MENSIMULASIKAN AKTUATOR.
+
+     AsvSystemHardware tidak berlangganan /cmd_vel dan tidak tahu apa pun
+     soal hidrodinamika kapal. Masukannya EFFORT ternormalisasi per sisi,
+     dari node asv_control/thrust_allocator.
+
+         /cmd_vel
+           -> [thrust_allocator]  batas manuver, dinamika balik, alokasi,
+                                  inversi propeler
+           -> /asv/thrusters/{left,right}/effort   [-1, 1]
+           -> [AsvSystemHardware] PWM, lalu backend
+
+     Nilai effort yang sama juga dikirim allocator lewat UDP ke Raspi, jadi
+     simulasi dan kapal sungguhan menerima sinyal yang identik. Di kapal
+     sungguhan peran blok ini dimainkan ESC, motor, propeler, dan air.
+
+     Jadi parameter KAPAL (beam, koefisien redaman xU/xUU/nR/nRR, batas
+     kecepatan dan percepatan) tidak ada lagi di file ini. Semuanya di
+     asv_control/config/asv_control.yaml. Jangan dikembalikan ke sini: dua
+     salinan akan menyimpang diam-diam.
+
+     Yang tinggal di sini murni soal AKTUATOR: kurva propeler, kalibrasi
+     ESC, batas thrust, dan pengantaran.
+
+     ===========================================================================
      CATATAN PENTING SOAL SIMULASI.
      Blok ini TIDAK memakai gz_ros2_control. Sudah diverifikasi di sumber
      gz-sim (systems/thruster/Thruster.cc): gaya dorong dihasilkan plugin
@@ -47,18 +59,12 @@
 
   <xacro:macro name="asv_ros2_control"
                params="backend:=gz_topic
-                       max_speed:=2.72
-                       max_yaw_rate:=1.285
-                       cmd_vel_topic:=/cmd_vel
-                       beam:=0.35
-                       max_linear_vel:=0.6
-                       min_linear_vel:=-0.3
-                       max_angular_vel:=0.8
-                       max_linear_accel:=0.5
-                       max_angular_accel:=1.0
+                       left_effort_cmd_topic:=/asv/thrusters/left/effort
+                       right_effort_cmd_topic:=/asv/thrusters/right/effort
                        cmd_timeout:=0.5
                        max_thrust:=25.0
                        min_thrust:=-18.0
+                       max_effort_rate:=0.0
                        thrust_exponent:=2.0
                        left_pwm_min:=1000
                        left_pwm_neutral:=1500
@@ -88,65 +94,54 @@
              Ini SATU-SATUNYA yang membedakan sim dan robot asli. -->
         <param name="backend">${backend}</param>
 
-        <!-- Kecepatan maju (m/s) yang dianggap setara effort 1.0.
-             BELUM TERUKUR, lihat catatan di asv_controllers.yaml.
-             Nilai ini adalah pembagi; nol akan ditolak saat on_init. -->
-        <param name="max_speed">${max_speed}</param>
-        
-        <!-- Normalisasi kanal yaw, TERPISAH dari max_speed.
-             max_speed    2.72  m/s   dari thrust penuh 50 N
-             max_yaw_rate 1.285 rad/s dari effort diferensial penuh
-             Keduanya diturunkan dari koefisien drag yang masih
-             placeholder; ganti dengan hasil ukur. -->
-        <param name="max_yaw_rate">${max_yaw_rate}</param>
+        <!-- Perintah EFFORT per sisi, dari asv_control/thrust_allocator.
+             Nilai yang sama juga dikirim allocator lewat UDP ke Raspi, jadi
+             simulasi dan kapal asli menerima sinyal yang identik.
+             JANGAN diarahkan ke /wamv/thrusters/*/thrust: topic itu
+             KELUARAN hardware ini di mode gz_topic, dan dua publisher di
+             satu topic adalah kerusakan tanpa pesan error apa pun. -->
+        <param name="left_effort_cmd_topic">${left_effort_cmd_topic}</param>
+        <param name="right_effort_cmd_topic">${right_effort_cmd_topic}</param>
 
-        <!-- Hardware ini BERLANGGANAN /cmd_vel sendiri; tidak ada
-             diff_drive_controller dan tidak ada relay topic. -->
-        <param name="cmd_vel_topic">${cmd_vel_topic}</param>
-
-        <!-- Jarak antar lambung (m) dari CAD. Besaran fisik, dipakai untuk
-             mixing diferensial: v_sisi = vx +- wz*beam/2. -->
-        <param name="beam">${beam}</param>
-
-        <!-- Pembatas kecepatan dan percepatan. Dulu ini disediakan
-             diff_drive_controller; sekarang tanggung jawab file C++-nya.
-             min_linear_vel negatif dan berbeda dari max: propeler kurang
-             efisien saat mundur. -->
-        <param name="max_linear_vel">${max_linear_vel}</param>
-        <param name="min_linear_vel">${min_linear_vel}</param>
-        <param name="max_angular_vel">${max_angular_vel}</param>
-        <param name="max_linear_accel">${max_linear_accel}</param>
-        <param name="max_angular_accel">${max_angular_accel}</param>
-
-        <!-- Detik tanpa cmd_vel -> thrust dinolkan. Untuk kapal ini bukan
-             fitur opsional. Di hardware, watchdog firmware tetap WAJIB ada
-             terpisah, karena skenario bahayanya adalah proses ini mati. -->
+        <!-- Detik tanpa perintah effort baru -> thrust dinolkan. Ini juga yang
+             menangkap matinya node allocator. BUKAN pengganti watchdog di
+             firmware Raspi, yang tetap wajib karena skenario bahayanya
+             adalah proses ini yang mati. -->
         <param name="cmd_timeout">${cmd_timeout}</param>
 
-        <!-- Harus sama dengan max_thrust_cmd dan min_thrust_cmd di plugin
-             Thruster pada asv.urdf.xacro. Kalau tidak, Gazebo memotong
-             nilainya diam-diam dan effort 1.0 tidak menghasilkan dorongan
-             penuh. Asimetris karena propeler kurang efisien saat mundur. -->
+        <!-- Skala kurva aktuator yang DISIMULASIKAN (PwmToThrust). Harus
+             sama dengan max_thrust_cmd dan min_thrust_cmd di plugin
+             Thruster pada asv.urdf.xacro.
+             Nilai di asv_control.yaml dipakai allocator untuk arah
+             sebaliknya, yaitu inversi propeler. Menyetelnya BERBEDA dengan
+             sengaja berarti menyuntikkan kesalahan model aktuator ke
+             simulasi, dan itu eksperimen yang sah. Berbeda TANPA sengaja
+             adalah bug, jadi catat nilainya di berkas kondisi tiap run.
+
+             CATATAN: 25,0 berasal dari teori actuator disk pada efisiensi
+             50%. Datasheet APISQUEEN U1 pada 12 V memberi 11,8 N maju dan
+             7,8 N mundur, jadi angka ini kemungkinan 2x terlalu optimis.
+             Belum diganti karena menunggu uji bangku. -->
         <param name="max_thrust">${max_thrust}</param>
         <param name="min_thrust">${min_thrust}</param>
 
-        <!-- Pangkat kurva PWM ke thrust. 2.0 = kuadratik, sesuai fisika
-             propeler (T = k*rho*D^4*w^2 dengan putaran ESC open-loop
-             kira-kira sebanding duty). 1.0 mengembalikan perilaku linear
-             versi sebelumnya, untuk pembanding. -->
+        <!-- Pembatas laju perubahan effort (per detik). Melindungi ESC dari
+             lonjakan arus, BUKAN membatasi manuver, karena batas manuver
+             ada di allocator. 0.0 = mati. -->
+        <param name="max_effort_rate">${max_effort_rate}</param>
+
+        <!-- Pangkat kurva PWM ke thrust, dan inversinya. 2.0 dari asumsi
+             T ~ n^2 dengan putaran sebanding throttle. Datasheet U1
+             menunjukkan asumsi kedua TIDAK berlaku untuk ESC yang mereka
+             uji: eksponen efektifnya sekitar 1,1-1,3. Ukur sendiri. -->
         <param name="thrust_exponent">${thrust_exponent}</param>
 
-        <!-- Kalibrasi ESC per sisi, diambil dari esc_config.txt di Raspi.
-             Rumus pemetaannya salinan speed_to_pulse_width() di firmware:
-             linear, tanpa deadband, asimetris maju dan mundur.
-
-             PERINGATAN: esc_config.txt yang ada sekarang memakai
-             LEFT_PWM_MAX=1500, yang SAMA dengan LEFT_PWM_NEUTRAL. Dengan
-             nilai itu span maju sisi kiri nol dan thruster kiri tidak bisa
-             maju sama sekali (perintah 'up' membuat kapal berputar, bukan
-             maju). Default di sini memakai 2000 (nilai yang benar);
-             masukkan 1500 lewat argumen kalau sengaja mau membuktikan
-             efek konfig yang rusak itu di simulasi. -->
+        <!-- Kalibrasi ESC per sisi, dari esc_config.txt di Raspi.
+             PERINGATAN: konfig yang ada sekarang memakai LEFT_PWM_MAX=1500,
+             SAMA dengan LEFT_PWM_NEUTRAL, sehingga span maju sisi kiri nol
+             dan thruster kiri tidak bisa maju sama sekali. Default di sini
+             memakai 2000 (nilai yang benar); masukkan 1500 lewat argumen
+             kalau sengaja mau membuktikan efek konfig rusak itu. -->
         <param name="left_pwm_min">${left_pwm_min}</param>
         <param name="left_pwm_neutral">${left_pwm_neutral}</param>
         <param name="left_pwm_max">${left_pwm_max}</param>
@@ -156,20 +151,18 @@
 
         <!-- Terbitkan lebar pulsa yang dihitung. Di backend serial ini
              PREDIKSI atas apa yang mestinya dikeluarkan Raspi dengan
-             kalibrasi yang sama, bukan hasil ukur. Berguna untuk
-             dibandingkan dengan log Raspi saat validasi nanti. -->
+             kalibrasi yang sama, bukan hasil ukur. -->
         <param name="publish_pwm">${publish_pwm}</param>
         <param name="left_pwm_topic">${left_pwm_topic}</param>
         <param name="right_pwm_topic">${right_pwm_topic}</param>
 
         <!-- DEFAULT 0.0, karena firmware Raspi tidak punya deadband sama
              sekali. Nilai bukan-nol membuat simulasi berbeda dari hardware
-             pada effort kecil. -->
+             pada effort kecil. ESC FISIKNYA punya deadband; itu diukur di
+             bangku, bukan ditebak di sini. -->
         <param name="effort_deadband">${effort_deadband}</param>
 
-        <!-- Satu thruster sering terpasang cermin dari yang lain, dan itu
-             tidak kelihatan dari kode. Sediakan sejak awal, lebih mudah
-             daripada mengejar bug "kapal berputar padahal diminta maju". -->
+        <!-- Satu thruster sering terpasang cermin dari yang lain. -->
         <param name="left_reversed">${left_reversed}</param>
         <param name="right_reversed">${right_reversed}</param>
 
@@ -177,7 +170,7 @@
         <param name="serial_device">${serial_device}</param>
         <param name="serial_baud">${serial_baud}</param>
 
-        <!-- Dipakai hanya kalau backend = gz_topic. -->
+        <!-- Dipakai hanya kalau backend = gz_topic. KELUARAN, bukan masukan. -->
         <param name="left_thrust_topic">${left_thrust_topic}</param>
         <param name="right_thrust_topic">${right_thrust_topic}</param>
       </hardware>

@@ -1,107 +1,179 @@
-# =============================================================================
-#  Konfigurasi controller_manager untuk ASV katamaran dua thruster.
+cmd_vel_to_effort:
+  ros__parameters:
+    # Rantai aktuasi lengkap. Kunci ini HARUS sama dengan nama node, kalau
+    # tidak parameternya tidak terbaca dan semua default dipakai diam-diam.
+
+    backend: 'gz_topic'       # gz_topic | udp | serial
+    udp_host: '192.168.1.50'  # alamat Pi di jaringan kapal
+    udp_port: 9000
+
+    # --- TAHAP 1: koefisien redaman, notasi SNAME/Fossen ---
+    # Harus sama dengan plugin vrx::SimpleHydrodynamics di asv.urdf.xacro.
+    # KEEMPATNYA PLACEHOLDER, belum diukur dari KAMATECH. Penggantinya dari
+    # uji coast-down, bukan tebakan.
+    xU:  2.0
+    xUU: 6.0
+    nR:  2.0
+    nRR: 3.0
+
+    # --- TAHAP 2: geometri ---
+    beam: 0.35                # dari CAD. Ini satu-satunya yang terukur.
+
+    # --- TAHAP 3: batas dan kurva thruster ---
+    # 25,0 dari teori actuator disk efisiensi 50%. Datasheet APISQUEEN U1
+    # pada 12 V memberi 11,8 N maju dan 7,8 N mundur, jadi kemungkinan 2x
+    # terlalu optimis. Kalau diganti, ganti juga max_thrust_cmd dan
+    # min_thrust_cmd di asv.urdf.xacro -- jangan salah satu saja.
+    max_thrust: 25.0
+    min_thrust: -18.0
+    # 2.0 mengasumsikan putaran sebanding throttle. Datasheet U1 menunjukkan
+    # asumsi itu tidak berlaku untuk ESC yang mereka uji (eksponen efektif
+    # ~1,1-1,3), dan ESC-mu beda lagi. Ukur sendiri.
+    thrust_exponent: 2.0
+
+    # --- pembatas gerak ---
+    max_linear_vel: 0.6
+    min_linear_vel: -0.3
+    max_angular_vel: 0.8
+    max_linear_accel: 0.5
+    max_angular_accel: 1.0
+
+    # --- pewaktuan ---
+    control_rate: 50.0        # Hz, jam ROS (ikut use_sim_time)
+    link_rate: 20.0           # Hz, JAM DINDING, pengirim ke Pi
+    cmd_timeout: 0.5          # detik tanpa cmd_vel -> netral
+
+    # --- TAHAP 4: kalibrasi ESC per sisi ---
+    # Konfig asli di Pi memakai left_pwm_max 1500 = neutral, yang membuat
+    # span maju kiri nol. Default di sini 2000, nilai yang benar. Baca
+    # esc_config.txt yang sebenarnya sebelum uji pertama.
+    left_pwm_min: 1000.0
+    left_pwm_neutral: 1500.0
+    left_pwm_max: 2000.0
+    right_pwm_min: 1000.0
+    right_pwm_neutral: 1500.0
+    right_pwm_max: 2000.0
+
+    effort_deadband: 0.0      # firmware Pi tidak punya deadband
+    left_reversed: false
+    right_reversed: false
+
+    cmd_vel_topic: '/cmd_vel'
+    left_thrust_topic:  '/wamv/thrusters/left/thrust'
+    right_thrust_topic: '/wamv/thrusters/right/thrust'
+    publish_diagnostics: true
+
+# Parameter infrastruktur kontrol ASV.
 #
-#  Rantai perintah:
-#    Nav2 -> /cmd_vel -> diff_drive_controller -> perintah kecepatan sendi
-#    -> AsvSystemHardware::write() -> effort [-1,1] -> backend.
-# =============================================================================
+# CATATAN PENTING: k_surge dan k_yaw di bawah diturunkan dari koefisien drag
+# di plugin SimpleHydrodynamics, yang nilainya masih PLACEHOLDER. Artinya
+# "perintah 1 m/s" belum tentu menghasilkan 1 m/s. Yang benar sekarang hanya
+# arah dan proporsinya. Angka ini dikalibrasi ulang setelah koefisien
+# hidrodinamika punya dasar pengukuran.
 
-controller_manager:
+thrust_allocator:
   ros__parameters:
-    # 50 Hz. write() dipanggil sesering ini, jadi di backend serial
-    # inilah laju frame yang masuk ke Raspi. Samakan dengan ekspektasi
-    # watchdog firmware: timeout firmware harus beberapa kali 1/50 s,
-    # bukan sepersekian.
-    update_rate: 50
+    # "inverse_dynamics" (default) = rantai Fossen: batas manuver,
+    #   dinamika balik, alokasi. Keluarannya gaya per sisi (newton).
+    # "normalized" = jalur lama (e = v/max_speed), dinyatakan ulang sebagai
+    #   gaya supaya antarmukanya sama. Untuk pembanding saja; kalau dipakai
+    #   untuk run yang masuk skripsi, CATAT di berkas kondisi run.
+    allocation_mode: 'inverse_dynamics'
 
-    joint_state_broadcaster:
-      type: joint_state_broadcaster/JointStateBroadcaster
+    # --- Koefisien redaman, notasi SNAME/Fossen (TAHAP 1) ---
+    #   X = xU*u + xUU*u|u|      gaya surge  (N)
+    #   N = nR*r + nRR*r|r|      momen yaw   (N.m)
+    #
+    # HARUS sama dengan plugin vrx::SimpleHydrodynamics di
+    # asv_description/urdf/asv.urdf.xacro. Kalau berbeda, pengendali dan
+    # kapal memakai dua model berbeda dan selisihnya tidak muncul sebagai
+    # error apa pun.
+    #
+    # KEEMPATNYA MASIH PLACEHOLDER -- belum satu pun diukur dari KAMATECH.
+    # Penggantinya dari uji coast-down: bawa kapal ke kecepatan, matikan
+    # thrust, rekam kurva perlambatan, fit dua parameternya. Uji itu tidak
+    # butuh tahu thrust sama sekali, jadi ketidakpastian thruster tidak
+    # ikut masuk.
+    xU:  2.0
+    xUU: 6.0
+    nR:  2.0
+    nRR: 3.0
 
-    asv_base_controller:
-      type: diff_drive_controller/DiffDriveController
+    # --- Geometri (TAHAP 2) ---
+    beam: 0.35          # jarak antar lambung, dari CAD. Ini TERUKUR.
 
+    # --- Batas manuver kapal. Pindah ke sini dari asv_hardware, karena ini
+    #     batas KAPAL, bukan batas aktuator. ---
+    max_linear_vel:    0.6     # m/s, samakan dengan desired_linear_vel Nav2
+    min_linear_vel:   -0.3     # propeler kurang efisien saat mundur
+    max_angular_vel:   0.8     # rad/s
+    max_linear_accel:  0.5     # m/s^2
+    max_angular_accel: 1.0     # rad/s^2
 
-asv_base_controller:
+    # --- Batas thrust: prioritas saturasi DAN inversi propeler (tahap 3) ---
+    # Harus sama dengan max_thrust/min_thrust di asv_ros2_control.xacro DAN
+    # max_thrust_cmd/min_thrust_cmd di asv.urdf.xacro. Tiga tempat, satu
+    # nilai -- ini harga dari pemisahan kapal dan aktuator, dan sengaja
+    # dibiarkan terlihat.
+    #
+    # CATATAN: 25,0 berasal dari teori actuator disk pada efisiensi 50%.
+    # Datasheet APISQUEEN U1 pada 12 V memberi 11,8 N maju dan 7,8 N mundur.
+    # Belum diganti karena menunggu uji bangku.
+    max_thrust:  25.0
+    min_thrust: -18.0
+
+    # --- Hanya dipakai kalau allocation_mode = "normalized" ---
+    max_speed:        2.72     # m/s pada effort 1.0, BELUM TERUKUR
+    max_yaw_rate:     1.285    # rad/s pada effort diferensial penuh
+    thrust_exponent:  2.0      # samakan dengan asv_ros2_control.xacro
+
+    cmd_timeout: 0.5    # detik tanpa cmd_vel -> gaya dinolkan
+    rate: 50.0          # Hz, samakan dengan update_rate controller_manager
+    cmd_vel_topic: '/cmd_vel'
+
+    # Keluaran UTAMA: effort ternormalisasi. Inilah sinyal yang menyeberang
+    # ke Raspi lewat UDP, dan yang sama persis dikonsumsi asv_hardware di
+    # simulasi. Memenuhi keputusan arsitektur nomor 8 (effort jadi topic
+    # yang bisa direkam, sekaligus dikirim UDP).
+    # JANGAN diarahkan ke /wamv/thrusters/*/thrust: topic itu KELUARAN
+    # asv_hardware di mode gz_topic.
+    left_effort_topic:  '/asv/thrusters/left/effort'
+    right_effort_topic: '/asv/thrusters/right/effort'
+
+    # Keluaran diagnostik: gaya yang DIMINTA, sebelum inversi propeler.
+    # Bukan jalur perintah. Berguna untuk memisahkan "allocator minta
+    # berapa" dari "aktuator mengeluarkan berapa" saat membaca bag.
+    # Di mode normalized gaya tidak pernah dihitung, jadi yang terbit nol.
+    publish_thrust: true
+    left_thrust_topic:  '/asv/thrust_cmd/left'
+    right_thrust_topic: '/asv/thrust_cmd/right'
+
+    # Pengantaran ke Raspi. MATI secara default: driver Raspi yang baru
+    # belum ada, dan mengirim ke penerima yang tidak ada cuma menambah
+    # paket hilang tanpa gejala. UDP, bukan TCP: effort itu aliran di mana
+    # hanya yang terbaru berarti, dan paket hilang aman berkat watchdog
+    # driver. Formatnya sama dengan backend serial asv_hardware.
+    udp_enabled: false
+    udp_host: '192.168.1.10'
+    udp_port: 9000
+
+odom_from_sim:
   ros__parameters:
+    pose_topic: '/wamv/pose'
+    pose_child_frame: 'wamv'
+    base_frame: 'wamv/base_link'   # cek dengan: ros2 topic echo /wamv/pose --once
+    odom_frame: 'odom'
+    map_frame:  'map'
 
-    # Nama sendi harus sama dengan <joint> di tag <ros2_control>, dan
-    # urutannya menentukan indeks LEFT/RIGHT di kode C++.
-    left_wheel_names:  ["prop_joint_left"]
-    right_wheel_names: ["prop_joint_right"]
+    # true  = node ini mengisi odom -> base_link (tahap uji Nav2)
+    # false = ORB-SLAM3 yang mengisi; node ini tetap menerbitkan
+    #         /odom_ground_truth sebagai pembanding untuk evaluasi
+    publish_tf: true
 
-    # FIKSI YANG DISENGAJA, BUKAN BESARAN FISIK.
-    # diff_drive_controller menghitung perintah sendi sebagai
-    # v_sisi / wheel_radius, dalam rad/s. Dengan wheel_radius = 1.0,
-    # angka yang masuk ke hw_commands_ secara NUMERIK sama dengan v_sisi
-    # dalam m/s, dan itulah yang diasumsikan VelocityToEffort().
-    # Propeler ASV ini diameternya 60 mm, bukan 2 m.
-    # JANGAN pernah menyebut 1.0 ini sebagai radius fisik di naskah;
-    # sebut sebagai faktor skala satuan.
-    wheel_radius: 1.0
+    # map -> odom identitas. Matikan kalau ORB-SLAM3 sudah mengisinya,
+    # karena dua penerbit map->odom membuat TF berkedip tanpa pesan error.
+    publish_map_odom: true
 
-    # Ini BESARAN FISIK: jarak antar lambung dari CAD, 0.35 m.
-    # Sama dengan parameter 'beam' di thrust_allocator lama.
-    wheel_separation: 0.35
-
-    wheel_separation_multiplier: 1.0
-    left_wheel_radius_multiplier: 1.0
-    right_wheel_radius_multiplier: 1.0
-
-    # WAJIB true. read() tidak punya umpan balik sama sekali (tidak ada
-    # encoder di thruster, dan topic thrust VRX tulis-saja), jadi state
-    # hanyalah gema dari perintah. Dengan open_loop true, controller
-    # menghitung odometri dari perintah, bukan dari "umpan balik" palsu itu.
-    open_loop: true
-
-    # WAJIB false. Kalau true, diff_drive_controller jadi PENERBIT KETIGA
-    # transform odom -> base_link, bertabrakan dengan odom_from_sim dan
-    # nanti dengan ORB-SLAM3. Satu edge TF dengan beberapa penerbit
-    # berkedip TANPA pesan error apa pun.
-    enable_odom_tf: false
-
-    # Odometri dari controller ini tidak dipakai sama sekali; dia
-    # diterbitkan ke topic terpisah supaya tidak menimpa /odom.
-    # Sumber odometri yang dipakai: /odom dari odom_from_sim (tahap uji)
-    # atau dari ORB-SLAM3 (tahap akhir).
-    odom_frame_id: odom_wheel_unused
-    base_frame_id: wamv/base_link
-    publish_rate: 50.0
-
-    # Nav2 Humble menerbitkan geometry_msgs/Twist di /cmd_vel, bukan
-    # TwistStamped. Kalau true, controller tidak akan menerima apa pun
-    # dan kapal diam tanpa pesan error.
-    use_stamped_vel: false
-
-    # ASV underactuated: tidak bisa menyamping, jadi vy diabaikan oleh
-    # kinematika diferensial. Pastikan controller Nav2 dikonfigurasi
-    # sebagai differential, bukan omni.
-    cmd_vel_timeout: 0.5
-
-    # Pembatas di sisi controller. Ini LAPISAN KEEMPAT pembatas kecepatan
-    # setelah desired_linear_vel Nav2, velocity_smoother, dan clamp effort
-    # di write(). Kalau kapal terasa lebih lambat dari perintah, periksa
-    # keempatnya, jangan cuma satu.
-    linear:
-      x:
-        has_velocity_limits: true
-        max_velocity: 0.6          # m/s, samakan dengan desired_linear_vel Nav2
-        min_velocity: -0.3
-        has_acceleration_limits: true
-        max_acceleration: 0.5
-        min_acceleration: -0.5
-    angular:
-      z:
-        has_velocity_limits: true
-        max_velocity: 0.8          # rad/s
-        min_velocity: -0.8
-        has_acceleration_limits: true
-        max_acceleration: 1.0
-        min_acceleration: -1.0
-
-
-joint_state_broadcaster:
-  ros__parameters:
-    # Dibiarkan tanpa parameter: default-nya menyiarkan semua interface
-    # yang tersedia, yaitu dua sendi propeler. Sendi lain di model
-    # semuanya fixed, jadi tidak muncul di sini.
-    {}
+    vel_filter: 0.3
+    
+    zero_origin: true

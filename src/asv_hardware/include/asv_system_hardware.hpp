@@ -36,9 +36,32 @@
 //        "L<+0.000>R<+0.000>\n" lewat serial. Raspi yang mengubah ke PWM,
 //        karena skrip kalibrasi ESC sudah ada di sana.
 //
-//  ALIRAN PERINTAH (identik di sim dan hardware sampai 'effort'):
-//    /cmd_vel -> batas kecepatan -> batas percepatan -> mixing diferensial
-//    -> dibagi max_speed -> effort [-1,1] -> PWM (us) -> backend.
+//  PERAN KELAS INI (berubah Nov 2026): MENSIMULASIKAN AKTUATOR.
+//  Kelas ini tidak berlangganan /cmd_vel dan tidak tahu apa pun soal
+//  hidrodinamika kapal. Tahap 1 sampai 3 -- dinamika balik, alokasi, dan
+//  inversi propeler -- semuanya ada di asv_control/thrust_allocator.py,
+//  yang menerbitkan EFFORT ternormalisasi per sisi. Kelas ini mulai dari
+//  situ:
+//
+//      /asv/thrusters/{left,right}/effort   [-1, 1]
+//        -> klem dan deadband
+//        -> [opsional] pembatas laju effort
+//        -> PWM (us)       (EffortToPwm, tahap 4)
+//        -> backend
+//
+//  Batasnya EFFORT karena itu antarmuka fisik yang sungguhan menyeberang
+//  ke Raspi. Di kapal asli peran kelas ini dimainkan ESC, motor, propeler,
+//  dan air; di simulasi kelas inilah penggantinya.
+//
+//  KONSEKUENSI YANG DISENGAJA: kurva aktuator ada di dua tempat -- di sini
+//  untuk simulasinya, di allocator untuk inversinya. Menyetelnya BERBEDA
+//  dengan sengaja memungkinkan mengukur dampak kesalahan model aktuator
+//  terhadap lintasan. Menyetelnya berbeda TANPA sengaja adalah bug.
+//
+//  KONSEKUENSI KESELAMATAN: watchdog di sini sekarang mengawasi topik
+//  gaya, bukan /cmd_vel. Kalau node allocator mati, topik itu berhenti dan
+//  thrust jatuh ke netral. Itu bukan pengganti watchdog di firmware Raspi,
+//  yang tetap wajib karena skenario bahayanya adalah proses INI yang mati.
 //
 //  TAHAP PWM DIEKSTRAK DARI FIRMWARE RASPI YANG ASLI.
 //  Fungsi speed_to_pulse_width() di program Raspi memetakan effort ke lebar
@@ -103,9 +126,7 @@
 #include "rclcpp/rclcpp.hpp"
 #include "rclcpp/executors/single_threaded_executor.hpp"
 #include "rclcpp_lifecycle/state.hpp"
-#include "geometry_msgs/msg/twist.hpp"
 #include "std_msgs/msg/float64.hpp"
-#include "nav_msgs/msg/odometry.hpp"
 
 namespace asv_hardware
 {
@@ -140,13 +161,11 @@ private:
 
   // ---- sisi masukan ----
   hardware_interface::CallbackReturn SetupNode();
-  void OnCmdVel(const geometry_msgs::msg::Twist::SharedPtr msg);
+  /// Satu callback untuk kedua sisi; 'side' mengikat ke LEFT atau RIGHT
+  /// lewat lambda saat subscription dibuat.
+  void OnEffortCmd(const std_msgs::msg::Float64::SharedPtr msg, std::size_t side);
 
   // ---- pengolahan perintah ----
-  /// Terapkan batas kecepatan lalu batas percepatan. Mengubah applied_*.
-  void ApplyLimits(double target_vx, double target_wz, double dt);
-  /// v_sisi (m/s) -> effort [-1,1]. Identik di sim dan hardware.
-  std::array<double, N_SIDES> MixToEffort(double vx, double wz) const;
   /// effort [-1,1] -> lebar pulsa (us). Salinan persis rumus
   /// speed_to_pulse_width() di firmware Raspi, per sisi.
   double EffortToPwm(double effort, std::size_t side) const;
@@ -170,10 +189,9 @@ private:
   std::array<double, N_SIDES> hw_velocities_{};   // = v_sisi yang diterapkan
   std::array<double, N_SIDES> hw_positions_{};    // integrasi dari v_sisi
 
-  // ---- perintah terakhir dari /cmd_vel ----
+  // ---- perintah effort terakhir, per sisi, [-1, 1] ----
   std::mutex cmd_mutex_;
-  double cmd_vx_{0.0};
-  double cmd_wz_{0.0};
+  std::array<double, N_SIDES> effort_cmd_{};
   /// Dinaikkan tiap pesan masuk. write() memakainya untuk tahu ada pesan
   /// baru tanpa perlu jam dari thread callback.
   std::atomic<uint64_t> cmd_seq_{0};
@@ -187,38 +205,32 @@ private:
   bool warned_stale_{false};
   bool warned_vy_{false};
 
-  /// Kecepatan yang benar-benar diterapkan setelah pembatasan.
-  double applied_vx_{0.0};
-  double applied_wz_{0.0};
+  /// Effort yang benar-benar diterapkan setelah klem dan pembatas laju.
+  /// Juga yang dilaporkan read().
+  std::array<double, N_SIDES> applied_effort_{};
 
   // ---- parameter ----
   std::string backend_{"gz_topic"};
-  std::string cmd_vel_topic_{"/cmd_vel"};
 
-  /// Jarak antar lambung (m), dari CAD. Ini besaran fisik.
-  double beam_{0.35};
+  /// Topik effort per sisi dari asv_control/thrust_allocator.
+  std::string left_effort_cmd_topic_{"/asv/thrusters/left/effort"};
+  std::string right_effort_cmd_topic_{"/asv/thrusters/right/effort"};
 
-  /// Kecepatan maju (m/s) yang TERCAPAI pada effort 1.0. Ini konstanta
-  /// kalibrasi, BUKAN kecepatan operasi yang diinginkan -- yang itu
-  /// max_linear_vel. 2.72 diturunkan dari keseimbangan drag pada thrust
-  /// penuh 50 N; koefisien dragnya masih placeholder, jadi ganti dengan
-  /// hasil ukur.
-  double max_speed_{2.72};
+  // CATATAN: beam, koefisien redaman, batas kecepatan dan batas percepatan
+  // TIDAK ADA LAGI di sini. Semuanya milik kapal, bukan milik aktuator, dan
+  // sekarang tinggal di asv_control/thrust_allocator.py beserta
+  // config/asv_control.yaml. Jangan dikembalikan ke sini: dua salinan akan
+  // menyimpang diam-diam, persis seperti max_thrust dengan max_thrust_cmd.
 
-  /// Yaw (rad/s) yang tercapai pada effort diferensial penuh. TERPISAH
-  /// dari max_speed: lengan momen yaw cuma beam/2 = 0,175 m sementara drag
-  /// yaw besar, jadi satu normalisasi tidak bisa melayani dua kanal.
-  double max_yaw_rate_{1.285};
+  /// Pembatas laju perubahan effort (1/s), melindungi ESC dari lonjakan
+  /// arus saat perintah melompat. Ini batas AKTUATOR, berbeda maksud dari
+  /// batas percepatan kapal yang ada di allocator.
+  /// 0.0 = mati (default), supaya perilakunya tidak berubah tanpa diminta.
+  double max_effort_rate_{0.0};
 
-  // Pembatas, pengganti blok linear/angular milik diff_drive_controller.
-  double max_linear_vel_{0.6};
-  double min_linear_vel_{-0.3};
-  double max_angular_vel_{0.8};
-  double max_linear_accel_{0.5};
-  double max_angular_accel_{1.0};
-
-  /// Detik tanpa /cmd_vel -> thrust dinolkan. Untuk kapal ini bukan fitur
-  /// opsional: kapal yang kehilangan perintah akan terus meluncur.
+  /// Detik tanpa perintah effort baru -> thrust dinolkan. Untuk kapal ini
+  /// bukan fitur opsional: kapal yang kehilangan perintah terus meluncur.
+  /// Sekarang ini juga yang menangkap matinya node allocator.
   double cmd_timeout_{0.5};
 
   /// Batas gaya dorong plugin VRX. HARUS sama dengan max_thrust_cmd dan
@@ -275,7 +287,8 @@ private:
   // jadi ada executor di thread sendiri -- berbeda dari versi sebelumnya
   // yang hanya menerbitkan dan karena itu tidak perlu spin.
   rclcpp::Node::SharedPtr node_;
-  rclcpp::Subscription<geometry_msgs::msg::Twist>::SharedPtr sub_cmd_vel_;
+  rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr sub_effort_left_;
+  rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr sub_effort_right_;
   std::shared_ptr<rclcpp::executors::SingleThreadedExecutor> executor_;
   std::thread executor_thread_;
 
