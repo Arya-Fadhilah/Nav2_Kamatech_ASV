@@ -77,10 +77,9 @@ displays:
       id: 0
       color: "#00ff00"
       alpha: 1
-      scale: 1
+      scale: 0.90000000000000002
       vertices:
-        - [3.0908711999654841, 7.9474881291389465]
-        - [10.736972615122802, 6.7711648344993591]
+        []
   - type: mapviz_plugins/marker
     name: new display
     config:

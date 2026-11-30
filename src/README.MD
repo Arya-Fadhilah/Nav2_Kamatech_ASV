@@ -3,9 +3,14 @@ ros2 launch vrx_gz competition.launch.py \
   world:=$HOME/vrx_ws/src/asv_description/worlds/lake \
   urdf:=$(ros2 pkg prefix --share asv_description)/urdf/asv.urdf.xacro
 
-# 2  ros2_control
+# 2a  simulator aktuator  (effort -> PWM -> newton -> Gazebo)
 ros2 launch asv_hardware asv_control.launch.py \
   backend:=gz_topic use_sim_time:=true
+
+# 2b  sisi kapal  (cmd_vel -> dinamika balik -> alokasi -> effort)   <-- BARU
+ros2 run asv_control thrust_allocator --ros-args \
+  --params-file $(ros2 pkg prefix --share asv_control)/config/asv_control.yaml \
+  -p use_sim_time:=true
 
 # 3  ground truth, TANPA TF
 ros2 run asv_control odom_from_sim --ros-args \
