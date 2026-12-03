@@ -25,3 +25,4 @@ __pycache__/
 /src/navigation2/
 /deps/
 /src/gscam2/
+tools/jam_wsl.sh

@@ -1,7 +1,8 @@
 # 1  VRX
 ros2 launch vrx_gz competition.launch.py \
   world:=$HOME/vrx_ws/src/asv_description/worlds/lake \
-  urdf:=$(ros2 pkg prefix --share asv_description)/urdf/asv.urdf.xacro
+  urdf:=$(ros2 pkg prefix --share asv_description)/urdf/asv.urdf.xacro \
+  headless:=True
 
 # 2a  simulator aktuator  (effort -> PWM -> newton -> Gazebo)
 ros2 launch asv_hardware asv_control.launch.py \
@@ -31,7 +32,7 @@ ros2 run rviz2 rviz2 -d /opt/ros/humble/share/nav2_bringup/rviz/nav2_default_vie
   --ros-args -p use_sim_time:=true
 
 # 7  mapviz (hanya saat menyusun waypoint, matikan saat merekam)
-ros2 launch asv_localization mapviz.launch.py use_sim_time:=true config:=/home/arya_fadhilah/asv_ws/src/asv_localization/config/asv_mapviz.mvc
+ros2 launch asv_localization mapviz.launch.py use_sim_time:=true mapviz_config:=/home/arya_fadhilah/asv_ws/src/asv_localization/config/asv_mapviz.mvc
 
 # 7b pasangan langkah 7: penerjemah klik -> lat/lon. Tanpa node ini, klik di
 #    mapviz terbit ke /clicked_point dan tidak ada yang mendengarkan --
