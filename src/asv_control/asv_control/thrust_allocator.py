@@ -8,7 +8,7 @@ thrust_allocator -- sisi KAPAL dari rantai aktuasi.
       -> TAHAP 2  alokasi          (X, N) -> (T_kiri, T_kanan)
       -> TAHAP 3  inversi propeler (T)    -> effort [-1, 1]
       -> /asv/thrusters/{left,right}/effort   (Float64)
-      -> [opsional] UDP ke Raspi
+      -> [opsional] UDP atau serial ke pengendali bawah
 
 BATASNYA EFFORT, dan itu disengaja: effort adalah antarmuka FISIK yang
 sungguhan menyeberang ke Raspi. Jadi node ini mengerjakan hal yang persis
@@ -17,10 +17,17 @@ menerima effort-nya:
 
   simulasi  -> asv_hardware, yang MENSIMULASIKAN ESC, motor, propeler,
                dan air  (effort -> PWM -> newton -> Gazebo)
-  hardware  -> Raspi, tempat benda-benda itu betulan ada
+  hardware  -> pengendali bawah, tempat benda-benda itu betulan ada:
+               Arduino lewat serial, atau Raspi lewat UDP
 
 Sekalian ini memenuhi keputusan arsitektur nomor 8: effort terbit sebagai
-topic ROS (masuk bag .mcap, bisa diplot) sekaligus dikirim lewat UDP.
+topic ROS (masuk bag .mcap, bisa diplot) sekaligus dikirim lewat tautan
+ke pengendali bawah.
+
+PILIHAN TAUTAN ada di parameter `link`, dan formatnya SAMA untuk keduanya:
+"L+0.500R-0.250\n". Jadi berganti dari Raspi ke Arduino tidak mengubah
+satu pun pengurai, baik di sini, di firmware, maupun di backend serial
+asv_hardware.
 
 AKIBAT YANG DISENGAJA: kurva aktuator sekarang ada di DUA tempat -- di
 sini untuk inversinya, dan di asv_hardware untuk simulasinya. Kalau
@@ -90,6 +97,7 @@ dengan perintah hampir sempurna. Itu artefak model yang membalik dirinya
 sendiri, BUKAN bukti pendekatannya bekerja di air.
 """
 import socket
+import time
 
 import rclpy
 from rclpy.node import Node
@@ -165,14 +173,28 @@ class ThrustAllocator(Node):
         self.declare_parameter('left_thrust_topic',  '/asv/thrust_cmd/left')
         self.declare_parameter('right_thrust_topic', '/asv/thrust_cmd/right')
 
-        # Pengantaran ke Raspi. MATI secara default: driver Raspi yang baru
-        # belum ada, dan menyalakan pengirim ke penerima yang tidak ada cuma
-        # menambah paket yang hilang tanpa gejala.
-        # UDP, bukan TCP: effort itu aliran di mana hanya yang terbaru
-        # berarti, dan paket hilang aman karena watchdog di driver.
-        self.declare_parameter('udp_enabled', False)
+        # Pengantaran ke pengendali bawah. 'none' secara default: mengirim
+        # ke penerima yang tidak ada cuma menambah paket hilang tanpa gejala.
+        #
+        #   none    simulasi. asv_hardware yang mengonsumsi topic effort.
+        #   serial  Arduino lewat USB. Satu kabel, tanpa jaringan.
+        #   udp     Raspi lewat jaringan kapal. UDP, bukan TCP: effort itu
+        #           aliran di mana hanya yang terbaru berarti, dan paket
+        #           hilang aman karena watchdog di driver.
+        self.declare_parameter('link', 'none')
         self.declare_parameter('udp_host', '192.168.1.10')
         self.declare_parameter('udp_port', 9000)
+        self.declare_parameter('serial_port', '/dev/thruster')
+        self.declare_parameter('serial_baud', 115200)
+
+        # Membuka port serial me-reset papan Arduino lewat jalur DTR, jadi
+        # papan masuk bootloader lalu arming 3 detik, dan paket di rentang
+        # itu hilang. Jeda ini menunggunya. Nol untuk papan tanpa auto-reset
+        # (STM32) atau kalau firmware sudah jalan sebelum node ini start.
+        self.declare_parameter('serial_settle', 5.0)
+
+        # Kompatibilitas berkas konfigurasi lama.
+        self.declare_parameter('udp_enabled', False)
 
         g = lambda n: self.get_parameter(n).value
         self.mode = g('allocation_mode')
@@ -222,12 +244,49 @@ class ThrustAllocator(Node):
 
         self.sock = None
         self.udp_addr = None
-        if g('udp_enabled'):
+        self.ser = None
+        self.link = g('link')
+
+        if g('udp_enabled') and self.link == 'none':
+            self.link = 'udp'
+            self.get_logger().warn(
+                "udp_enabled sudah diganti parameter link. Untuk sekarang "
+                "dibaca sebagai link='udp'; perbarui berkas konfigurasimu.")
+
+        if self.link not in ('none', 'udp', 'serial'):
+            raise ValueError(
+                f"link '{self.link}' tidak dikenal. "
+                "Pakai 'none', 'udp' atau 'serial'.")
+
+        if self.link == 'udp':
             self.udp_addr = (g('udp_host'), int(g('udp_port')))
             self.sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
             self.sock.setblocking(False)
             self.get_logger().info(
                 f"Mengirim effort ke {self.udp_addr[0]}:{self.udp_addr[1]} (UDP)")
+
+        elif self.link == 'serial':
+            # Diimpor di sini, bukan di puncak berkas, supaya jalur simulasi
+            # tetap jalan di mesin yang tidak punya pyserial terpasang.
+            import serial
+            dev, baud = g('serial_port'), int(g('serial_baud'))
+            # write_timeout=0 membuat write tidak pernah memblokir. Timer ini
+            # 50 Hz, dan satu write yang menggantung menelat seluruh siklus.
+            # Pada 14 byte per paket, 50 Hz cuma memakai 6% dari 115200 baud,
+            # jadi buffer penuh seharusnya tidak pernah terjadi -- penanganan
+            # di send_link() itu jaring pengaman, bukan jalur normal.
+            self.ser = serial.Serial(dev, baud, timeout=0.2, write_timeout=0)
+            settle = float(g('serial_settle'))
+            if settle > 0.0:
+                self.get_logger().info(
+                    f"{dev} terbuka, menunggu {settle:.1f} s papan selesai arming")
+                time.sleep(settle)
+            self.get_logger().info(
+                f"Mengirim effort ke {dev} @ {baud} 8-N-1 (serial)")
+            self.get_logger().warn(
+                "Watchdog di sisi ini TIDAK menggantikan watchdog firmware. "
+                "Skenario bahayanya node ini berhenti bicara, dan saat itu "
+                "hanya firmware yang bisa menetralkan thruster.")
 
         self.create_subscription(Twist, g('cmd_vel_topic'), self.on_cmd, 10)
         self.create_timer(self.dt_nom, self.tick)
@@ -322,21 +381,45 @@ class ThrustAllocator(Node):
             self.pub_tl.publish(Float64(data=TL))
             self.pub_tr.publish(Float64(data=TR))
 
-        self.send_udp(eL, eR)
+        self.send_link(eL, eR)
 
-    def send_udp(self, eL, eR):
-        if self.sock is None:
+    def send_link(self, eL, eR):
+        """Kirim effort ke pengendali bawah. Format sama untuk kedua tautan,
+        dan sama dengan backend serial asv_hardware, supaya firmware bisa
+        memakai satu pengurai untuk semua jalur."""
+        if self.link == 'none':
             return
+
+        paket = f"L{eL:+.3f}R{eR:+.3f}\n".encode()
+
+        if self.link == 'udp':
+            try:
+                self.sock.sendto(paket, self.udp_addr)
+            except BlockingIOError:
+                # Buffer penuh. Frame ini dibuang dengan sengaja: perintah
+                # berikutnya datang sebentar lagi dan lebih baru.
+                pass
+            except OSError as e:
+                self.get_logger().warn(
+                    f'Gagal mengirim UDP: {e}', throttle_duration_sec=2.0)
+            return
+
         try:
-            # Format sama dengan backend serial asv_hardware, supaya driver
-            # Raspi bisa memakai pengurai yang sama untuk kedua jalur.
-            self.sock.sendto(f"L{eL:+.3f}R{eR:+.3f}\n".encode(), self.udp_addr)
-        except BlockingIOError:
-            # Buffer penuh. Frame ini dibuang dengan sengaja: perintah
-            # berikutnya datang sebentar lagi dan lebih baru.
-            pass
-        except OSError as e:
-            self.get_logger().warn(f'Gagal mengirim UDP: {e}', throttle_duration_sec=2.0)
+            self.ser.write(paket)
+        except Exception as e:
+            # Sama alasannya dengan UDP di atas: frame dibuang, tidak ditunggu.
+            # Dibuat lebar karena pyserial memunculkan beberapa jenis galat
+            # dan tidak ada satu pun yang boleh menjatuhkan node kontrol.
+            self.get_logger().warn(
+                f'Gagal mengirim serial: {e}', throttle_duration_sec=2.0)
+
+    def close_link(self):
+        if self.sock is not None:
+            self.sock.close()
+            self.sock = None
+        if self.ser is not None:
+            self.ser.close()
+            self.ser = None
 
 
 def main():
@@ -352,7 +435,8 @@ def main():
         for _ in range(5):
             n.pub_l.publish(Float64(data=0.0))
             n.pub_r.publish(Float64(data=0.0))
-            n.send_udp(0.0, 0.0)
+            n.send_link(0.0, 0.0)
+        n.close_link()
         n.destroy_node()
         rclpy.shutdown()
 
