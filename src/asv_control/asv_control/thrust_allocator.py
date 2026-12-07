@@ -156,7 +156,7 @@ class ThrustAllocator(Node):
         # Hanya dipakai kalau allocation_mode = "normalized".
         self.declare_parameter('max_speed', 2.72)
         self.declare_parameter('max_yaw_rate', 1.285)
-        self.declare_parameter('thrust_exponent', 2.0)
+        self.declare_parameter('thrust_exponent', 1.2)
 
         self.declare_parameter('cmd_timeout', 0.5)
         self.declare_parameter('rate', 50.0)
