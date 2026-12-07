@@ -150,8 +150,8 @@ class ThrustAllocator(Node):
         # dan max_thrust_cmd/min_thrust_cmd di asv.urdf.xacro. Tiga tempat,
         # satu nilai. Ini harga dari pemisahan kapal dan aktuator, dan
         # sengaja dibiarkan terlihat daripada disembunyikan.
-        self.declare_parameter('max_thrust', 25.0)
-        self.declare_parameter('min_thrust', -18.0)
+        self.declare_parameter('max_thrust', 11.8)
+        self.declare_parameter('min_thrust', -7.8)
 
         # Hanya dipakai kalau allocation_mode = "normalized".
         self.declare_parameter('max_speed', 2.72)

@@ -24,12 +24,12 @@ cmd_vel_to_effort:
     # pada 12 V memberi 11,8 N maju dan 7,8 N mundur, jadi kemungkinan 2x
     # terlalu optimis. Kalau diganti, ganti juga max_thrust_cmd dan
     # min_thrust_cmd di asv.urdf.xacro -- jangan salah satu saja.
-    max_thrust: 25.0
-    min_thrust: -18.0
+    max_thrust: 11.8
+    min_thrust: -7.8
     # 2.0 mengasumsikan putaran sebanding throttle. Datasheet U1 menunjukkan
     # asumsi itu tidak berlaku untuk ESC yang mereka uji (eksponen efektif
     # ~1,1-1,3), dan ESC-mu beda lagi. Ukur sendiri.
-    thrust_exponent: 2.0
+    thrust_exponent: 1.2
 
     # --- pembatas gerak ---
     max_linear_vel: 0.6

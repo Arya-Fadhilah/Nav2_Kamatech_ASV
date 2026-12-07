@@ -17,8 +17,8 @@ thrust_allocator:
     k_yaw: 4.0
 
     beam: 0.35          # jarak antar lambung, dari CAD
-    max_thrust: 40.0    # harus sama dengan max_thrust_cmd di asv.urdf.xacro
-    min_thrust: -30.0   # harus sama dengan min_thrust_cmd
+    max_thrust: 11.8    # harus sama dengan max_thrust_cmd di asv.urdf.xacro
+    min_thrust: -7.8   # harus sama dengan min_thrust_cmd
     cmd_timeout: 0.5    # detik tanpa cmd_vel -> thrust dinolkan
     rate: 20.0
     cmd_vel_topic: '/cmd_vel'

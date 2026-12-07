@@ -62,10 +62,10 @@
                        left_effort_cmd_topic:=/asv/thrusters/left/effort
                        right_effort_cmd_topic:=/asv/thrusters/right/effort
                        cmd_timeout:=0.5
-                       max_thrust:=25.0
-                       min_thrust:=-18.0
+                       max_thrust:=11.8
+                       min_thrust:=-7.8
                        max_effort_rate:=0.0
-                       thrust_exponent:=2.0
+                       thrust_exponent:=1.2
                        left_pwm_min:=1000
                        left_pwm_neutral:=1500
                        left_pwm_max:=2000

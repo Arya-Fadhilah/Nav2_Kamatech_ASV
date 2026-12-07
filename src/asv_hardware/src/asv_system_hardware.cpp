@@ -160,10 +160,10 @@ bool AsvSystemHardware::ReadParams()
 
   try {
     cmd_timeout_       = std::stod(ParamStr(p, "cmd_timeout", "0.5"));
-    max_thrust_        = std::stod(ParamStr(p, "max_thrust", "25.0"));
-    min_thrust_        = std::stod(ParamStr(p, "min_thrust", "-18.0"));
+    max_thrust_        = std::stod(ParamStr(p, "max_thrust", "11.8"));
+    min_thrust_        = std::stod(ParamStr(p, "min_thrust", "-7.8"));
     effort_deadband_   = std::stod(ParamStr(p, "effort_deadband", "0.0"));
-    thrust_exponent_   = std::stod(ParamStr(p, "thrust_exponent", "2.0"));
+    thrust_exponent_   = std::stod(ParamStr(p, "thrust_exponent", "1.2"));
 
     // Batas AKTUATOR, bukan batas manuver. 0.0 = mati.
     max_effort_rate_   = std::stod(ParamStr(p, "max_effort_rate", "0.0"));
