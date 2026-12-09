@@ -181,10 +181,10 @@ class ThrustAllocator(Node):
         #   udp     Raspi lewat jaringan kapal. UDP, bukan TCP: effort itu
         #           aliran di mana hanya yang terbaru berarti, dan paket
         #           hilang aman karena watchdog di driver.
-        self.declare_parameter('link', 'none')
+        self.declare_parameter('link', 'serial')
         self.declare_parameter('udp_host', '192.168.1.10')
         self.declare_parameter('udp_port', 9000)
-        self.declare_parameter('serial_port', '/dev/thruster')
+        self.declare_parameter('serial_port', '/dev/ttyACM0')
         self.declare_parameter('serial_baud', 115200)
 
         # Membuka port serial me-reset papan Arduino lewat jalur DTR, jadi
