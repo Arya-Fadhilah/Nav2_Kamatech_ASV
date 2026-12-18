@@ -355,13 +355,18 @@ class ThrustAllocator(Node):
         stale = (self.last_cmd is None or
                  (self.get_clock().now() - self.last_cmd).nanoseconds * 1e-9
                  > self.timeout)
-        tgt_vx, tgt_wz = (0.0, 0.0) if stale else (self.cmd_vx, self.cmd_wz)
 
-        # Batas kecepatan lalu batas percepatan. Keduanya batas KAPAL.
-        tgt_vx = max(self.v_lo, min(self.v_hi, tgt_vx))
-        tgt_wz = max(-self.w_lim, min(self.w_lim, tgt_wz))
-        self.applied_vx = rate_limit(self.applied_vx, tgt_vx, self.a_lin, self.dt_nom)
-        self.applied_wz = rate_limit(self.applied_wz, tgt_wz, self.a_ang, self.dt_nom)
+        if stale:
+            # Failsafe: perintah hilang -> thrust dinolkan dalam SATU siklus,
+            # bukan diturunkan lewat rate_limit seperti jalur normal.
+            self.applied_vx = 0.0
+            self.applied_wz = 0.0
+        else:
+            # Batas kecepatan lalu batas percepatan. Keduanya batas KAPAL.
+            tgt_vx = max(self.v_lo, min(self.v_hi, self.cmd_vx))
+            tgt_wz = max(-self.w_lim, min(self.w_lim, self.cmd_wz))
+            self.applied_vx = rate_limit(self.applied_vx, tgt_vx, self.a_lin, self.dt_nom)
+            self.applied_wz = rate_limit(self.applied_wz, tgt_wz, self.a_ang, self.dt_nom)
 
         if self.mode == 'normalized':
             TL = TR = 0.0
