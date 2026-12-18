@@ -83,7 +83,7 @@ def generate_launch_description():
         condition=IfCondition(use_model_velocity),
         parameters=[{
             'use_sim_time': use_sim_time,
-            'cmd_vel_topic': '/cmd_vel',
+            'cmd_vel_topic': '/cmd_vel_mux',
             'output_topic': '/odometry/model',
             'odom_frame': 'odom',
             'base_link_frame': base_frame,
