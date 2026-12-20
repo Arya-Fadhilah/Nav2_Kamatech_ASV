@@ -27,6 +27,7 @@ setup(
             'gps_waypoint_follower = asv_control.gps_waypoint_follower:main',
             'gps_waypoint_interactive = asv_control.gps_waypoint_interactive:main',
             'mapviz_mission = asv_control.mapviz_mission_node:main',
+            'foxglove_waypoints = asv_control.foxglove_waypoints:main',
         ],
     },
 )
