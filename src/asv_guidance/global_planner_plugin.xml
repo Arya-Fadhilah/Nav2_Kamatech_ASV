@@ -1,0 +1,5 @@
+<library path="asv_guidance_plugin">
+	<class name="asv_guidance/StraightLine" type="asv_guidance::StraightLine" base_class_type="nav2_core::GlobalPlanner">
+	  <description>This is an example plugin which produces straight path.</description>
+	</class>
+</library>
