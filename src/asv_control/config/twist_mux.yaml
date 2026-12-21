@@ -9,3 +9,8 @@ twist_mux:
         topic   : /cmd_vel_teleop
         timeout : 0.5
         priority: 100
+      locks:
+        manual_mode:
+          topic: /manual_mode
+          timeout: 0.0
+          priority: 50
