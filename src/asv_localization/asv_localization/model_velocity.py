@@ -73,9 +73,23 @@ class ModelVelocity(Node):
         # menikung cepat. stddev_vy yang besar itu kompensasinya.
         self.declare_parameter('constrain_lateral', True)
 
+        # Batas perintah. HARUS sama dengan thrust_allocator, karena dua node
+        # ini membaca topic perintah yang sama. Kalau berbeda, EKF diberi tahu
+        # kapal berjalan lebih cepat daripada yang benar-benar dikirim ke
+        # thruster, dan odom melantur sejauh selisihnya dikali lama perintah.
+        # Catatan: batas PERCEPATAN allocator (max_linear_accel,
+        # max_angular_accel) sengaja TIDAK ditiru di sini; lag orde satu
+        # tau_surge/tau_yaw di bawah adalah padanannya yang lebih kasar.
+        self.declare_parameter('max_linear_vel', 0.6)
+        self.declare_parameter('min_linear_vel', -0.3)
+        self.declare_parameter('max_angular_vel', 0.8)
+
         self.out_topic = self.get_parameter('output_topic').value
         self.odom_frame = self.get_parameter('odom_frame').value
         self.base_frame = self.get_parameter('base_link_frame').value
+        self.max_vx = float(self.get_parameter('max_linear_vel').value)
+        self.min_vx = float(self.get_parameter('min_linear_vel').value)
+        self.max_wz = float(self.get_parameter('max_angular_vel').value)
         self.tau_surge = float(self.get_parameter('tau_surge').value)
         self.tau_yaw = float(self.get_parameter('tau_yaw').value)
         self.cmd_timeout = float(self.get_parameter('cmd_timeout').value)
@@ -111,8 +125,10 @@ class ModelVelocity(Node):
             f'tau_surge={self.tau_surge}, tau_yaw={self.tau_yaw}')
 
     def on_cmd(self, msg: Twist):
-        self.cmd_vx = msg.linear.x
-        self.cmd_wz = msg.angular.z
+        # Dipotong di sini, bukan di tick(), supaya nilai yang disimpan sudah
+        # nilai yang mungkin dijalankan kapal.
+        self.cmd_vx = min(self.max_vx, max(self.min_vx, msg.linear.x))
+        self.cmd_wz = min(self.max_wz, max(-self.max_wz, msg.angular.z))
         self.last_cmd_time = self.get_clock().now()
 
     def tick(self):
