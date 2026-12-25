@@ -70,8 +70,8 @@ def generate_launch_description():
             'input_topic': gps_topic,
             'output_topic': '/gps/fix',
             # Harus sama dengan blok <noise> di asv.urdf.xacro.
-            'horizontal_stddev': 2.1,
-            'vertical_stddev': 4.0,
+            'horizontal_stddev': 2.12,
+            'vertical_stddev': 3.0,
         }],
     )
 
